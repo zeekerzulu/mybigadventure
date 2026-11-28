@@ -42,16 +42,18 @@ Well, I've completed my quick tour of the Thomas Jefferson Memorial.  There's ve
 <p>
 <center>
 <hr>
-<a href="index.php?action=Memorials&date=20041027.6&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Memorials&date=20041027.6&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Memorials&date=20041027.6&page=1">1</a>
 <b>2</b>
+</span>
 <hr>
 <p>
 <a href="index.php?action=Memorials&date=20041027.6&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041027&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041027&page=9#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Memorials&date=20041027.5&page=7" title="Franklin Delano Roosevelt">Prev Memorial</a>
+<a href="index.php?action=Stats&stat=Memorials&date=20041027.5&page=7" title="Franklin Delano Roosevelt">Prev Memorial: Franklin Delano Roosevelt</a>
 <p>
 </center>

@@ -139,6 +139,7 @@ include 'renderheading.php';
 <a href="index.php?action=Pics&name=Daily/20040821.1/P1010196.JPG"><img src="Pics/Daily/20040821.1/Small/P1010196.JPG"></a>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Memorials&date=20040821&page=1">1</a>
 <a href="index.php?action=Memorials&date=20040821&page=2">2</a>
 <a href="index.php?action=Memorials&date=20040821&page=3">3</a>
@@ -152,10 +153,11 @@ include 'renderheading.php';
 <a href="index.php?action=Memorials&date=20040821&page=11">11</a>
 <a href="index.php?action=Memorials&date=20040821&page=12">12</a>
 <a href="index.php?action=Memorials&date=20040821&page=13">13</a>
+</span>
 <a href="index.php?action=Memorials&date=20040821&page=14">14</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040821&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040821&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Memorials&date=20041025&page=2" title="Ulysses S. Grant Memorial">Next Memorial</a>
+<a href="index.php?action=Stats&stat=Memorials&date=20041025&page=2" title="Ulysses S. Grant Memorial">Next Memorial: Ulysses S. Grant Memorial</a>
 <p>
 </center>

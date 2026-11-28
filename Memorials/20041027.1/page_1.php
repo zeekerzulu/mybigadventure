@@ -41,6 +41,7 @@ Some nearby placards displaying famous quotes by Colonel Hobby, President Frankl
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Memorials&date=20041027.1&page=2">2</a>
 <a href="index.php?action=Memorials&date=20041027.1&page=3">3</a>
@@ -48,12 +49,13 @@ Some nearby placards displaying famous quotes by Colonel Hobby, President Frankl
 <a href="index.php?action=Memorials&date=20041027.1&page=5">5</a>
 <a href="index.php?action=Memorials&date=20041027.1&page=6">6</a>
 <a href="index.php?action=Memorials&date=20041027.1&page=7">7</a>
-&nbsp;&nbsp;<a href="index.php?action=Memorials&date=20041027.1&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Memorials&date=20041027.1&page=2" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Memorials&date=20041027.1&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041027&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041027&page=5#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Memorials&date=20041025&page=2" title="Ulysses S. Grant Memorial">Prev Memorial</a> | <a href="index.php?action=Stats&stat=Memorials&date=20041027.2&page=4" title="Vietnam Veterans Memorial">Next Memorial</a>
+<a href="index.php?action=Stats&stat=Memorials&date=20041025&page=2" title="Ulysses S. Grant Memorial">Prev Memorial: Ulysses S. Grant Memorial</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Memorials&date=20041027.2&page=4" title="Vietnam Veterans Memorial">Next Memorial: Vietnam Veterans Memorial</a>
 <p>
 </center>

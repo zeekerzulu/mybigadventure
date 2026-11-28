@@ -34,18 +34,20 @@ I give my tour of the Lincoln Memorial a 5 thumbs-up, a perfect rating!
 <p>
 <center>
 <hr>
-<a href="index.php?action=Memorials&date=20041027.3&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Memorials&date=20041027.3&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Memorials&date=20041027.3&page=1">1</a>
 <a href="index.php?action=Memorials&date=20041027.3&page=2">2</a>
 <a href="index.php?action=Memorials&date=20041027.3&page=3">3</a>
 <b>4</b>
+</span>
 <hr>
 <p>
 <a href="index.php?action=Memorials&date=20041027.3&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041027&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041027&page=7#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Memorials&date=20041027.2&page=4" title="Vietnam Veterans Memorial">Prev Memorial</a> | <a href="index.php?action=Stats&stat=Memorials&date=20041027.4&page=6" title="Korean War Veterans Memorial">Next Memorial</a>
+<a href="index.php?action=Stats&stat=Memorials&date=20041027.2&page=4" title="Vietnam Veterans Memorial">Prev Memorial: Vietnam Veterans Memorial</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Memorials&date=20041027.4&page=6" title="Korean War Veterans Memorial">Next Memorial: Korean War Veterans Memorial</a>
 <p>
 </center>

@@ -50,19 +50,21 @@ As a way to bring both sides together, artist <a href="javascript:myPopup8('http
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Memorials&date=20041027.2&page=2">2</a>
 <a href="index.php?action=Memorials&date=20041027.2&page=3">3</a>
 <a href="index.php?action=Memorials&date=20041027.2&page=4">4</a>
 <a href="index.php?action=Memorials&date=20041027.2&page=5">5</a>
 <a href="index.php?action=Memorials&date=20041027.2&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=Memorials&date=20041027.2&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Memorials&date=20041027.2&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Memorials&date=20041027.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040821&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041027&page=6#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Memorials&date=20041027.1&page=3" title="World War II Memorial">Prev Memorial</a> | <a href="index.php?action=Stats&stat=Memorials&date=20041027.3&page=5" title="Lincoln Memorial">Next Memorial</a>
+<a href="index.php?action=Stats&stat=Memorials&date=20041027.1&page=3" title="World War II Memorial">Prev Memorial: World War II Memorial</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Memorials&date=20041027.3&page=5" title="Lincoln Memorial">Next Memorial: Lincoln Memorial</a>
 <p>
 </center>

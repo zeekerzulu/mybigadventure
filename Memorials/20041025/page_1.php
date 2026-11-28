@@ -44,16 +44,18 @@ During battle, as illustrated by the Memorial, we see General Grant and his trus
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Memorials&date=20041025&page=2">2</a>
 <a href="index.php?action=Memorials&date=20041025&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=Memorials&date=20041025&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Memorials&date=20041025&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Memorials&date=20041025&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041025&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041025&page=10#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Memorials&date=20040821&page=1" title="Mount Rushmore National Memorial">Prev Memorial</a> | <a href="index.php?action=Stats&stat=Memorials&date=20041027.1&page=3" title="World War II Memorial">Next Memorial</a>
+<a href="index.php?action=Stats&stat=Memorials&date=20040821&page=1" title="Mount Rushmore National Memorial">Prev Memorial: Mount Rushmore National Memorial</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Memorials&date=20041027.1&page=3" title="World War II Memorial">Next Memorial: World War II Memorial</a>
 <p>
 </center>

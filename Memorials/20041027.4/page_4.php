@@ -32,18 +32,20 @@ I rate my tour of the Korean War Veterans Memorial a solid 4.5 thumbs-up, a near
 <p>
 <center>
 <hr>
-<a href="index.php?action=Memorials&date=20041027.4&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Memorials&date=20041027.4&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Memorials&date=20041027.4&page=1">1</a>
 <a href="index.php?action=Memorials&date=20041027.4&page=2">2</a>
 <a href="index.php?action=Memorials&date=20041027.4&page=3">3</a>
 <b>4</b>
+</span>
 <hr>
 <p>
 <a href="index.php?action=Memorials&date=20041027.4&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041027&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041027&page=7#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Memorials&date=20041027.3&page=5" title="Lincoln Memorial">Prev Memorial</a> | <a href="index.php?action=Stats&stat=Memorials&date=20041027.5&page=7" title="Franklin Delano Roosevelt Memorial">Next Memorial</a>
+<a href="index.php?action=Stats&stat=Memorials&date=20041027.3&page=5" title="Lincoln Memorial">Prev Memorial: Lincoln Memorial</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Memorials&date=20041027.5&page=7" title="Franklin Delano Roosevelt Memorial">Next Memorial: Franklin Delano Roosevelt Memorial</a>
 <p>
 </center>

@@ -126,16 +126,18 @@ include 'renderheading.php';
 <a href="index.php?action=Pics&name=Daily/20041027/DSCN0376.jpg"><img src="Pics/Daily/20041027/Small/DSCN0376.jpg"></a>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Memorials&date=20041027.1&page=1">1</a>
 <a href="index.php?action=Memorials&date=20041027.1&page=2">2</a>
 <a href="index.php?action=Memorials&date=20041027.1&page=3">3</a>
 <a href="index.php?action=Memorials&date=20041027.1&page=4">4</a>
 <a href="index.php?action=Memorials&date=20041027.1&page=5">5</a>
 <a href="index.php?action=Memorials&date=20041027.1&page=6">6</a>
+</span>
 <a href="index.php?action=Memorials&date=20041027.1&page=7">7</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20041027&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041027&page=5#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Memorials&date=20041025&page=2" title="Ulysses S. Grant Memorial">Prev Memorial</a> | <a href="index.php?action=Stats&stat=Memorials&date=20041027.2&page=4" title="Vietnam Veterans Memorial">Next Memorial</a>
+<a href="index.php?action=Stats&stat=Memorials&date=20041025&page=2" title="Ulysses S. Grant Memorial">Prev Memorial: Ulysses S. Grant Memorial</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Memorials&date=20041027.2&page=4" title="Vietnam Veterans Memorial">Next Memorial: Vietnam Veterans Memorial</a>
 <p>
 </center>

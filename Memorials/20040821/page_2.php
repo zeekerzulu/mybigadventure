@@ -28,8 +28,9 @@ The entrance way into the memorial.
 My first good view of the memorial.  Mt Rushmore is actually named after a lawyer, of all things.  Apparently some lawyer with the last name of Rushmore named the outcropping of rock after himself when asked by some surveyor what the name of the rock was.  Rushmore proclaimed the rock didn't have a name so he named it after himself and it stuck.
 <p>
 <center><hr>
-<a href="index.php?action=Memorials&date=20040821&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Memorials&date=20040821&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Memorials&date=20040821&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Memorials&date=20040821&page=3">3</a>
@@ -44,12 +45,13 @@ My first good view of the memorial.  Mt Rushmore is actually named after a lawye
 <a href="index.php?action=Memorials&date=20040821&page=12">12</a>
 <a href="index.php?action=Memorials&date=20040821&page=13">13</a>
 <a href="index.php?action=Memorials&date=20040821&page=14">14</a>
-&nbsp;&nbsp;<a href="index.php?action=Memorials&date=20040821&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Memorials&date=20040821&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Memorials&date=20040821&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040821&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040821&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Memorials&date=20041025&page=2" title="Ulysses S. Grant Memorial">Next Memorial</a>
+<a href="index.php?action=Stats&stat=Memorials&date=20041025&page=2" title="Ulysses S. Grant Memorial">Next Memorial: Ulysses S. Grant Memorial</a>
 <p>
 </center>

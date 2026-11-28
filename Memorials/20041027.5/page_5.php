@@ -34,8 +34,9 @@ See what I mean?  Scary, eh?
 <p>
 <center>
 <hr>
-<a href="index.php?action=Memorials&date=20041027.5&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Memorials&date=20041027.5&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Memorials&date=20041027.5&page=1">1</a>
 <a href="index.php?action=Memorials&date=20041027.5&page=2">2</a>
 <a href="index.php?action=Memorials&date=20041027.5&page=3">3</a>
@@ -43,13 +44,14 @@ See what I mean?  Scary, eh?
 <b>5</b>
 <a href="index.php?action=Memorials&date=20041027.5&page=6">6</a>
 <a href="index.php?action=Memorials&date=20041027.5&page=7">7</a>
-&nbsp;&nbsp;<a href="index.php?action=Memorials&date=20041027.5&page=6" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Memorials&date=20041027.5&page=6" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Memorials&date=20041027.5&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041027&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041027&page=8#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Memorials&date=20041027.4&page=6" title="Korean War Veterans Memorial">Prev Memorial</a> | <a href="index.php?action=Stats&stat=Memorials&date=20041027.6&page=8" title="Thomas Jefferson Memorial">Next Memorial</a>
+<a href="index.php?action=Stats&stat=Memorials&date=20041027.4&page=6" title="Korean War Veterans Memorial">Prev Memorial: Korean War Veterans Memorial</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Memorials&date=20041027.6&page=8" title="Thomas Jefferson Memorial">Next Memorial: Thomas Jefferson Memorial</a>
 <p>
 </center>
