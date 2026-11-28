@@ -76,7 +76,7 @@
 <p>
 <b>Desc:</b> High plateau, desert, mountains
 <p>
-<a href="index.php?action=UnderConstruction&date=20041202&page=1">Travel Log</a>
+<a href="index.php?action=DailyEvents&date=20041202&page=1">Travel Log</a>
 </div>
 <div class='Clear'></div>
 <p>

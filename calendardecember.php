@@ -49,21 +49,24 @@
 				</tr></table>
 				</td>
 			
-				<?php if ($currdate == '200') $calendarclass = "CalendarSelect"; else $calendarclass = "Calendar";?>
-				<?php $calendarclass = "CalendarDay";?>
+				<?php if ($currdate == '20041202') $calendarclass = "CalendarSelect"; else $calendarclass = "Calendar";?>
 				<td class="<?php echo $calendarclass?> SingleDigit" valign="top">
 				<table cellspacing="0" cellpadding="0">
 				<tr>
 				
 					<td width="100">
-<!--
- 						<a href="index.php?action=zDailyEvents&date=20041202&page=1" onclick="return ShowDayLinks(this)" title="Travel Log">2</a><br>
+						<a href="index.php?action=DailyEvents&date=20041202&page=1" onclick="return ShowDayLinks(this)" title="Travel Log">2</a><br>
 						<center class='DayLinks'>
 						<br>
-						<a href="index.php?action=zDailyEvents&date=20041202&page=1" title="The Entire Day">Travel Log<br>
-						<br><br><br><br><br>
-						</center>-->
-						<span class="CalendarDayUnderConstruction" onclick="return ShowDayLinks(this,'left',true)">2</span><br><center class='DayLinks'><img src="Graphics/underconstruction.gif"><br>Under<br>Construction<br><img src="Graphics/underconstruction.gif"></center>
+						<a href="index.php?action=DailyEvents&date=20041202&page=1" title="The Entire Day">Travel Log<br>
+						<a href="index.php?action=Stats&stat=Driving&nocomments=1&page=19#20041202" title="Moab, UT (local travel to Indian Rock Art)">Driving</a><br>
+						<a href="index.php?action=Stats&stat=Sites&date=20041202&page=43" title="Indian Petroglyphs & Pictographs">Sights<br>
+						<a href="index.php?action=Stats&stat=Oddities&date=20041202&page=69" title="Dino Remnant">Oddities<br>
+						<a href="index.php?action=Stats&stat=Mishaps&date=20041202&page=19" title="Peppered Petroglyph">Mishaps<br>
+						<br>
+						<a href="javascript:myPopup1('https://www.moabcity.org/')" title="City Website">Moab</a><br>
+						<a href="index.php?action=Maps&state=UT" title="Utah">UT</a>
+						</center>
 					</td>
 				
 				</tr></table>

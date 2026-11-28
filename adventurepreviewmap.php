@@ -114,6 +114,7 @@ $adventurepreviewmap = array (
 	array("Sights","TX","Space Center Houston","Stats&stat=Sites&date=20041114&page=37"),
 	array("Sights","TX","The Alamo","Stats&stat=Sites&date=20041115&page=38"),
 	array("Sights","CO","Coors Brewery Tour","Stats&stat=Sites&date=20041122&page=40"),
+	array("Sights","UT","Indian Petroglyphs & Pictographs","Stats&stat=Sites&date=20041202&page=43"),
 
 	// COMMUNITIES
 
@@ -237,6 +238,7 @@ $adventurepreviewmap = array (
 	array("Oddities","CO","Got Hides?","Stats&stat=Oddities&date=20041201.1&page=66"),
 	array("Oddities","CO","Friendly Fowl","Stats&stat=Oddities&date=20041201.2&page=67"),
 	array("Oddities","UT","Elephant Skin","Stats&stat=Oddities&date=20041201.3&page=68"),
+	array("Oddities","UT","Dino Remnant","Stats&stat=Oddities&date=20041202&page=69"),
 
 	// MISHAPS
 
@@ -257,6 +259,7 @@ $adventurepreviewmap = array (
 	array("Mishaps","MA","Cart Crash","Stats&stat=Mishaps&date=20041022&page=15"),
 	array("Mishaps","DC","Unwelcome Neighbor","Stats&stat=Mishaps&date=20041029&page=16"),
 	array("Mishaps","NC","Bent Rim","Stats&stat=Mishaps&date=20041103&page=17"),
+	array("Mishaps","UT","Peppered Petroglyph","Stats&stat=Mishaps&date=20041202&page=19"),
 
 	// REVELATIONS
 

@@ -77,9 +77,9 @@ I can hear gunfire in the distance, something is going down on up ahead!  Grab y
 <a href="index.php?action=Stats&stat=Sites&date=20041118&page=39" title="San Francisco de Asis Church">39</a>
 <a href="index.php?action=Stats&stat=Sites&date=20041122&page=40" title="Coors Brewery Tour">40</a>
 <!--<a href="index.php?action=Stats&stat=Sites&date=20041126&page=41" title="Phoenix Gold Mine">41</a>
-<a href="index.php?action=Stats&stat=Sites&date=20041128&page=42" title="Vail Ski Center">42</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041128&page=42" title="Vail Ski Center">42</a>-->
 <a href="index.php?action=Stats&stat=Sites&date=20041202&page=43" title="Indian Petroglyphs & Pictographs">43</a>
-<a href="index.php?action=Stats&stat=Sites&date=20041204&page=44" title="Christmas Parade">44</a>
+<!--<a href="index.php?action=Stats&stat=Sites&date=20041204&page=44" title="Christmas Parade">44</a>
 <a href="index.php?action=Stats&stat=Sites&date=20041205&page=45" title="Christmas Light Smack-Down">45</a>
 <a href="index.php?action=Stats&stat=Sites&date=20041213&page=46" title="Hoover Dam">46</a>
 <a href="index.php?action=Stats&stat=Sites&date=20041217&page=47" title="Hubbell Trading Post">47</a>

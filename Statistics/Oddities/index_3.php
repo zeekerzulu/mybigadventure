@@ -40,7 +40,7 @@
 
 <div class='GalleryItem'><div class='GalleryHeading'>Oddity #68</div><div><a href="index.php?action=Pics&name=Oddities/20041201_30.JPG&nocomments=1"><img src="Pics/Oddities/20041201_30_sm.jpg"></a></div><div class='GalleryLink'><a href="index.php?action=Stats&stat=Oddities&date=20041201.3&page=68">Elephant Skin</a></div></div>
 
-<div class='GalleryItem'><div class='GalleryHeading'>Oddity #69</div><div><a href="index.php?action=Pics&name=Oddities/20041202_3.JPG&nocomments=1"><img src="Pics/Oddities/20041202_3_sm.jpg"></a></div><div class='GalleryLink'>Dino Remnant</div></div>
+<div class='GalleryItem'><div class='GalleryHeading'>Oddity #69</div><div><a href="index.php?action=Pics&name=Oddities/20041202_3.JPG&nocomments=1"><img src="Pics/Oddities/20041202_3_sm.jpg"></a></div><div class='GalleryLink'><a href="index.php?action=Stats&stat=Oddities&date=20041202&page=69">Dino Remnant</a></div></div>
 
 <div class='GalleryItem'><div class='GalleryHeading'>Oddity #70</div><div><a href="index.php?action=Pics&name=Oddities/20041203_1_1.jpg&nocomments=1"><img src="Pics/Oddities/20041203_1_1_sm.jpg"></a></div><div class='GalleryLink'>Temporary Elevation</div></div>
 

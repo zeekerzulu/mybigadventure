@@ -57,6 +57,11 @@ A free campsite on a mesa above town, the best green chile in Utah at the Moab D
 <a href="index.php?action=Pics&name=Daily/20041202/DSCN0464.JPG&nocomments=1"><img src="Pics/Daily/20041202/Small/DSCN0464.jpg"></a>
 <a href="index.php?action=Pics&name=Daily/20041202/DSCN0653.JPG&nocomments=1"><img src="Pics/Daily/20041202/Small/DSCN0653.jpg"></a>
 <p>
+A frosty morning on the mesa, oatmeal with the heater running, and a pamphlet from town with the whole day in it: the Moab Rock Art Auto Tour, every petroglyph and pictograph panel within reach of a parking spot.
+<p>
+Arches first, the park road to Wolfe Ranch and the Ute horsemen on the wall above Salt Wash, then the ghost figures at Courthouse Wash that a vandal tried to scrub off in 1980, then out Potash Road along the Colorado, where the cliffs carry a thousand years of sheep, shields, hunters and one large bear with bullet holes in it.  Dinosaur tracks on a fallen slab above the road, one more panel above the tracks, and the golf course boulder lit up at sunset.
+<p>
+A stop at the post office, where Oregon has mailed me a new driver's license care of General Delivery, the Moab Diner for the second night running, groceries, a fight with the safe that the safe wins, and the moon over the La Sals from the mesa.
 <p>
 <a href="index.php?action=DailyEvents&date=20041202&page=1" title="Travel Log">Read the full story</a>
 <a id="Ref5"></a>

@@ -69,7 +69,7 @@ include 'statemaphint.php';
 
 <!-- SIGHTS -->
 
-<AREA SHAPE=POLY COORDS="513,455,544,455,544,471,513,471" HREF="index.php?action=UnderConstruction&stat=Sites&date=200&page=&maplink=1" TITLE="">
+<AREA SHAPE=POLY COORDS="513,455,544,455,544,471,513,471" HREF="index.php?action=Stats&stat=Sites&date=20041202&page=43&maplink=1" TITLE="Indian Petroglyphs & Pictographs">
 
 <AREA SHAPE=POLY COORDS="558,464,589,464,589,479,558,479" HREF="index.php?action=UnderConstruction&stat=Sites&date=200&page=&maplink=1" TITLE="">
 

@@ -51,6 +51,6 @@ The ground up close: crust, mud, snow, and my boot, for scale and proof.
 &nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041201&page=11" title="Next Page">>>></a></span>
 <hr>
 <p>
-<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041130&page=1" title="Snowshoeing the Rim of Black Canyon">Prev Day: Snowshoeing the Rim of Black Canyon</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041202&page=1" title="[Dec 2 heading]">Next Day</a></span>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041130&page=1" title="Snowshoeing the Rim of Black Canyon">Prev Day: Snowshoeing the Rim of Black Canyon</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041202&page=1" title="Reading the Walls Around Moab">Next Day: Reading the Walls Around Moab</a></span>
 <p>
 </center>

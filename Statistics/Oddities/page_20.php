@@ -92,8 +92,8 @@ Click <a href="index.php?action=Sites&date=20041004&page=2">here</a> for more de
 <a href="index.php?action=Stats&stat=Oddities&date=20041201.1&page=66" title="Got Hides?">66</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20041201.2&page=67" title="Friendly Fowl">67</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20041201.3&page=68" title="Elephant Skin">68</a>
-<!--<a href="index.php?action=Stats&stat=Oddities&date=20041202&page=69" title="Dino Remnant">69</a>
-<a href="index.php?action=Stats&stat=Oddities&date=20041203.1&page=70" title="Temporary Elevation">70</a>
+<a href="index.php?action=Stats&stat=Oddities&date=20041202&page=69" title="Dino Remnant">69</a>
+<!--<a href="index.php?action=Stats&stat=Oddities&date=20041203.1&page=70" title="Temporary Elevation">70</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20041203.2&page=71" title="Double Miracle">71</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20041204&page=72" title="Colorful Cling-On">72</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20041206&page=73" title="Lofty Noble">73</a>

@@ -36,7 +36,7 @@
 
 <div class='GalleryItem'><div class='GalleryHeading'>Mishap #18</div><div><a href="index.php?action=Pics&name=Mishaps/20041128_1.JPG&nocomments=1"><img src="Pics/Mishaps/20041128_1_sm.jpg"></a></div><div class='GalleryLink'>Ski Taxi</div></div>
 
-<div class='GalleryItem'><div class='GalleryHeading'>Mishap #19</div><div><a href="index.php?action=Pics&name=Mishaps/20041202_1.JPG&nocomments=1"><img src="Pics/Mishaps/20041202_1_sm.jpg"></a></div><div class='GalleryLink'>Peppered<br>Petroglyph</div></div>
+<div class='GalleryItem'><div class='GalleryHeading'>Mishap #19</div><div><a href="index.php?action=Pics&name=Mishaps/20041202_1.JPG&nocomments=1"><img src="Pics/Mishaps/20041202_1_sm.jpg"></a></div><div class='GalleryLink'><a href="index.php?action=Stats&stat=Mishaps&date=20041202&page=19">Peppered<br>Petroglyph</a></div></div>
 
 <div class='GalleryItem'><div class='GalleryHeading'>Mishap #20</div><div><a href="index.php?action=Pics&name=Mishaps/20041207_1.JPG&nocomments=1"><img src="Pics/Mishaps/20041207_1_sm.jpg"></a></div><div class='GalleryLink'>Evening Bike Drag</div></div>
 

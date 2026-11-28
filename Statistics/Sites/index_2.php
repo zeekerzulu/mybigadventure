@@ -36,7 +36,7 @@
 
 <div class='GalleryItem'><div class='GalleryHeading'>Sight #42</div><div><a href="index.php?action=Pics&name=Sites/20041128_1.JPG&nocomments=1"><img src="Pics/Sites/20041128_1_sm.jpg"></a></div><div class='GalleryLink'>Vail<br>Ski Center</div></div>
 
-<div class='GalleryItem'><div class='GalleryHeading'>Sight #43</div><div><a href="index.php?action=Pics&name=Sites/20041202_1.JPG&nocomments=1"><img src="Pics/Sites/20041202_1_sm.jpg"></a></div><div class='GalleryLink'>Indian Petroglyphs<br>& Pictographs</div></div>
+<div class='GalleryItem'><div class='GalleryHeading'>Sight #43</div><div><a href="index.php?action=Pics&name=Sites/20041202_1.JPG&nocomments=1"><img src="Pics/Sites/20041202_1_sm.jpg"></a></div><div class='GalleryLink'><a href="index.php?action=Stats&stat=Sites&date=20041202&page=43">Indian Petroglyphs<br>& Pictographs</a></div></div>
 
 <div class='GalleryItem'><div class='GalleryHeading'>Sight #44</div><div><a href="index.php?action=Pics&name=Sites/20041204_1.JPG&nocomments=1"><img src="Pics/Sites/20041204_1_sm.jpg"></a></div><div class='GalleryLink'>Christmas<br>Parade</div></div>
 

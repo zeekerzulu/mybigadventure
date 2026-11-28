@@ -239,6 +239,7 @@ Classical Chinese Garden", "2" => "dr sun yat sen classical chinese garden,class
 	"Sites20041115" => array("1" => "The Alamo", "2" => "the alamo,battle of the alamo,san antonio attractions,san antonio alamo,sam houston alamo", "3" => "http://www.mybigadventure.com/Pics/Sites/20041115_1.JPG"),
 	
 	"Sites20041115" => array("1" => "San Francisco de Asis Church", "2" => "taos new mexico,classic adobe architecture,catholic,spanish architecture,adobe flying buttresses", "3" => "http://www.mybigadventure.com/Pics/Sites/20041118_1.JPG"),
+	"Sites20041202" => array("1" => "Indian Petroglyphs & Pictographs", "2" => "moab rock art,petroglyphs,pictographs,potash road,wolfe ranch,courthouse wash,fremont,ute,barrier canyon,moab man,bear panel", "3" => "http://www.mybigadventure.com/Pics/Sites/20041202_1.JPG"),
 	"Sites20041122" => array("1" => "Coors Brewery Tour", "2" => "coors brewery tour,golden colorado,coors brewery,brewery tour,largest brewery in the world,free beer,adolph coors", "3" => "http://www.mybigadventure.com/Pics/Sites/20041122_1.JPG"),
 
 	// COMMUNITIES //
@@ -427,6 +428,7 @@ Classical Chinese Garden", "2" => "dr sun yat sen classical chinese garden,class
 	"Oddities20041201.1" => array("1" => "Got Hides?", "2" => "", "3" => "http://www.mybigadventure.com/Pics/Oddities/20041201_1.JPG"),
 	"Oddities20041201.2" => array("1" => "Friendly Fowl", "2" => "", "3" => "http://www.mybigadventure.com/Pics/Oddities/20041201_20.JPG"),
 	"Oddities20041201.3" => array("1" => "Elephant Skin", "2" => "", "3" => "http://www.mybigadventure.com/Pics/Oddities/20041201_30.JPG"),
+	"Oddities20041202" => array("1" => "Dino Remnant", "2" => "dinosaur tracks,poison spider mesa,potash road,moab utah", "3" => "http://www.mybigadventure.com/Pics/Oddities/20041202_3.JPG"),
 	
   // MISHAPS //
   
@@ -447,6 +449,7 @@ Classical Chinese Garden", "2" => "dr sun yat sen classical chinese garden,class
 	"Mishaps20041022" => array("1" => "Cart Crash", "2" => "", "3" => "http://www.mybigadventure.com/Pics/Daily/20041022/DSCN0011.jpg"),
 	"Mishaps20041029" => array("1" => "Unwelcome Neighbor", "2" => "", "3" => "http://www.mybigadventure.com/Pics/Daily/20041029/DSCN0000.jpg"),
 	"Mishaps20041103" => array("1" => "Bent Bike", "2" => "", "3" => "http://www.mybigadventure.com/Pics/Daily/20041103/DSCN0079.jpg"),
+	"Mishaps20041202" => array("1" => "Peppered Petroglyph", "2" => "bear panel,potash road,petroglyph vandalism,bullet holes,moab utah", "3" => "http://www.mybigadventure.com/Pics/Mishaps/20041202_1.JPG"),
 	
 	// REVELATIONS
 	

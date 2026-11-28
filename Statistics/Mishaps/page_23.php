@@ -29,9 +29,9 @@ Sunday, December 26, 2004
 <a href="index.php?action=Stats&stat=Mishaps&date=20041029&page=16" title="Unwelcome Neighbor">16</a>
 <a href="index.php?action=Stats&stat=Mishaps&date=20041103&page=17" title="Bent Bike">17</a>
 <!--
-<a href="index.php?action=Stats&stat=Mishaps&date=20041128&page=18" title="Ski Taxi">18</a>
+<a href="index.php?action=Stats&stat=Mishaps&date=20041128&page=18" title="Ski Taxi">18</a>-->
 <a href="index.php?action=Stats&stat=Mishaps&date=20041202&page=19" title="Peppered Petroglyph">19</a>
-<a href="index.php?action=Stats&stat=Mishaps&date=20041207&page=20" title="Evening Bike Drag">20</a>
+<!--<a href="index.php?action=Stats&stat=Mishaps&date=20041207&page=20" title="Evening Bike Drag">20</a>
 <a href="index.php?action=Stats&stat=Mishaps&date=20041209&page=21" title="Wedged Roof">21</a>
 <a href="index.php?action=Stats&stat=Mishaps&date=20041220&page=22" title="Santa Sentiments">22</a>
 <b>23</b>

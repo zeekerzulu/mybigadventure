@@ -1,29 +1,29 @@
+<?php
+$heading = 'Dino Remnant';
+$headingsecondary = 'Moab, Utah';
+$headingdate = 'Thursday, December 2, 2004';
+include 'renderheading.php';
+?>
+<p>
 <center>
-<a name="#O69" alt="Dino Remnant - Moab, Utah"><b><h1>DINO&nbsp;&nbsp;REMNANT<br><img src="Graphics/titlespace.gif"><br>Moab, Utah</h1></b>
-<p>
-Thursday, December 2, 2004
-<p>
-<a href="index.php?action=Pics&name=Daily/20041202/DSCN0713.jpg"><img src="Temp/20041202/DSCN0713.jpg" width="160" height="120"></a>
-<a href="index.php?action=Pics&name=Daily/20041202/DSCN0714.jpg"><img src="Temp/20041202/DSCN0714.jpg" width="160" height="120"></a>
-<a href="index.php?action=Pics&name=Daily/20041202/DSCN0715.jpg"><img src="Temp/20041202/DSCN0715.jpg" width="160" height="120"></a>
-<a href="index.php?action=Pics&name=Daily/20041202/DSCN0716.jpg"><img src="Temp/20041202/DSCN0716.jpg" width="160" height="120"></a>
-<a href="index.php?action=Pics&name=Daily/20041202/DSCN0717.jpg"><img src="Temp/20041202/DSCN0717.jpg" width="160" height="120"></a>
-<a href="index.php?action=Pics&name=Daily/20041202/DSCN0718.jpg"><img src="Temp/20041202/DSCN0718.jpg" width="160" height="120"></a>
-<a href="index.php?action=Pics&name=Daily/20041202/DSCN0719.jpg"><img src="Temp/20041202/DSCN0719.jpg" width="160" height="120"></a>
-<a href="index.php?action=Pics&name=Daily/20041202/DSCN0720.jpg"><img src="Temp/20041202/DSCN0720.jpg" width="160" height="120"></a>
-<a href="index.php?action=Pics&name=Daily/20041202/DSCN0721.jpg"><img src="Temp/20041202/DSCN0721.jpg" width="160" height="120"></a>
-<a href="index.php?action=Pics&name=Daily/20041202/DSCN0722.jpg"><img src="Temp/20041202/DSCN0722.jpg" width="160" height="120"></a>
-<a href="index.php?action=Pics&name=Daily/20041202/DSCN0723.jpg"><img src="Temp/20041202/DSCN0723.jpg" width="160" height="120"></a>
-<a href="index.php?action=Pics&name=Daily/20041202/DSCN0724.jpg"><img src="Temp/20041202/DSCN0724.jpg" width="160" height="120"></a>
-<a href="index.php?action=Pics&name=Daily/20041202/DSCN0725.jpg"><img src="Temp/20041202/DSCN0725.jpg" width="160" height="120"></a>
-<a href="index.php?action=Pics&name=Daily/20041202/DSCN0726.jpg"><img src="Temp/20041202/DSCN0726.jpg" width="160" height="120"></a>
+<a href="index.php?action=Pics&name=Daily/20041202/DSCN0697.jpg"><img src="Pics/Daily/20041202/Small/DSCN0697.jpg"></a>
+<a href="index.php?action=Pics&name=Daily/20041202/DSCN0712.jpg"><img src="Pics/Daily/20041202/Small/DSCN0712.jpg"></a>
+<a href="index.php?action=Pics&name=Daily/20041202/DSCN0713.jpg"><img src="Pics/Daily/20041202/Small/DSCN0713.jpg"></a>
+<a href="index.php?action=Pics&name=Daily/20041202/DSCN0718.jpg"><img src="Pics/Daily/20041202/Small/DSCN0718.jpg"></a>
+<a href="index.php?action=Pics&name=Daily/20041202/DSCN0724.jpg"><img src="Pics/Daily/20041202/Small/DSCN0724.jpg"></a>
+<a href="index.php?action=Pics&name=Daily/20041202/DSCN0725.jpg"><img src="Pics/Daily/20041202/Small/DSCN0725.jpg"></a>
 </center>
 <p>
+At the Poison Spider Mesa trailhead on Potash Road there's a sign that says DINOSAUR TRACKS, with an arrow, and the arrow points up a hill.  Fifteen minutes of scrambling up the loose rock gets you to a slab the size of a garage that fell off the cliff and split open along a bedding plane, and on the bedding plane, in rows, are footprints.  Three toes, a heel, the works.
+<p>
+About 190 million years ago this was the muddy edge of a dune field, and a few different sizes of meat-eater walked across it, and the mud dried and got buried and turned into Navajo sandstone with the footprints inside like a pressed flower.  Then the rock fell off the cliff, broke open, and here they are, a few feet from a parking lot, with a tin sign and no fence.  The small ones are the size of my hand.  The big one is the size of my head, and whatever made it would have thought I was a snack.
+<p>
+A lot of people drive to Utah to look at dinosaur bones in a museum.  Here's a dinosaur's morning walk, in the open, for free, and I had it to myself.  I put my hand next to the big one for scale and then took it back.
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Oddities&date=20041201.3&page=68" title="Prev Oddity"><<<</a>&nbsp;&nbsp;
-<b>Oddity</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Oddities&date=20041201.3&page=68" title="Prev Oddity"><<< Elephant Skin</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Oddities&date=20040708.1&page=1" title="Long Trek to the Bathroom">1</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20040708.2&page=2" title="Where the Rubber Meets the Road">2</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20040711&page=3" title="Lost Civilization">3</a>
@@ -77,7 +77,7 @@ Thursday, December 2, 2004
 <a href="index.php?action=Stats&stat=Oddities&date=20041111&page=51" title="Great White Truck">51</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20041112.1&page=52" title="Later Gater">52</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20041112.2&page=53" title="Kinky Leather">53</a>
-<!--<a href="index.php?action=Stats&stat=Oddities&date=20041116&page=54" title="Dripping Concoction">54</a>
+<a href="index.php?action=Stats&stat=Oddities&date=20041116&page=54" title="Dripping Concoction">54</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20041117.1&page=55" title="Eyes from Above">55</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20041117.2&page=56" title="Bored Aliens">56</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20041117.3&page=57" title="Alien Exposed">57</a>
@@ -85,15 +85,15 @@ Thursday, December 2, 2004
 <a href="index.php?action=Stats&stat=Oddities&date=20041119.1&page=59" title="Elephant Footprints">59</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20041119.2&page=60" title="Dirty Straw">60</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20041119.3&page=61" title="Sinking Window">61</a>
-<a href="index.php?action=Stats&stat=Oddities&date=20041121&page=62" title="Verbal Van">62</a>
+<a href="index.php?action=Stats&stat=Oddities&date=20041120&page=62" title="Verbal Van">62</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20041122&page=63" title="Stonework RIP">63</a>
-<a href="index.php?action=Stats&stat=Oddities&date=20041125&page=64" title="Sailing Bridge">64</a>
-<a href="index.php?action=Stats&stat=Oddities&date=20041126&page=65" title="Lucky Bucket">65</a>
+<!--<a href="index.php?action=Stats&stat=Oddities&date=20041125&page=64" title="Sailing Bridge">64</a>
+<a href="index.php?action=Stats&stat=Oddities&date=20041126&page=65" title="Lucky Bucket">65</a>-->
 <a href="index.php?action=Stats&stat=Oddities&date=20041201.1&page=66" title="Got Hides?">66</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20041201.2&page=67" title="Friendly Fowl">67</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20041201.3&page=68" title="Elephant Skin">68</a>
 <b>69</b>
-<a href="index.php?action=Stats&stat=Oddities&date=20041203.1&page=70" title="Temporary Elevation">70</a>
+<!--<a href="index.php?action=Stats&stat=Oddities&date=20041203.1&page=70" title="Temporary Elevation">70</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20041203.2&page=71" title="Double Miracle">71</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20041204&page=72" title="Colorful Cling-On">72</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20041206&page=73" title="Lofty Noble">73</a>
@@ -135,7 +135,9 @@ Thursday, December 2, 2004
 <a href="index.php?action=Stats&stat=Oddities&date=20050108.2&page=109" title="Redwood Truck">109</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20050109.1&page=110" title="Run for the Hills!">110</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20050109.2&page=111" title="Mountain Injection">111</a>
-<a href="index.php?action=Stats&stat=Oddities&date=20051010&page=112" title="Psychedelic Sand">112</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Oddities&date=20041203.1&page=70" title="Next Oddity">>>></a>
+<a href="index.php?action=Stats&stat=Oddities&date=20051010&page=112" title="Psychedelic Sand">112</a>
+-->
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Oddities&date=20041203.1&page=70" title="Next Oddity">>>></a></span>
 <hr>
 </center>
