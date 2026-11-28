@@ -1003,6 +1003,38 @@ body {
   font-size: 13px;
 }
 
+/* footer paging strips (JD, 2026-11-28): the current number is larger; on phones the Prev line, a grid of
+   tappable numbers, then the Next line; the daily Prev Day / Next Day pair stacks. See UX_NOTES.md. */
+.PgNums b {
+  font-size: 1.3em;
+}
+@media (max-width: 600px) {
+  .PgPrev, .PgNext {
+    display: block;
+    text-align: left;
+    margin: 6px 0;
+  }
+  .PgNums {
+    display: block;
+    max-width: 310px;
+    margin: 6px auto;
+    line-height: 44px;
+  }
+  .PgNums a, .PgNums b {
+    display: inline-block;
+    min-width: 44px;
+    text-align: center;
+  }
+  .PgDay {
+    display: block;
+    text-align: left;
+    margin: 4px 0;
+  }
+  .PgSep {
+    display: none;
+  }
+}
+
 /* one-line hint above each state map (JD, 2026-11-27) */
 .MapHint {
   max-width: 800px;
