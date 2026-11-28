@@ -34,8 +34,9 @@
 <a href="index.php?action=Pics&name=Favorites/5114.JPG&xlink=~date=2004~page="><img src="Pics/Favorites/Small/5114.jpg" title="Geese at Lake Perennial, Boston, MA"></a>
 <a href="index.php?action=Pics&name=Favorites/5115.JPG&xlink=~date=2004~page="><img src="Pics/Favorites/Small/5115.jpg" title="Willows at Lake Perennial, Boston, MA"></a>
 <p>
-<a href="index.php?action=FavoritePics&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=FavoritePics&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=FavoritePics&page=1">1</a>
 <a href="index.php?action=FavoritePics&page=2">2</a>
 <a href="index.php?action=FavoritePics&page=3">3</a>
@@ -51,5 +52,6 @@
 <a href="index.php?action=FavoritePics&page=13">13</a>
 <a href="index.php?action=FavoritePics&page=14">14</a>
 <a href="index.php?action=FavoritePics&page=15">15</a>
-&nbsp;&nbsp;<a href="index.php?action=FavoritePics&page=6" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=FavoritePics&page=6" title="Next Page">>>></a></span>
 </center>

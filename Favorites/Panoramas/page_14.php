@@ -36,8 +36,9 @@
 <a href="index.php?action=Pics&name=Favorites/5345.JPG&xlink=~date=2004~page="><img src="Pics/Favorites/Small/5345.jpg" title="Big Sur, CA""></a>
 <a href="index.php?action=Pics&name=Favorites/5345_1.JPG&xlink=~date=2004~page="><img src="Pics/Favorites/Small/5345_1.jpg" title="Sunset at Big Sur, CA"></a>
 <p>
-<a href="index.php?action=FavoritePics&page=13" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=FavoritePics&page=13" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=FavoritePics&page=1">1</a>
 <a href="index.php?action=FavoritePics&page=2">2</a>
 <a href="index.php?action=FavoritePics&page=3">3</a>
@@ -53,5 +54,6 @@
 <a href="index.php?action=FavoritePics&page=13">13</a>
 <b>14</b>
 <a href="index.php?action=FavoritePics&page=15">15</a>
-&nbsp;&nbsp;<a href="index.php?action=FavoritePics&page=15" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=FavoritePics&page=15" title="Next Page">>>></a></span>
 </center>

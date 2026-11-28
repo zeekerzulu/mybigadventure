@@ -31,8 +31,9 @@
 <a href="index.php?action=Pics&name=Favorites/5313_1.JPG&xlink=~date=2004~page="><img src="Pics/Favorites/Small/5313_1.jpg" title="Superheros, Hollywood, CA"></a>
 <a href="index.php?action=Pics&name=Favorites/5314.JPG&xlink=~date=2004~page="><img src="Pics/Favorites/Small/5314.jpg" title="Chinese Grauman Theater, Hollywood, CA"></a>
 <p>
-<a href="index.php?action=FavoritePics&page=12" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=FavoritePics&page=12" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=FavoritePics&page=1">1</a>
 <a href="index.php?action=FavoritePics&page=2">2</a>
 <a href="index.php?action=FavoritePics&page=3">3</a>
@@ -48,5 +49,6 @@
 <b>13</b>
 <a href="index.php?action=FavoritePics&page=14">14</a>
 <a href="index.php?action=FavoritePics&page=15">15</a>
-&nbsp;&nbsp;<a href="index.php?action=FavoritePics&page=14" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=FavoritePics&page=14" title="Next Page">>>></a></span>
 </center>

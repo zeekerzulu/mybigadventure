@@ -7,8 +7,9 @@
 <a href="index.php?action=Panoramas&name=Daily/20041215/Panorama/2.mov&xlink=&title=Grand Canyon National Park"><img class='FullPanorama' src="Pics/Daily/20041215/Panorama/Small/2.jpg" title="Grand Canyon National Park"></a><p>
 <a href="index.php?action=Panoramas&name=Daily/20041215/Panorama/3.mov&xlink=&title=Grand Canyon National Park"><img class='FullPanorama' src="Pics/Daily/20041215/Panorama/Small/3.jpg" title="Grand Canyon National Park"></a><p><p>
 <hr>
-<a href="index.php?action=FavoritePanoramas&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=FavoritePanoramas&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=FavoritePanoramas&page=1">1</a>
 <a href="index.php?action=FavoritePanoramas&page=2">2</a>
 <b>3</b>
@@ -25,6 +26,7 @@
 <a href="index.php?action=FavoritePanoramas&page=13">13</a>
 <a href="index.php?action=FavoritePanoramas&page=14">14</a>
 <a href="index.php?action=FavoritePanoramas&page=15">15</a>
+</span>
 &nbsp;&nbsp;<a href="index.php?action=FavoritePanoramas&page=4" title="Next Page">>>></a>-->
 <hr>
 <p>

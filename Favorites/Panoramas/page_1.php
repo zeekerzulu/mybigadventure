@@ -23,6 +23,7 @@
 <a href="index.php?action=Panoramas&name=Daily/20040923.1/Panorama/2.mov&link=Parks~date=20040921~page=1&title=Enroute to Mount Marcy Hike, Adirondack State Park, New York"><img class='FullPanorama' src="Pics/Daily/20040923.1/Panorama/Small/2.jpg" title="Enroute to Mount Marcy Hike, Adirondack State Park, New York"></a><p>-->
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=FavoritePanoramas&page=2">2</a>
 <a href="index.php?action=FavoritePanoramas&page=3">3</a>
@@ -39,7 +40,8 @@
 <a href="index.php?action=FavoritePanoramas&page=13">13</a>
 <a href="index.php?action=FavoritePanoramas&page=14">14</a>
 <a href="index.php?action=FavoritePanoramas&page=15">15</a>-->
-&nbsp;&nbsp;<a href="index.php?action=FavoritePanoramas&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=FavoritePanoramas&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
 </center>

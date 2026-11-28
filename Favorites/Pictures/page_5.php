@@ -9,8 +9,9 @@
 	}
 ?>
 <p>
-<hr><a href="index.php?action=FavoritePictures&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<hr><span class='PgPrev'><a href="index.php?action=FavoritePictures&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=FavoritePictures&page=1">1</a>
 <a href="index.php?action=FavoritePictures&page=2">2</a>
 <a href="index.php?action=FavoritePictures&page=3">3</a>
@@ -24,6 +25,7 @@
 <a href="index.php?action=FavoritePictures&page=11">11</a>
 <a href="index.php?action=FavoritePictures&page=12">12</a>
 <a href="index.php?action=FavoritePictures&page=13">13</a>
-&nbsp;&nbsp;<a href="index.php?action=FavoritePictures&page=6" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=FavoritePictures&page=6" title="Next Page">>>></a></span>
 <hr>
 </center>

@@ -33,8 +33,9 @@
 <a href="index.php?action=Pics&name=Favorites/5160_1.JPG&xlink=~date=2004~page="><img src="Pics/Favorites/Small/5160_1.jpg" title="Mammoth Cave National Park, KY"></a>
 <a href="index.php?action=Pics&name=Favorites/5161.JPG&xlink=~date=2004~page="><img src="Pics/Favorites/Small/5161.jpg" title="The General Lee, Pigeon Forge, TN"></a>
 <p>
-<a href="index.php?action=FavoritePics&page=6" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=FavoritePics&page=6" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=FavoritePics&page=1">1</a>
 <a href="index.php?action=FavoritePics&page=2">2</a>
 <a href="index.php?action=FavoritePics&page=3">3</a>
@@ -50,5 +51,6 @@
 <a href="index.php?action=FavoritePics&page=13">13</a>
 <a href="index.php?action=FavoritePics&page=14">14</a>
 <a href="index.php?action=FavoritePics&page=15">15</a>
-&nbsp;&nbsp;<a href="index.php?action=FavoritePics&page=8" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=FavoritePics&page=8" title="Next Page">>>></a></span>
 </center>

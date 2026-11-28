@@ -35,8 +35,9 @@
 <a href="index.php?action=Pics&name=Favorites/5136.JPG&xlink=~date=2004~page="><img src="Pics/Favorites/Small/5136.jpg" title="World War II Monument, Washington, DC"></a>
 <a href="index.php?action=Pics&name=Favorites/5137.JPG&xlink=~date=2004~page="><img src="Pics/Favorites/Small/5137.jpg" title="World War II Monument, Washington, DC"></a>
 <p>
-<a href="index.php?action=FavoritePics&page=7" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=FavoritePics&page=7" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=FavoritePics&page=1">1</a>
 <a href="index.php?action=FavoritePics&page=2">2</a>
 <a href="index.php?action=FavoritePics&page=3">3</a>
@@ -52,5 +53,6 @@
 <a href="index.php?action=FavoritePics&page=13">13</a>
 <a href="index.php?action=FavoritePics&page=14">14</a>
 <a href="index.php?action=FavoritePics&page=15">15</a>
-&nbsp;&nbsp;<a href="index.php?action=FavoritePics&page=7" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=FavoritePics&page=7" title="Next Page">>>></a></span>
 </center>

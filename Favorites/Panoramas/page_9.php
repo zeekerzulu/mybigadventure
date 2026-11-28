@@ -35,8 +35,9 @@ src="Pics/Favorites/Small/5186.jpg" title="Taos Pueblo, NM"></a>
 <a href="index.php?action=Pics&name=Favorites/5206.JPG&xlink=~date=2004~page="><img src="Pics/Favorites/Small/5206.jpg" title="Somehwere in Western Colorado"></a>
 <a href="index.php?action=Pics&name=Favorites/5207.JPG&xlink=~date=2004~page="><img src="Pics/Favorites/Small/5207.jpg" title="Elephant Skin, Somewhere in Eastern UT"></a>
 <p>
-<a href="index.php?action=FavoritePics&page=8" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=FavoritePics&page=8" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=FavoritePics&page=1">1</a>
 <a href="index.php?action=FavoritePics&page=2">2</a>
 <a href="index.php?action=FavoritePics&page=3">3</a>
@@ -52,5 +53,6 @@ src="Pics/Favorites/Small/5186.jpg" title="Taos Pueblo, NM"></a>
 <a href="index.php?action=FavoritePics&page=13">13</a>
 <a href="index.php?action=FavoritePics&page=14">14</a>
 <a href="index.php?action=FavoritePics&page=15">15</a>
-&nbsp;&nbsp;<a href="index.php?action=FavoritePics&page=10" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=FavoritePics&page=10" title="Next Page">>>></a></span>
 </center>
