@@ -114,8 +114,8 @@ At a rest-stop off the NY Turnpike a tractor-trailer lends an unwelcome hand, th
 <p>
 <hr class="Journal2">
 <center>
-<a href="index.php?action=TripJournal&page=15&daterange=20041011-20041017" title="Prev Week"><<<</a>&nbsp;&nbsp;
-<b>Week</b>
+<span class='PgPrev'><a href="index.php?action=TripJournal&page=15&daterange=20041011-20041017" title="Prev Week"><<< Maine, New Hampshire</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=TripJournal&page=1&daterange=20040708-20040711" title="Washington State">1</a>
 <a href="index.php?action=TripJournal&page=2&daterange=20040712-20040718" title="Washington State, British Columbia">2</a>
 <a href="index.php?action=TripJournal&page=3&daterange=20040719-20040725" title="British Columbia, Washington State, Idaho">3</a>
@@ -138,7 +138,8 @@ At a rest-stop off the NY Turnpike a tractor-trailer lends an unwelcome hand, th
 <a href="index.php?action=TripJournal&page=20&daterange=20041115-20041121" title="Texas, New Mexico, Colorado">20</a>
 <a href="index.php?action=TripJournal&page=21&daterange=20041122-20041128" title="Colorado">21</a>
 <a href="index.php?action=TripJournal&page=22&daterange=20041129-20041205" title="Colorado, Utah">22</a>
-&nbsp;&nbsp;<a href="index.php?action=TripJournal&page=17&daterange=20041025-20041031" title="Next Week">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=TripJournal&page=17&daterange=20041025-20041031" title="Next Week">Maryland, District of Columbia,Virginia,North Carolina >>></a></span>
 <hr class="Journal2">
 <p>
 </center>

@@ -83,8 +83,8 @@ On the road once again, I make my way to Mauston, WI and settle in for the night
 <p>
 <hr class="Journal2">
 <center>
-<a href="index.php?action=TripJournal&page=7&daterange=20040816-20040822" title="Prev Week"><<<</a>&nbsp;&nbsp;
-<b>Week</b>
+<span class='PgPrev'><a href="index.php?action=TripJournal&page=7&daterange=20040816-20040822" title="Prev Week"><<< Wyoming, South Dakota</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=TripJournal&page=1&daterange=20040708-20040711" title="Washington State">1</a>
 <a href="index.php?action=TripJournal&page=2&daterange=20040712-20040718" title="Washington State, British Columbia">2</a>
 <a href="index.php?action=TripJournal&page=3&daterange=20040719-20040725" title="British Columbia, Washington State, Idaho">3</a>
@@ -107,7 +107,8 @@ On the road once again, I make my way to Mauston, WI and settle in for the night
 <a href="index.php?action=TripJournal&page=20&daterange=20041115-20041121" title="Texas, New Mexico, Colorado">20</a>
 <a href="index.php?action=TripJournal&page=21&daterange=20041122-20041128" title="Colorado">21</a>
 <a href="index.php?action=TripJournal&page=22&daterange=20041129-20041205" title="Colorado, Utah">22</a>
-&nbsp;&nbsp;<a href="index.php?action=TripJournal&page=9&daterange=20040830-20040905" title="Next Week">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=TripJournal&page=9&daterange=20040830-20040905" title="Next Week">Wisconsin, Illinois, Indiana, Ohio, Pennsylvania, New York >>></a></span>
 <hr class="Journal2">
 <p>
 </center>

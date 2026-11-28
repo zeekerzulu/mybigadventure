@@ -66,7 +66,7 @@ Tommorrow I'll tour downtown Seattle by bike.
 <p>
 <hr class="Journal2">
 <center>
-<b>Week</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=TripJournal&page=2&daterange=20040712-20040718" title="Washington State, British Columbia">2</a>
 <a href="index.php?action=TripJournal&page=3&daterange=20040719-20040725" title="British Columbia, Washington State, Idaho">3</a>
@@ -89,7 +89,8 @@ Tommorrow I'll tour downtown Seattle by bike.
 <a href="index.php?action=TripJournal&page=20&daterange=20041115-20041121" title="Texas, New Mexico, Colorado">20</a>
 <a href="index.php?action=TripJournal&page=21&daterange=20041122-20041128" title="Colorado">21</a>
 <a href="index.php?action=TripJournal&page=22&daterange=20041129-20041205" title="Colorado, Utah">22</a>
-&nbsp;&nbsp;<a href="index.php?action=TripJournal&page=2&daterange=20040712-20040718" title="Next Week">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=TripJournal&page=2&daterange=20040712-20040718" title="Next Week">Washington State, British Columbia >>></a></span>
 <hr class="Journal2">
 <p>
 </center>
