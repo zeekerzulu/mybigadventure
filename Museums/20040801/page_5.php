@@ -33,20 +33,22 @@ This is part of the Lewis and Clark Exhibit.  The placards document their impres
 The Museum has this Sparkabet exhibit going on.  Just a bunch of neon-colored paintings of shark caricatures.  I think the exhibit is rather odd and out of place, considering the closest ocean is 639 miles away according to my GPS software.
 <p>
 <center><hr>
-<a href="index.php?action=Museums&date=20040801&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Museums&date=20040801&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Museums&date=20040801&page=1">1</a>
 <a href="index.php?action=Museums&date=20040801&page=2">2</a>
 <a href="index.php?action=Museums&date=20040801&page=3">3</a>
 <a href="index.php?action=Museums&date=20040801&page=4">4</a>
 <b>5</b>
 <a href="index.php?action=Museums&date=20040801&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=Museums&date=20040801&page=6" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Museums&date=20040801&page=6" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Museums&date=20040801&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040801&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040801&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Smithsonian Institution National Air & Space Museum">Next Museum</a>
+<a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Smithsonian Institution National Air & Space Museum">Next Museum: Smithsonian Institution National Air & Space Museum</a>
 <p>
 </center>

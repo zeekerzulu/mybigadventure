@@ -62,8 +62,9 @@ There's even an exhibit of the ship's <a href="javascript:myPopup1('http://www.n
 <p>
 <center>
 <hr>
-<a href="index.php?action=Museums&date=20041028&page=12" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Museums&date=20041028&page=12" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Museums&date=20041028&page=1">1</a>
 <a href="index.php?action=Museums&date=20041028&page=2">2</a>
 <a href="index.php?action=Museums&date=20041028&page=3">3</a>
@@ -86,14 +87,14 @@ There's even an exhibit of the ship's <a href="javascript:myPopup1('http://www.n
 <a href="index.php?action=Museums&date=20041028&page=20">20</a>
 <a href="index.php?action=Museums&date=20041028&page=21">21</a>
 <a href="index.php?action=Museums&date=20041028&page=22">22</a>
-&nbsp;&nbsp;<a href="index.php?action=Museums&date=20041028&page=14" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Museums&date=20041028&page=14" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Museums&date=20041028&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041028&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041028&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Museums&date=20040801&page=1" title="Museum of the Rockies">Prev Museum</a> |
-<a href="index.php?action=Stats&stat=Museums&date=20041029&page=3" title="Smithsonian Institution National Museum of Natural History">Next Museum</a>
+<a href="index.php?action=Stats&stat=Museums&date=20040801&page=1" title="Museum of the Rockies">Prev Museum: Museum of the Rockies</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Museums&date=20041029&page=3" title="Smithsonian Institution National Museum of Natural History">Next Museum: Smithsonian Institution National Museum of Natural History</a>
 <p>
 </center>

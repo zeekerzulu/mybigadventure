@@ -28,20 +28,22 @@ As I walk around there's a faint, unpleasant smell.  I followed my nose and soon
 Looking closer at the dung, it proves to be rather nebulous.  Sort of shapeless, a blah color, just the sort of thing you'd expect it to be.  I then do a bad thing, I touch the dung.  I swear, it looks fossilized, but I think it needs 1 to 2 million more years to completely solidify.
 <p>
 <center><hr>
-<a href="index.php?action=Museums&date=20040801&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Museums&date=20040801&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Museums&date=20040801&page=1">1</a>
 <a href="index.php?action=Museums&date=20040801&page=2">2</a>
 <a href="index.php?action=Museums&date=20040801&page=3">3</a>
 <b>4</b>
 <a href="index.php?action=Museums&date=20040801&page=5">5</a>
 <a href="index.php?action=Museums&date=20040801&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=Museums&date=20040801&page=5" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Museums&date=20040801&page=5" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Museums&date=20040801&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040801&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040801&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Smithsonian Institution National Air & Space Museum">Next Museum</a>
+<a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Smithsonian Institution National Air & Space Museum">Next Museum: Smithsonian Institution National Air & Space Museum</a>
 <p>
 </center>

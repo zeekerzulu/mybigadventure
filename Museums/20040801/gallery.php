@@ -80,15 +80,17 @@ include 'renderheading.php';
 <a href="index.php?action=Pics&name=Daily/20040801/P1010184.JPG"><img src="Pics/Daily/20040801/Small/P1010184.JPG"></a>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Museums&date=20040801&page=1">1</a>
 <a href="index.php?action=Museums&date=20040801&page=2">2</a>
 <a href="index.php?action=Museums&date=20040801&page=3">3</a>
 <a href="index.php?action=Museums&date=20040801&page=4">4</a>
 <a href="index.php?action=Museums&date=20040801&page=5">5</a>
+</span>
 <a href="index.php?action=Museums&date=20040801&page=6">6</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040801&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040801&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Smithsonian Institution National Air & Space Museum">Next Museum</a>
+<a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Smithsonian Institution National Air & Space Museum">Next Museum: Smithsonian Institution National Air & Space Museum</a>
 <p>
 </center>

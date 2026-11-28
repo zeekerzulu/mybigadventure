@@ -34,19 +34,21 @@ The last exhibit I squeeze in before the Museum closes is this Rube Goldberg Mac
 The Museum proves to be interesting and fun, I especially enjoyed the dinosaur exhibit.  Too bad I don't have more time to investigate what it has to offer.  In my book, the museum rates a solid 4.5 thumbs-up out of a possible 5 thumbs.
 <p>
 <center><hr>
-<a href="index.php?action=Museums&date=20040801&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Museums&date=20040801&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Museums&date=20040801&page=1">1</a>
 <a href="index.php?action=Museums&date=20040801&page=2">2</a>
 <a href="index.php?action=Museums&date=20040801&page=3">3</a>
 <a href="index.php?action=Museums&date=20040801&page=4">4</a>
 <a href="index.php?action=Museums&date=20040801&page=5">5</a>
+</span>
 <b>6</b><hr>
 <p>
 <a href="index.php?action=Museums&date=20040801&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040801&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040801&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Smithsonian Institution National Air & Space Museum">Next Museum</a>
+<a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Smithsonian Institution National Air & Space Museum">Next Museum: Smithsonian Institution National Air & Space Museum</a>
 <p>
 </center>

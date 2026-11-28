@@ -13,16 +13,18 @@ The grave sits at the top of the hill.  The short version of a long life: Willia
 <p>
 <center>
 <hr>
-<a href="index.php?action=Museums&date=20041122&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Museums&date=20041122&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Museums&date=20041122&page=1">1</a>
 <b>2</b>
+</span>
 <hr>
 <a href="index.php?action=Museums&date=20041122&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041122&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041122&page=4#Ref3" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Museums&date=20041117&page=4" title="International UFO Museum and Research Center">Prev Museum</a><!-- |
-<a href="index.php?action=Stats&stat=Museums&date=20041124&page=6" title="Manitou Cliff Dwellings & Museum">Next Museum</a>-->
+<a href="index.php?action=Stats&stat=Museums&date=20041117&page=4" title="International UFO Museum and Research Center">Prev Museum: International UFO Museum and Research Center</a><!-- |
+<a href="index.php?action=Stats&stat=Museums&date=20041124&page=6" title="Manitou Cliff Dwellings & Museum">Next Museum: Manitou Cliff Dwellings & Museum</a>-->
 <p>
 </center>

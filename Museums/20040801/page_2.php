@@ -31,20 +31,22 @@ The fossils here are amazing.  I try to capture their placards with limited succ
 This little action scene probably didn't happen.  I'm assuming its trying to portray the T-Rex as some kind of fierce hunter.  The current theory is the dude was a scavenger.  If this meal was to be had, he sniffed it out with his exceptional nose.  Something else killed his meal, probably disease or maybe old age.  Plus look at those ridiculous arms, they are useless for hunting.
 <p>
 <center><hr>
-<a href="index.php?action=Museums&date=20040801&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Museums&date=20040801&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Museums&date=20040801&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Museums&date=20040801&page=3">3</a>
 <a href="index.php?action=Museums&date=20040801&page=4">4</a>
 <a href="index.php?action=Museums&date=20040801&page=5">5</a>
 <a href="index.php?action=Museums&date=20040801&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=Museums&date=20040801&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Museums&date=20040801&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Museums&date=20040801&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040801&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040801&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Smithsonian Institution National Air & Space Museum">Next Museum</a>
+<a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Smithsonian Institution National Air & Space Museum">Next Museum: Smithsonian Institution National Air & Space Museum</a>
 <p>
 </center>

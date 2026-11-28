@@ -46,8 +46,9 @@ Nearby I see this model of an alien spacecraft.
 <p>
 <center>
 <hr>
-<a href="index.php?action=Museums&date=20041117&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Museums&date=20041117&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Museums&date=20041117&page=1">1</a>
 <a href="index.php?action=Museums&date=20041117&page=2">2</a>
 <b>3</b>
@@ -70,12 +71,12 @@ Nearby I see this model of an alien spacecraft.
 <a href="index.php?action=Museums&date=20041117&page=20">20</a>
 <a href="index.php?action=Museums&date=20041117&page=21">21</a>
 <a href="index.php?action=Museums&date=20041117&page=22">22</a>
-&nbsp;&nbsp;<a href="index.php?action=Museums&date=20041117&page=4" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Museums&date=20041117&page=4" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Museums&date=20041117&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041117&page=1">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041117&page=7#Ref1">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Museums&date=20041029&page=3" title="Smithsonian Institute National Museum of Natural History">Prev Museum</a> |
-<a href="index.php?action=Stats&stat=Museums&date=20041122&page=5" title="Buffalo Bill Museum & Grave">Next Museum</a>
+<a href="index.php?action=Stats&stat=Museums&date=20041029&page=3" title="Smithsonian Institute National Museum of Natural History">Prev Museum: Smithsonian Institute National Museum of Natural History</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Museums&date=20041122&page=5" title="Buffalo Bill Museum & Grave">Next Museum: Buffalo Bill Museum & Grave</a>
 </center>

@@ -45,8 +45,9 @@ Here's an interesting exhibit, it's an array of fossils.  There must have been a
 <p>
 <center>
 <hr>
-<a href="index.php?action=Museums&date=20041029&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Museums&date=20041029&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Museums&date=20041029&page=1">1</a>
 <a href="index.php?action=Museums&date=20041029&page=2">2</a>
 <a href="index.php?action=Museums&date=20041029&page=3">3</a>
@@ -55,14 +56,14 @@ Here's an interesting exhibit, it's an array of fossils.  There must have been a
 <b>6</b>
 <a href="index.php?action=Museums&date=20041029&page=7">7</a>
 <a href="index.php?action=Museums&date=20041029&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Museums&date=20041029&page=7" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Museums&date=20041029&page=7" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Museums&date=20041029&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041029&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041029&page=4#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Smithsonian Institution National Air & Space Museum">Prev Museum</a> |
-<a href="index.php?action=Stats&stat=Museums&date=20041117&page=4" title="International UFO Museum and Research Center">Next Museum</a>
+<a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Smithsonian Institution National Air & Space Museum">Prev Museum: Smithsonian Institution National Air & Space Museum</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Museums&date=20041117&page=4" title="International UFO Museum and Research Center">Next Museum: International UFO Museum and Research Center</a>
 <p>
 </center>

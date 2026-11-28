@@ -34,20 +34,22 @@ At the tail-end of the fossil exhibit I discover this mechanical triceratops rid
 Checking that no one is around because getting bucked-off can be embarrasing, I put my camera on the floor then mount the dinosaur head with the intent to hold on for dear life.   As you can see, the ride is rough and very dangerous but I manage to hang on.  I tell ya, them dinos are a lot harder to ride than them bulls!
 <p>
 <center><hr>
-<a href="index.php?action=Museums&date=20040801&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Museums&date=20040801&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Museums&date=20040801&page=1">1</a>
 <a href="index.php?action=Museums&date=20040801&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=Museums&date=20040801&page=4">4</a>
 <a href="index.php?action=Museums&date=20040801&page=5">5</a>
 <a href="index.php?action=Museums&date=20040801&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=Museums&date=20040801&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Museums&date=20040801&page=4" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Museums&date=20040801&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040801&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040801&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Smithsonian Institution National Air & Space Museum">Next Museum</a>
+<a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Smithsonian Institution National Air & Space Museum">Next Museum: Smithsonian Institution National Air & Space Museum</a>
 <p>
 </center>
