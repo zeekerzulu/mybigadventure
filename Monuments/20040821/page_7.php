@@ -28,20 +28,22 @@ Parting shot of the Dungeon Room.  Certainly a thing of childhood nightmares. On
 I have to admit, I'm a bit jaded when it comes to exploring caves.  When I was a kid my family and I took a road trip to Arizona and on the way we toured Carlsbad Caverns in New Mexico.  To but it bluntly, Jewel Cave looks pretty tarnished compared to Carlsbad.  But in all fairness, Jewel Cave certainly has its jewels with all the calcium calcite we encountered.  I rate my Lantern Tour of Jewel Cave a 4 thumbs-up out of a possible 5 thumbs.
 <p>
 <center><hr>
-<a href="index.php?action=Monuments&date=20040821&page=6" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Monuments&date=20040821&page=6" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Monuments&date=20040821&page=1">1</a>
 <a href="index.php?action=Monuments&date=20040821&page=2">2</a>
 <a href="index.php?action=Monuments&date=20040821&page=3">3</a>
 <a href="index.php?action=Monuments&date=20040821&page=4">4</a>
 <a href="index.php?action=Monuments&date=20040821&page=5">5</a>
 <a href="index.php?action=Monuments&date=20040821&page=6">6</a>
+</span>
 <b>7</b><hr>
 <p>
 <a href="index.php?action=Monuments&date=20040821&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040821&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040821&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Monuments&date=20040818&page=2" title="Devils Tower National Monument">Prev Monument</a>   |
-<a href="index.php?action=Stats&stat=Monuments&date=20041021&page=4" title="Pilgrim Monument">Next Monument</a>
+<a href="index.php?action=Stats&stat=Monuments&date=20040818&page=2" title="Devils Tower National Monument">Prev Monument: Devils Tower National Monument</a>   |
+<a href="index.php?action=Stats&stat=Monuments&date=20041021&page=4" title="Pilgrim Monument">Next Monument: Pilgrim Monument</a>
 </center>

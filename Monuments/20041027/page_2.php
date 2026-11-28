@@ -43,16 +43,18 @@ Unfortunately, since I cannot get into the monument, my tour has quickly come an
 <p>
 <center>
 <hr>
-<a href="index.php?action=Monuments&date=20041027&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Monuments&date=20041027&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Monuments&date=20041027&page=1">1</a>
 <b>2</b>
+</span>
 <hr>
 <p>
 <a href="index.php?action=Monuments&date=20041027&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041027&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041027&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Monuments&date=20041023&page=5" title="National Monument to the Forefathers">Prev Monument</a> <!-- |
+<a href="index.php?action=Stats&stat=Monuments&date=20041023&page=5" title="National Monument to the Forefathers">Prev Monument: National Monument to the Forefathers</a> <!-- |
 <a href="index.php?action=Stats&stat=Monuments&date=2004&page=7" title="">Next Monument</a> -->
 </center>

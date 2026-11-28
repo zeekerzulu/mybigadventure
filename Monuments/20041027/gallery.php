@@ -31,12 +31,14 @@ include 'renderheading.php';
 <p>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Monuments&date=20041027&page=1">1</a>
 <a href="index.php?action=Monuments&date=20041027&page=2">2</a>
+</span>
 <hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20041027&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041027&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Monuments&date=20041027&page=5" title="National Monument to the Forefathers">Prev Monument</a> <!-- |
+<a href="index.php?action=Stats&stat=Monuments&date=20041027&page=5" title="National Monument to the Forefathers">Prev Monument: National Monument to the Forefathers</a> <!-- |
 <a href="index.php?action=Stats&stat=Monuments&date=2004&page=7" title="">Next Monument</a> -->
 </center>

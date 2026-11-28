@@ -50,15 +50,17 @@ Construction of the monument was on-going for 6 straight years, until many citiz
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Monuments&date=20041027&page=2">2</a>
-&nbsp;&nbsp;<a href="index.php?action=Monuments&date=20041027&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Monuments&date=20041027&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Monuments&date=20041027&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041027&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041027&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Monuments&date=20041023&page=5" title="National Monument to the Forefathers">Prev Monument</a> <!-- |
+<a href="index.php?action=Stats&stat=Monuments&date=20041023&page=5" title="National Monument to the Forefathers">Prev Monument: National Monument to the Forefathers</a> <!-- |
 <a href="index.php?action=Stats&stat=Monuments&date=2004&page=7" title="">Next Monument</a> -->
 </center>

@@ -41,21 +41,22 @@ The time has arrived to descent the tower.  Looking down the stairwell proves to
 <p>
 <center>
 <hr>
-<a href="index.php?action=Monuments&date=20041021&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Monuments&date=20041021&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Monuments&date=20041021&page=1">1</a>
 <a href="index.php?action=Monuments&date=20041021&page=2">2</a>
 <a href="index.php?action=Monuments&date=20041021&page=3">3</a>
 <b>4</b>
 <a href="index.php?action=Monuments&date=20041021&page=5">5</a>
 <a href="index.php?action=Monuments&date=20041021&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=Monuments&date=20041021&page=5" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Monuments&date=20041021&page=5" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Monuments&date=20041021&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041021&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=Sites&date=20041021&page=11#Ref1" title="Sight Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Monuments&date=20040821&page=3" title="Jewel Cave National Monument">Prev Monument</a> |
-<a href="index.php?action=Stats&stat=Monuments&date=20041021&page=5" title="National Monument to the Forefathers">Next Monument</a>
+<a href="index.php?action=Stats&stat=Monuments&date=20040821&page=3" title="Jewel Cave National Monument">Prev Monument: Jewel Cave National Monument</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Monuments&date=20041021&page=5" title="National Monument to the Forefathers">Next Monument: National Monument to the Forefathers</a>
 </center>

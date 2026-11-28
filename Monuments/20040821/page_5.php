@@ -29,8 +29,9 @@ The cave is rather uncolorful and a little creepy.  However, it's fun creeping a
 The guide tells us there are bats in the cave.  I don't recall seeing any during the tour, but as I review my photos back at the van I hit paydirt.  I caught this little rascal as he was fluttering around.
 <p>
 <center><hr>
-<a href="index.php?action=Monuments&date=20040821&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Monuments&date=20040821&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Monuments&date=20040821&page=1">1</a>
 <a href="index.php?action=Monuments&date=20040821&page=2">2</a>
 <a href="index.php?action=Monuments&date=20040821&page=3">3</a>
@@ -38,12 +39,13 @@ The guide tells us there are bats in the cave.  I don't recall seeing any during
 <b>5</b>
 <a href="index.php?action=Monuments&date=20040821&page=6">6</a>
 <a href="index.php?action=Monuments&date=20040821&page=7">7</a>
-&nbsp;&nbsp;<a href="index.php?action=Monuments&date=20040821&page=6" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Monuments&date=20040821&page=6" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Monuments&date=20040821&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040821&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040821&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Monuments&date=20040818&page=2" title="Devils Tower National Monument">Prev Monument</a>   |
-<a href="index.php?action=Stats&stat=Monuments&date=20041021&page=4" title="Pilgrim Monument">Next Monument</a>
+<a href="index.php?action=Stats&stat=Monuments&date=20040818&page=2" title="Devils Tower National Monument">Prev Monument: Devils Tower National Monument</a>   |
+<a href="index.php?action=Stats&stat=Monuments&date=20041021&page=4" title="Pilgrim Monument">Next Monument: Pilgrim Monument</a>
 </center>

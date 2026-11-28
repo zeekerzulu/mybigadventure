@@ -66,16 +66,17 @@ Now that's odd, it says the monument is privately owned?  Hopefully the owner do
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Monuments&date=20041023&page=2">2</a>
 <a href="index.php?action=Monuments&date=20041023&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=Monuments&date=20041023&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Monuments&date=20041023&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Monuments&date=20041023&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041023&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041023&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Monuments&date=20041021&page=4" title="Pilgrim Monument">Prev Monument</a> |
-<a href="index.php?action=Stats&stat=Monuments&date=20041027&page=6" title="The Washington Monument">Next Monument</a>
+<a href="index.php?action=Stats&stat=Monuments&date=20041021&page=4" title="Pilgrim Monument">Prev Monument: Pilgrim Monument</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Monuments&date=20041027&page=6" title="The Washington Monument">Next Monument: The Washington Monument</a>
 </center>

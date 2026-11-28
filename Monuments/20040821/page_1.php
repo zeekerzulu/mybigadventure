@@ -48,6 +48,7 @@ All tours are guided.  One has to be prepared for chilly temperatures, a constan
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Monuments&date=20040821&page=2">2</a>
 <a href="index.php?action=Monuments&date=20040821&page=3">3</a>
@@ -55,12 +56,13 @@ All tours are guided.  One has to be prepared for chilly temperatures, a constan
 <a href="index.php?action=Monuments&date=20040821&page=5">5</a>
 <a href="index.php?action=Monuments&date=20040821&page=6">6</a>
 <a href="index.php?action=Monuments&date=20040821&page=7">7</a>
-&nbsp;&nbsp;<a href="index.php?action=Monuments&date=20040821&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Monuments&date=20040821&page=2" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Monuments&date=20040821&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040821&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040821&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Monuments&date=20040818&page=2" title="Devils Tower National Monument">Prev Monument</a>   |
-<a href="index.php?action=Stats&stat=Monuments&date=20041021&page=4" title="Pilgrim Monument">Next Monument</a>
+<a href="index.php?action=Stats&stat=Monuments&date=20040818&page=2" title="Devils Tower National Monument">Prev Monument: Devils Tower National Monument</a>   |
+<a href="index.php?action=Stats&stat=Monuments&date=20041021&page=4" title="Pilgrim Monument">Next Monument: Pilgrim Monument</a>
 </center>

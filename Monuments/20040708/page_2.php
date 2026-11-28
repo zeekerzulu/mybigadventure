@@ -28,15 +28,17 @@ I've included two topography maps from my DeLorme GPS software.  The first is a 
 That concludes my tour of Mount St. Helens National Volcanic Monument.  The tour was a terse one but you just can't beat a volcano when it comes to piquing one's interest.  I rate my tour a 5 thumbs-up, a perfect rating!
 <p>
 <center><hr>
-<a href="index.php?action=Monuments&date=20040708&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Monuments&date=20040708&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Monuments&date=20040708&page=1">1</a>
+</span>
 <b>2</b><hr>
 <p>
 <a href="index.php?action=Monuments&date=20040708&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040708&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040708&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Monuments&date=20040818&page=2" title="Devils Tower National Monument">Next Monument</a> 
+<a href="index.php?action=Stats&stat=Monuments&date=20040818&page=2" title="Devils Tower National Monument">Next Monument: Devils Tower National Monument</a> 
 <p>
 </center>
