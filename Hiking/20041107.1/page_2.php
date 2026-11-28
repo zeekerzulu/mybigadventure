@@ -43,19 +43,20 @@ Going in the correct direction now, I make my way downhill.  So far, the trail k
 <p>
 <center>
 <hr>
-<a href="index.php?action=Hiking&date=20041107.1&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Hiking&date=20041107.1&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Hiking&date=20041107.1&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Hiking&date=20041107.1&page=3">3</a>
 <a href="index.php?action=Hiking&date=20041107.1&page=4">4</a>
 <a href="index.php?action=Hiking&date=20041107.1&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Hiking&date=20041107.1&page=3" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Hiking&date=20041107.1&page=3" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Hiking&date=20041107.1&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041107&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=Parks&date=20041107&page=6#Ref1" title="Park Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Hiking&date=20041017&page=8" title="Pleasant Mountain">Prev Hike</a> |
-<a href="index.php?action=Stats&stat=Hiking&date=20041107.2&page=10" title="Clingmans Dome">Next Hike</a>
+<a href="index.php?action=Stats&stat=Hiking&date=20041017&page=8" title="Pleasant Mountain">Prev Hike: Pleasant Mountain</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Hiking&date=20041107.2&page=10" title="Clingmans Dome">Next Hike: Clingmans Dome</a>
 </center>

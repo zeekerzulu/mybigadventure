@@ -40,8 +40,9 @@ After a bit more hiking, and, at one point, some backtracking because we lost tr
 <p>
 <center>
 <hr>
-<a href="index.php?action=Hiking&date=20041009&page=12" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Hiking&date=20041009&page=12" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Hiking&date=20041009&page=1">1</a>
 <a href="index.php?action=Hiking&date=20041009&page=2">2</a>
 <a href="index.php?action=Hiking&date=20041009&page=3">3</a>
@@ -55,6 +56,7 @@ After a bit more hiking, and, at one point, some backtracking because we lost tr
 <a href="index.php?action=Hiking&date=20041009&page=11">11</a>
 <a href="index.php?action=Hiking&date=20041009&page=12">12</a>
 <b>13</b>
+</span>
 <a href="index.php?action=Hiking&date=20041009&page=14">14</a>&nbsp;&nbsp;<a href="index.php?action=Hiking&date=20041009&page=14" title="Next Page">>>></a>
 <hr>
 <p>
@@ -62,6 +64,5 @@ After a bit more hiking, and, at one point, some backtracking because we lost tr
 <p>
 <a href="index.php?action=DailyEvents&date=20041009&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041009&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Hiking&date=20041005&page=6" title="Cadillac Mountain">Prev Hike</a> |
-<a href="index.php?action=Stats&stat=Hiking&date=20041017&page=8" title="Pleasant Mountain">Next Hike</a>
+<a href="index.php?action=Stats&stat=Hiking&date=20041005&page=6" title="Cadillac Mountain">Prev Hike: Cadillac Mountain</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Hiking&date=20041017&page=8" title="Pleasant Mountain">Next Hike: Pleasant Mountain</a>
 </center>

@@ -47,8 +47,9 @@ I must say, it's good to be down off the mountain.  In summary, it was a tough h
 <p>
 <center>
 <hr>
-<a href="index.php?action=Hiking&date=20041009&page=13" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Hiking&date=20041009&page=13" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Hiking&date=20041009&page=1">1</a>
 <a href="index.php?action=Hiking&date=20041009&page=2">2</a>
 <a href="index.php?action=Hiking&date=20041009&page=3">3</a>
@@ -63,12 +64,12 @@ I must say, it's good to be down off the mountain.  In summary, it was a tough h
 <a href="index.php?action=Hiking&date=20041009&page=12">12</a>
 <a href="index.php?action=Hiking&date=20041009&page=13">13</a>
 <b>14</b>
+</span>
 <hr>
 <p>
 <a href="index.php?action=Hiking&date=20041009&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041009&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041009&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Hiking&date=20041005&page=6" title="Cadillac Mountain">Prev Hike</a> |
-<a href="index.php?action=Stats&stat=Hiking&date=20041017&page=8" title="Pleasant Mountain">Next Hike</a>
+<a href="index.php?action=Stats&stat=Hiking&date=20041005&page=6" title="Cadillac Mountain">Prev Hike: Cadillac Mountain</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Hiking&date=20041017&page=8" title="Pleasant Mountain">Next Hike: Pleasant Mountain</a>
 </center>

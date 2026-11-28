@@ -19,17 +19,19 @@ My hike up to Clingmans Dome proved to be short but sweet.  Atop its observation
 <p>
 <center>
 <hr>
-<a href="index.php?action=Hiking&date=20041107.2&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Hiking&date=20041107.2&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Hiking&date=20041107.2&page=1">1</a>
 <a href="index.php?action=Hiking&date=20041107.2&page=2">2</a>
 <a href="index.php?action=Hiking&date=20041107.2&page=3">3</a>
 <b>4</b>
+</span>
 <hr>
 <a href="index.php?action=Hiking&date=20041107.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041107&page=1" title="Travel Log">Travel Log</a> | <a href="index.php?action=Parks&date=20041107&page=6#Ref2" title="Park Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Hiking&date=20041107.1&page=9" title="Andrews Bald">Prev Hike</a><!-- |
+<a href="index.php?action=Stats&stat=Hiking&date=20041107.1&page=9" title="Andrews Bald">Prev Hike: Andrews Bald</a><!-- |
 <a href="index.php?action=Stats&stat=Hiking&date=NextDate&page=1" title="">Next Hike</a>-->
 </center>

@@ -197,6 +197,7 @@ include 'renderheading.php';
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Hiking&date=20041005&page=1">1</a>
 <a href="index.php?action=Hiking&date=20041005&page=2">2</a>
 <a href="index.php?action=Hiking&date=20041005&page=3">3</a>
@@ -210,10 +211,10 @@ include 'renderheading.php';
 <a href="index.php?action=Hiking&date=20041005&page=11">11</a>
 <a href="index.php?action=Hiking&date=20041005&page=12">12</a>
 <a href="index.php?action=Hiking&date=20041005&page=13">13</a>
+</span>
 <hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20041005&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041005&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Hiking&date=20040923&page=5" title="Mount Marcy">Prev Hike</a> |
-<a href="index.php?action=Stats&stat=Hiking&date=20041009&page=7" title="Mount Chocorua">Next Hike</a>
+<a href="index.php?action=Stats&stat=Hiking&date=20040923&page=5" title="Mount Marcy">Prev Hike: Mount Marcy</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Hiking&date=20041009&page=7" title="Mount Chocorua">Next Hike: Mount Chocorua</a>
 </center>

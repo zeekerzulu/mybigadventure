@@ -20,15 +20,16 @@ Well sorry folks, not many pictures on this hike.  My disposable film camera has
 Out of a possible 5 thumbs, I give this hike a rating of 4 thumbs-up.
 <p>
 <center><hr>
-<a href="index.php?action=Hiking&date=20040824.2&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Hiking&date=20040824.2&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Hiking&date=20040824.2&page=1">1</a>
+</span>
 <b>2</b><hr>
 <p>
 <a href="index.php?action=Hiking&date=20040824.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040824&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040824&page=2#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Hiking&date=20040824.1&page=3" title="Notch Trail">Prev Hike</a> |
-<a href="index.php?action=Stats&stat=Hiking&date=20040923&page=5" title="Mount Marcy">Next Hike</a>
+<a href="index.php?action=Stats&stat=Hiking&date=20040824.1&page=3" title="Notch Trail">Prev Hike: Notch Trail</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Hiking&date=20040923&page=5" title="Mount Marcy">Next Hike: Mount Marcy</a>
 </center>

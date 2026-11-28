@@ -28,8 +28,9 @@ At the trail sign I hang a left then quickly realize it is at this junction wher
 Arriving at a high meadow and the slope starts to level out a bit.
 <p>
 <center><hr>
-<a href="index.php?action=Hiking&date=20040807.1&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Hiking&date=20040807.1&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Hiking&date=20040807.1&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Hiking&date=20040807.1&page=3">3</a>
@@ -38,11 +39,12 @@ Arriving at a high meadow and the slope starts to level out a bit.
 <a href="index.php?action=Hiking&date=20040807.1&page=6">6</a>
 <a href="index.php?action=Hiking&date=20040807.1&page=7">7</a>
 <a href="index.php?action=Hiking&date=20040807.1&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Hiking&date=20040807.1&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Hiking&date=20040807.1&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Hiking&date=20040807.1&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040807&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040807&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Hiking&date=20040807.2&page=2" title="Bunsen Peak">Next Hike</a>
+<a href="index.php?action=Stats&stat=Hiking&date=20040807.2&page=2" title="Bunsen Peak">Next Hike: Bunsen Peak</a>
 </center>

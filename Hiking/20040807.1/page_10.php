@@ -42,8 +42,9 @@ I rate my hike of Sepulcher Mountain a solid 9 out of a 10.
 <p>
 <p>
 <center><hr>
-<a href="index.php?action=Hiking&date=20040807.1&page=9" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Hiking&date=20040807.1&page=9" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Hiking&date=20040807.1&page=1">1</a>
 <a href="index.php?action=Hiking&date=20040807.1&page=2">2</a>
 <a href="index.php?action=Hiking&date=20040807.1&page=3">3</a>
@@ -53,11 +54,12 @@ I rate my hike of Sepulcher Mountain a solid 9 out of a 10.
 <a href="index.php?action=Hiking&date=20040807.1&page=7">7</a>
 <a href="index.php?action=Hiking&date=20040807.1&page=8">8</a>
 <a href="index.php?action=Hiking&date=20040807.1&page=9">9</a>
+</span>
 <b>10</b><hr>
 <p>
 <a href="index.php?action=Hiking&date=20040807.1&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040807&page=1">Travel Log</a>
 <p>
-<a href="index.php?action=Hiking&date=20040807.2&page=1" title="Bunsen Peak">Next Hike</a>
+<a href="index.php?action=Hiking&date=20040807.2&page=1" title="Bunsen Peak">Next Hike: Bunsen Peak</a>
 </center>

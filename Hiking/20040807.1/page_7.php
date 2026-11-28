@@ -26,8 +26,9 @@ We all agree to stick together and as we make our way down the mountainside in s
 As we make our way down in search of the trail, every once in a while we see a faint remnant of a trail, which perhaps is only in our imaginations for many false leads are encountered and discarded.  After a while of this trial-and-error we decide to just blaze our way down the mountainside in the hope of eventually picking up the trail that we all had come up on.
 <p>
 <center><hr>
-<a href="index.php?action=Hiking&date=20040807.1&page=6" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Hiking&date=20040807.1&page=6" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Hiking&date=20040807.1&page=1">1</a>
 <a href="index.php?action=Hiking&date=20040807.1&page=2">2</a>
 <a href="index.php?action=Hiking&date=20040807.1&page=3">3</a>
@@ -36,11 +37,12 @@ As we make our way down in search of the trail, every once in a while we see a f
 <a href="index.php?action=Hiking&date=20040807.1&page=6">6</a>
 <b>7</b>
 <a href="index.php?action=Hiking&date=20040807.1&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Hiking&date=20040807.1&page=8" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Hiking&date=20040807.1&page=8" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Hiking&date=20040807.1&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040807&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040807&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Hiking&date=20040807.2&page=2" title="Bunsen Peak">Next Hike</a>
+<a href="index.php?action=Stats&stat=Hiking&date=20040807.2&page=2" title="Bunsen Peak">Next Hike: Bunsen Peak</a>
 </center>

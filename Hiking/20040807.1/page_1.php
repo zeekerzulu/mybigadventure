@@ -49,6 +49,7 @@ Immediately to my left I see the edge of a spring terrace, one of many at Mammot
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Hiking&date=20040807.1&page=2">2</a>
 <a href="index.php?action=Hiking&date=20040807.1&page=3">3</a>
@@ -57,11 +58,12 @@ Immediately to my left I see the edge of a spring terrace, one of many at Mammot
 <a href="index.php?action=Hiking&date=20040807.1&page=6">6</a>
 <a href="index.php?action=Hiking&date=20040807.1&page=7">7</a>
 <a href="index.php?action=Hiking&date=20040807.1&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Hiking&date=20040807.1&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Hiking&date=20040807.1&page=2" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Hiking&date=20040807.1&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040807&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040807&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Hiking&date=20040807.2&page=2" title="Bunsen Peak">Next Hike</a>
+<a href="index.php?action=Stats&stat=Hiking&date=20040807.2&page=2" title="Bunsen Peak">Next Hike: Bunsen Peak</a>
 </center>

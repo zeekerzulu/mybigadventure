@@ -16,20 +16,21 @@ In summary the hike up Bunsen Peak provided great views and a good workout.  The
 I give my hike to Bunsen Peak 4 thumbs-up out of a possible 5 thumbs.
 <p>
 <center><hr>
-<a href="index.php?action=Hiking&date=20040807.2&page=6" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Hiking&date=20040807.2&page=6" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Hiking&date=20040807.2&page=1">1</a>
 <a href="index.php?action=Hiking&date=20040807.2&page=2">2</a>
 <a href="index.php?action=Hiking&date=20040807.2&page=3">3</a>
 <a href="index.php?action=Hiking&date=20040807.2&page=4">4</a>
 <a href="index.php?action=Hiking&date=20040807.2&page=5">5</a>
 <a href="index.php?action=Hiking&date=20040807.2&page=6">6</a>
+</span>
 <b>7</b><hr>
 <p>
 <a href="index.php?action=Hiking&date=20040807.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040807&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040807&page=5#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Hiking&date=20040807.1&page=1" title="Sepulcher Mountain">Prev Hike</a> |
-<a href="index.php?action=Stats&stat=Hiking&date=20040824.1&page=3" title="Notch Trail">Next Hike</a>
+<a href="index.php?action=Stats&stat=Hiking&date=20040807.1&page=1" title="Sepulcher Mountain">Prev Hike: Sepulcher Mountain</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Hiking&date=20040824.1&page=3" title="Notch Trail">Next Hike: Notch Trail</a>
 </center>

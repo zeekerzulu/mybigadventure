@@ -49,6 +49,7 @@ The fall foliage is all around me as I make my way to the trailhead.
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Hiking&date=20041005&page=2">2</a>
 <a href="index.php?action=Hiking&date=20041005&page=3">3</a>
@@ -62,13 +63,13 @@ The fall foliage is all around me as I make my way to the trailhead.
 <a href="index.php?action=Hiking&date=20041005&page=11">11</a>
 <a href="index.php?action=Hiking&date=20041005&page=12">12</a>
 <a href="index.php?action=Hiking&date=20041005&page=13">13</a>
-&nbsp;&nbsp;<a href="index.php?action=Hiking&date=20041005&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Hiking&date=20041005&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Hiking&date=20041005&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041005&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041005&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Hiking&date=20040923&page=5" title="Mount Marcy">Prev Hike</a> |
-<a href="index.php?action=Stats&stat=Hiking&date=20041009&page=7" title="Mount Chocorua">Next Hike</a>
+<a href="index.php?action=Stats&stat=Hiking&date=20040923&page=5" title="Mount Marcy">Prev Hike: Mount Marcy</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Hiking&date=20041009&page=7" title="Mount Chocorua">Next Hike: Mount Chocorua</a>
 </center>

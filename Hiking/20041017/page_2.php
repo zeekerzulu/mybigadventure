@@ -36,19 +36,21 @@ The further up the mountain we go, the more rocky the terrain gets.
 <p>
 <center>
 <hr>
-<a href="index.php?action=Hiking&date=20041017&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Hiking&date=20041017&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Hiking&date=20041017&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Hiking&date=20041017&page=3">3</a>
 <a href="index.php?action=Hiking&date=20041017&page=4">4</a>
 <a href="index.php?action=Hiking&date=20041017&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Hiking&date=20041017&page=3" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Hiking&date=20041017&page=3" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Hiking&date=20041017&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041017&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041017&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Hiking&date=20041009&page=7" title="Mount Chocorua">Prev Hike</a> | <a href="index.php?action=Stats&stat=Hiking&date=20041107.1&page=9" title="Andrews Bald">Next Hike</a>
+<a href="index.php?action=Stats&stat=Hiking&date=20041009&page=7" title="Mount Chocorua">Prev Hike: Mount Chocorua</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Hiking&date=20041107.1&page=9" title="Andrews Bald">Next Hike: Andrews Bald</a>
 </center>

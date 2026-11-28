@@ -33,8 +33,9 @@ A nice view looking to the northwest.
 <p>
 <center>
 <hr>
-<a href="index.php?action=Hiking&date=20040923&page=18" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Hiking&date=20040923&page=18" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Hiking&date=20040923&page=1">1</a>
 <a href="index.php?action=Hiking&date=20040923&page=2">2</a>
 <a href="index.php?action=Hiking&date=20040923&page=3">3</a>
@@ -60,13 +61,13 @@ A nice view looking to the northwest.
 <a href="index.php?action=Hiking&date=20040923&page=23">23</a>
 <a href="index.php?action=Hiking&date=20040923&page=24">24</a>
 <a href="index.php?action=Hiking&date=20040923&page=25">25</a>
-&nbsp;&nbsp;<a href="index.php?action=Hiking&date=20040923&page=20" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Hiking&date=20040923&page=20" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Hiking&date=20040923&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040923&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040923&page=6#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Hiking&date=20040824.2&page=4" title="Saddle Pass Trail">Prev Hike</a> |
-<a href="index.php?action=Stats&stat=Hiking&date=20041005&page=6" title="Cadillac Mountain">Next Hike</a>
+<a href="index.php?action=Stats&stat=Hiking&date=20040824.2&page=4" title="Saddle Pass Trail">Prev Hike: Saddle Pass Trail</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Hiking&date=20041005&page=6" title="Cadillac Mountain">Next Hike: Cadillac Mountain</a>
 </center>

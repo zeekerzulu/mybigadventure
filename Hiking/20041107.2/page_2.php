@@ -44,18 +44,20 @@ Finally, I've reached trail's end.  Wow, that's a pretty <a href="index.php?acti
 <p>
 <center>
 <hr>
-<a href="index.php?action=Hiking&date=20041107.2&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Hiking&date=20041107.2&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Hiking&date=20041107.2&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Hiking&date=20041107.2&page=3">3</a>
 <a href="index.php?action=Hiking&date=20041107.2&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=Hiking&date=20041107.2&page=3" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Hiking&date=20041107.2&page=3" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Hiking&date=20041107.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041107&page=1" title="Travel Log">Travel Log</a> | <a href="index.php?action=Parks&date=20041107&page=6#Ref2" title="Park Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Hiking&date=20041107.1&page=9" title="Andrews Bald">Prev Hike</a><!-- |
+<a href="index.php?action=Stats&stat=Hiking&date=20041107.1&page=9" title="Andrews Bald">Prev Hike: Andrews Bald</a><!-- |
 <a href="index.php?action=Stats&stat=Hiking&date=NextDate&page=1" title="">Next Hike</a>-->
 </center>

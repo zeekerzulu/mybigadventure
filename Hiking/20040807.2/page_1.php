@@ -47,6 +47,7 @@ Starting out on the hike I pass by an information board. Probably 95% if the tim
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Hiking&date=20040807.2&page=2">2</a>
 <a href="index.php?action=Hiking&date=20040807.2&page=3">3</a>
@@ -54,12 +55,12 @@ Starting out on the hike I pass by an information board. Probably 95% if the tim
 <a href="index.php?action=Hiking&date=20040807.2&page=5">5</a>
 <a href="index.php?action=Hiking&date=20040807.2&page=6">6</a>
 <a href="index.php?action=Hiking&date=20040807.2&page=7">7</a>
-&nbsp;&nbsp;<a href="index.php?action=Hiking&date=20040807.2&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Hiking&date=20040807.2&page=2" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Hiking&date=20040807.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040807&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040807&page=5#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Hiking&date=20040807.1&page=1" title="Sepulcher Mountain">Prev Hike</a> |
-<a href="index.php?action=Stats&stat=Hiking&date=20040824.1&page=3" title="Notch Trail">Next Hike</a>
+<a href="index.php?action=Stats&stat=Hiking&date=20040807.1&page=1" title="Sepulcher Mountain">Prev Hike: Sepulcher Mountain</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Hiking&date=20040824.1&page=3" title="Notch Trail">Next Hike: Notch Trail</a>
 </center>
