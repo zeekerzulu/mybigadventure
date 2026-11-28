@@ -1012,14 +1012,17 @@ body {
   .PgPrev, .PgNext {
     display: block;
     text-align: left;
-    margin: 6px 0;
+    margin: 0;
   }
   .PgNums {
     display: block;
     max-width: 350px;
-    margin: 4px 0;
+    margin: 0;
     line-height: 36px;
     text-align: left;
+  }
+  .PgNums b {
+    font-size: 1em;
   }
   .PgNums a, .PgNums b {
     display: inline-block;
