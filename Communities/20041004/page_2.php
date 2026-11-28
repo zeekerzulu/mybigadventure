@@ -24,16 +24,17 @@ Yowza, I'm in Victorian House Heaven.  Montpelier has its fair share of them and
 Times up!  Time to push on down the road.  My short stay in Montpelier has been both scenic and enjoyable.  As I leave I'm left with a feeling that I could see myself living here, if only for a little while.  Only problem is it snows here way too much in the winter for my taste, effectively slotting this community in my minds-eye as a great destination to visit outside the winter season.  I rate my tour of Montpelier, Vermont a solid 4.5 thumbs-up.
 <p>
 <center><hr>
-<a href="index.php?action=Communities&date=20041004&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Communities&date=20041004&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20041004&page=1">1</a>
+</span>
 <b>2</b><hr>
 <p>
 <a href="index.php?action=Communities&date=20041004&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041004&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041004&page=6#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20040924&page=6" title="Lake Placid, New York">Prev Community</a> |
-<a href="index.php?action=Stats&stat=Communities&date=20041005&page=8" title="Bar Harbor, Maine">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20040924&page=6" title="Lake Placid, New York">Prev Community: Lake Placid, New York</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Communities&date=20041005&page=8" title="Bar Harbor, Maine">Next Community: Bar Harbor, Maine</a>
 <p>
 </center>

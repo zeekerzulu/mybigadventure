@@ -39,15 +39,17 @@ include 'renderheading.php';
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20040712&page=1">1</a>
 <a href="index.php?action=Communities&date=20040712&page=2">2</a>
 <a href="index.php?action=Communities&date=20040712&page=3">3</a>
+</span>
 <a href="index.php?action=Communities&date=20040712&page=4">4</a><hr>
 <p>
 <a href="index.php?action=Communities&date=20040712&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040712&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040712&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20040716&page=2" title="Vancouver, British Columbia">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20040716&page=2" title="Vancouver, British Columbia">Next Community: Vancouver, British Columbia</a>
 <p>
 </center>

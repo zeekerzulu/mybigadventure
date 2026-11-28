@@ -12,8 +12,9 @@ Well that concludes my tour of Oakfield, NY, my old childhood stomping grounds. 
 I rate my tour of Oakfield, NY a 5 thumbs-up, a perfect rating!  Of course I'm going to give Oakfield a perfect score.  Not only is it a part of my history, it's also a part of me.
 <p>
 <center><hr>
-<a href="index.php?action=Communities&date=20040916&page=14" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Communities&date=20040916&page=14" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20040916&page=1">1</a>
 <a href="index.php?action=Communities&date=20040916&page=2">2</a>
 <a href="index.php?action=Communities&date=20040916&page=3">3</a>
@@ -28,13 +29,13 @@ I rate my tour of Oakfield, NY a 5 thumbs-up, a perfect rating!  Of course I'm g
 <a href="index.php?action=Communities&date=20040916&page=12">12</a>
 <a href="index.php?action=Communities&date=20040916&page=13">13</a>
 <a href="index.php?action=Communities&date=20040916&page=14">14</a>
+</span>
 <b>15</b><hr>
 <p>
 <a href="index.php?action=Communities&date=20040916&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040916&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040916&page=3#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20040808&page=4" title="Jackson, Wyoming">Prev Community</a> |
-<a href="index.php?action=Stats&stat=Communities&date=20040924&page=6" title="Lake Placid, New York">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20040808&page=4" title="Jackson, Wyoming">Prev Community: Jackson, Wyoming</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Communities&date=20040924&page=6" title="Lake Placid, New York">Next Community: Lake Placid, New York</a>
 <p>
 </center>

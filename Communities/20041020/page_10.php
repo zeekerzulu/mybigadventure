@@ -51,8 +51,9 @@ As night takes hold, I witness a spectacular fireworks display.  Not knowing wha
 <p>
 <center>
 <hr>
-<a href="index.php?action=Communities&date=20041020&page=9" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Communities&date=20041020&page=9" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20041020&page=1">1</a>
 <a href="index.php?action=Communities&date=20041020&page=2">2</a>
 <a href="index.php?action=Communities&date=20041020&page=3">3</a>
@@ -64,13 +65,14 @@ As night takes hold, I witness a spectacular fireworks display.  Not knowing wha
 <a href="index.php?action=Communities&date=20041020&page=9">9</a>
 <b>10</b>
 <a href="index.php?action=Communities&date=20041020&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=Communities&date=20041020&page=11" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Communities&date=20041020&page=11" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Communities&date=20041020&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041020&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20041005&page=8" title="Bar Harbor, Maine">Prev Community</a>  | <a href="index.php?action=Stats&stat=Communities&date=20041025&page=10" title="Washington, D.C.">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20041005&page=8" title="Bar Harbor, Maine">Prev Community: Bar Harbor, Maine</a>  | <a href="index.php?action=Stats&stat=Communities&date=20041025&page=10" title="Washington, D.C.">Next Community: Washington, D.C.</a>
 <p>
 </center>

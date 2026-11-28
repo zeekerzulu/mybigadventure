@@ -25,7 +25,7 @@ include 'renderheading.php';
 <p>
 <a href="index.php?action=DailyEvents&date=20041122&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041122&page=2#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20041119.2&page=14" title="Taos Pueblo, New Mexico">Prev Community</a><!-- |
-<a href="index.php?action=Stats&stat=Communities&date=20041125&page=16" title="Denver, Colorado">Next Community</a>-->
+<a href="index.php?action=Stats&stat=Communities&date=20041119.2&page=14" title="Taos Pueblo, New Mexico">Prev Community: Taos Pueblo, New Mexico</a><!-- |
+<a href="index.php?action=Stats&stat=Communities&date=20041125&page=16" title="Denver, Colorado">Next Community: Denver, Colorado</a>-->
 <p>
 </center>

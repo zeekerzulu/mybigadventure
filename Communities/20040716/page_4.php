@@ -26,21 +26,22 @@ My tour of Vancouver continues. Today I'll be visiting Vancouver's Chinatown.  A
 Vancouver's Chinatown is the largest in Canada and second largest in North America, coming in a close second to San Francisco's Chinatown.  Chinese immigration to Vancouver started in the late 19th century in support of road and railroad building.  There is a sad history of racist descrimination against the Chinese, however, so much so that in 1923 a new immigration act disallowing Chinese immigration to Canada was enacted.  It wasn't until 44 years later that the act was reversed and immigration from China was allowed once again.  The 1986 World Expo again attracted new Chinese immigration, mainly from Hongkong, leading to one of the city's nicknames, "Hongkouver."
 <p>
 <center><hr>
-<a href="index.php?action=Communities&date=20040716&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Communities&date=20040716&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20040716&page=1">1</a>
 <a href="index.php?action=Communities&date=20040716&page=2">2</a>
 <a href="index.php?action=Communities&date=20040716&page=3">3</a>
 <b>4</b>
 <a href="index.php?action=Communities&date=20040716&page=5">5</a>
 <a href="index.php?action=Communities&date=20040716&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=Communities&date=20040716&page=5" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Communities&date=20040716&page=5" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Communities&date=20040716&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040716&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040716&page=1#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20040712&page=1" title="Seattle, Washington">Prev Community</a> |
-<a href="index.php?action=Stats&stat=Communities&date=20040725&page=3" title="Sandpoint, Idaho">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20040712&page=1" title="Seattle, Washington">Prev Community: Seattle, Washington</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Communities&date=20040725&page=3" title="Sandpoint, Idaho">Next Community: Sandpoint, Idaho</a>
 <p>
 </center>

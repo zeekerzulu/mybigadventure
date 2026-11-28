@@ -29,18 +29,19 @@ The rest, ladies and gentlemen, is history!
 All this speculation on the Statue of Liberty has given me a big appetite.  Up until now I've always cooked within the cramped confines of the van but not today.  This evening I set up kitchen on a picnic table overlooking the lake.  It's nice to finally have some cooking elbowroom.
 <p>
 <center><hr>
-<a href="index.php?action=Communities&date=20040725&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Communities&date=20040725&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20040725&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Communities&date=20040725&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=Communities&date=20040725&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Communities&date=20040725&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Communities&date=20040725&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040725&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040725&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20040716&page=2" title="Vancouver, British Columbia">Prev Community</a> |
-<a href="index.php?action=Stats&stat=Communities&date=20040808&page=4" title="Jackson, Wyoming">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20040716&page=2" title="Vancouver, British Columbia">Prev Community: Vancouver, British Columbia</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Communities&date=20040808&page=4" title="Jackson, Wyoming">Next Community: Jackson, Wyoming</a>
 <p>
 </center>

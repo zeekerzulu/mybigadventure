@@ -65,12 +65,14 @@ I give my tour of Memphis 4.5 thumbs-up out of a possible 5 thumbs.
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
+</span>
 <hr>
 <a href="index.php?action=Communities&date=20041110&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041110&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20041025&page=10" title="Washington, D.C.">Prev Community</a> | <a href="index.php?action=Stats&stat=Communities&date=20041112&page=12" title="New Orleans, Louisiana">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20041025&page=10" title="Washington, D.C.">Prev Community: Washington, D.C.</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Communities&date=20041112&page=12" title="New Orleans, Louisiana">Next Community: New Orleans, Louisiana</a>
 <p>
 </center>

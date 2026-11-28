@@ -183,6 +183,7 @@ include 'renderheading.php';
 <p>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20041119.1&page=1">1</a>
 <a href="index.php?action=Communities&date=20041119.1&page=2">2</a>
 <a href="index.php?action=Communities&date=20041119.1&page=3">3</a>
@@ -191,10 +192,11 @@ include 'renderheading.php';
 <a href="index.php?action=Communities&date=20041119.1&page=6">6</a>
 <a href="index.php?action=Communities&date=20041119.1&page=7">7</a>
 <a href="index.php?action=Communities&date=20041119.1&page=8">8</a>
+</span>
 <hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20041119&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041119&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20041112&page=12" title="New Orleans, Louisiana">Prev Community</a> | <a href="index.php?action=Stats&stat=Communities&date=20041119.2&page=14" title="Taos Pueblo, New Mexico">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20041112&page=12" title="New Orleans, Louisiana">Prev Community: New Orleans, Louisiana</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Communities&date=20041119.2&page=14" title="Taos Pueblo, New Mexico">Next Community: Taos Pueblo, New Mexico</a>
 <p>
 </center>

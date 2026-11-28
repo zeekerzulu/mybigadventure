@@ -44,21 +44,22 @@ Click <a href="index.php?action=Stats&stat=Memorials&date=20041027.5&page=7">her
 <p>
 <center>
 <hr>
-<a href="index.php?action=Communities&date=20041025&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Communities&date=20041025&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20041025&page=1">1</a>
 <a href="index.php?action=Communities&date=20041025&page=2">2</a>
 <a href="index.php?action=Communities&date=20041025&page=3">3</a>
 <b>4</b>
 <a href="index.php?action=Communities&date=20041025&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Communities&date=20041025&page=5" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Communities&date=20041025&page=5" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Communities&date=20041025&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041025&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20041020&page=9" title="Boston, Massachusetts">Prev Community</a> |
-<a href="index.php?action=Stats&stat=Communities&date=20041110&page=11" title="Memphis, Tennessee">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20041020&page=9" title="Boston, Massachusetts">Prev Community: Boston, Massachusetts</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Communities&date=20041110&page=11" title="Memphis, Tennessee">Next Community: Memphis, Tennessee</a>
 <p>
 </center>

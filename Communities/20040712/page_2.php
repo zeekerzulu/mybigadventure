@@ -25,18 +25,20 @@ Bordering <a href="javascript:myPopup3('http://www.northwestplaces.com/WaState/P
 A good portion of the waterfront actually sits out over the water on many piers.  The piers are all numbered for easy reference.  The two shots are supposed to be panoramic but it looks a little disconnected.  I'm still trying to get a hang of shooting them.
 <p>
 <center><hr>
-<a href="index.php?action=Communities&date=20040712&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Communities&date=20040712&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20040712&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Communities&date=20040712&page=3">3</a>
 <a href="index.php?action=Communities&date=20040712&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=Communities&date=20040712&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Communities&date=20040712&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Communities&date=20040712&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040712&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040712&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20040716&page=2" title="Vancouver, British Columbia">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20040716&page=2" title="Vancouver, British Columbia">Next Community: Vancouver, British Columbia</a>
 <p>
 </center>

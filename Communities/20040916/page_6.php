@@ -29,8 +29,9 @@ More of Main Street.  It's still the same.
 Santinos.  This is the local pizza and sub joint.  This was here when I last visited.  It used to be a gas station long ago.  After working at Tony & Maria's Pizzeria (that was located further up Main Street) for some time while in high school then in college, Santinos opened their store and took a big bite out of Tony's business.  I thought we had better food but the town couldn't support two pizza parlors.  The owner of Santinos had more money so he could ride out the storm while Tony lost his shirt.  True capitalism in action.
 <p>
 <center><hr>
-<a href="index.php?action=Communities&date=20040916&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Communities&date=20040916&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20040916&page=1">1</a>
 <a href="index.php?action=Communities&date=20040916&page=2">2</a>
 <a href="index.php?action=Communities&date=20040916&page=3">3</a>
@@ -46,13 +47,13 @@ Santinos.  This is the local pizza and sub joint.  This was here when I last vis
 <a href="index.php?action=Communities&date=20040916&page=13">13</a>
 <a href="index.php?action=Communities&date=20040916&page=14">14</a>
 <a href="index.php?action=Communities&date=20040916&page=15">15</a>
-&nbsp;&nbsp;<a href="index.php?action=Communities&date=20040916&page=7" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Communities&date=20040916&page=7" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Communities&date=20040916&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040916&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040916&page=3#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20040808&page=4" title="Jackson, Wyoming">Prev Community</a> |
-<a href="index.php?action=Stats&stat=Communities&date=20040924&page=6" title="Lake Placid, New York">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20040808&page=4" title="Jackson, Wyoming">Prev Community: Jackson, Wyoming</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Communities&date=20040924&page=6" title="Lake Placid, New York">Next Community: Lake Placid, New York</a>
 <p>
 </center>

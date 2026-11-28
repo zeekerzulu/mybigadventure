@@ -35,21 +35,22 @@ As I browse around I'm rather impressed by the odd variety of food for sale.  Mo
 Moving on, I encounter ornate tile work near the <ax href="javascript:myPopup6('http://www.cccvan.com')">Chinese Cultural Centre</a> on Pender Street.  Arranged in a big circle, all 12 animals of the Chinese Calendar are represented in intricate detail.
 <p>
 <center><hr>
-<a href="index.php?action=Communities&date=20040716&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Communities&date=20040716&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20040716&page=1">1</a>
 <a href="index.php?action=Communities&date=20040716&page=2">2</a>
 <a href="index.php?action=Communities&date=20040716&page=3">3</a>
 <a href="index.php?action=Communities&date=20040716&page=4">4</a>
 <b>5</b>
 <a href="index.php?action=Communities&date=20040716&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=Communities&date=20040716&page=6" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Communities&date=20040716&page=6" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Communities&date=20040716&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040716&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040716&page=1#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20040712&page=1" title="Seattle, Washington">Prev Community</a> |
-<a href="index.php?action=Stats&stat=Communities&date=20040725&page=3" title="Sandpoint, Idaho">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20040712&page=1" title="Seattle, Washington">Prev Community: Seattle, Washington</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Communities&date=20040725&page=3" title="Sandpoint, Idaho">Next Community: Sandpoint, Idaho</a>
 <p>
 </center>

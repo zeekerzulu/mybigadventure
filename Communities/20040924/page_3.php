@@ -40,20 +40,21 @@ Are you active?  Well they have you covered, from cycling to skiing to hiking.  
 Bookworm?  You can borrow or buy, it's your choice.
 <p>
 <center><hr>
-<a href="index.php?action=Communities&date=20040924&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Communities&date=20040924&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20040924&page=1">1</a>
 <a href="index.php?action=Communities&date=20040924&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=Communities&date=20040924&page=4">4</a>
 <a href="index.php?action=Communities&date=20040924&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Communities&date=20040924&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Communities&date=20040924&page=4" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Communities&date=20040924&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040924&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040924&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20040916&page=5" title="Oakfield, New York">Prev Community</a> |
-<a href="index.php?action=Stats&stat=Communities&date=20041004&page=7" title="Montpelier, Vermont">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20040916&page=5" title="Oakfield, New York">Prev Community: Oakfield, New York</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Communities&date=20041004&page=7" title="Montpelier, Vermont">Next Community: Montpelier, Vermont</a>
 <p>
 </center>

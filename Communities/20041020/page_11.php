@@ -32,8 +32,9 @@ In all my touring today, I've grown an appeciation of the importance of actually
 <p>
 <center>
 <hr>
-<a href="index.php?action=Communities&date=20041020&page=10" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Communities&date=20041020&page=10" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20041020&page=1">1</a>
 <a href="index.php?action=Communities&date=20041020&page=2">2</a>
 <a href="index.php?action=Communities&date=20041020&page=3">3</a>
@@ -45,12 +46,13 @@ In all my touring today, I've grown an appeciation of the importance of actually
 <a href="index.php?action=Communities&date=20041020&page=9">9</a>
 <a href="index.php?action=Communities&date=20041020&page=10">10</a>
 <b>11</b>
+</span>
 <hr>
 <p>
 <a href="index.php?action=Communities&date=20041020&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041020&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20041005&page=8" title="Bar Harbor, Maine">Prev Community</a>  | <a href="index.php?action=Stats&stat=Communities&date=20041025&page=10" title="Washington, D.C.">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20041005&page=8" title="Bar Harbor, Maine">Prev Community: Bar Harbor, Maine</a>  | <a href="index.php?action=Stats&stat=Communities&date=20041025&page=10" title="Washington, D.C.">Next Community: Washington, D.C.</a>
 <p>
 </center>

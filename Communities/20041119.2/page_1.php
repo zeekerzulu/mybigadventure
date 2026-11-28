@@ -57,19 +57,21 @@ My pamphlet says approximately 3,000 tribal members live on the reservation.  Wo
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Communities&date=20041119.2&page=2">2</a>
 <a href="index.php?action=Communities&date=20041119.2&page=3">3</a>
 <a href="index.php?action=Communities&date=20041119.2&page=4">4</a>
 <a href="index.php?action=Communities&date=20041119.2&page=5">5</a>
 <a href="index.php?action=Communities&date=20041119.2&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=Communities&date=20041119.2&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Communities&date=20041119.2&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Communities&date=20041119.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041119&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041119&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20041119.1&page=13" title="Taos, New Mexico">Prev Community</a> | <a href="index.php?action=Stats&stat=Communities&date=20041122&page=15" title="Golden, Colorado">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20041119.1&page=13" title="Taos, New Mexico">Prev Community: Taos, New Mexico</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Communities&date=20041122&page=15" title="Golden, Colorado">Next Community: Golden, Colorado</a>
 <p>
 </center>

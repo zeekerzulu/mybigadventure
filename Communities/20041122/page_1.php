@@ -43,15 +43,17 @@ Clear Creek runs right through town, cold and fast with ice on the edges, and I'
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Communities&date=20041122&page=2">2</a>
-&nbsp;&nbsp;<a href="index.php?action=Communities&date=20041122&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Communities&date=20041122&page=2" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Communities&date=20041122&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041122&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041122&page=2#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20041119.2&page=14" title="Taos Pueblo, New Mexico">Prev Community</a><!-- |
-<a href="index.php?action=Stats&stat=Communities&date=20041125&page=16" title="Denver, Colorado">Next Community</a>-->
+<a href="index.php?action=Stats&stat=Communities&date=20041119.2&page=14" title="Taos Pueblo, New Mexico">Prev Community: Taos Pueblo, New Mexico</a><!-- |
+<a href="index.php?action=Stats&stat=Communities&date=20041125&page=16" title="Denver, Colorado">Next Community: Denver, Colorado</a>-->
 <p>
 </center>

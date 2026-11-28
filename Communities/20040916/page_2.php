@@ -26,8 +26,9 @@ My second memory was in gym class where I got the 5th grade school record for th
 Located behind the school, the football field, the track field, and the tennis courts all look the same to me.
 <p>
 <center><hr>
-<a href="index.php?action=Communities&date=20040916&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Communities&date=20040916&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20040916&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Communities&date=20040916&page=3">3</a>
@@ -43,13 +44,13 @@ Located behind the school, the football field, the track field, and the tennis c
 <a href="index.php?action=Communities&date=20040916&page=13">13</a>
 <a href="index.php?action=Communities&date=20040916&page=14">14</a>
 <a href="index.php?action=Communities&date=20040916&page=15">15</a>
-&nbsp;&nbsp;<a href="index.php?action=Communities&date=20040916&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Communities&date=20040916&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Communities&date=20040916&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040916&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040916&page=3#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20040808&page=4" title="Jackson, Wyoming">Prev Community</a> |
-<a href="index.php?action=Stats&stat=Communities&date=20040924&page=6" title="Lake Placid, New York">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20040808&page=4" title="Jackson, Wyoming">Prev Community: Jackson, Wyoming</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Communities&date=20040924&page=6" title="Lake Placid, New York">Next Community: Lake Placid, New York</a>
 <p>
 </center>

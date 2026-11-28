@@ -29,21 +29,22 @@ Connecting West Vancouver to Vancouver, the lofty Lions Gate Bridge elegantly sp
 I meet these two folks on my way out of Stanley Park.  The owners say the dog bikes with them all the time.  Funny, it reminds me of when I was a kid and I let the family dog ride on my bike's handlebars.
 <p>
 <center><hr>
-<a href="index.php?action=Communities&date=20040716&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Communities&date=20040716&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20040716&page=1">1</a>
 <a href="index.php?action=Communities&date=20040716&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=Communities&date=20040716&page=4">4</a>
 <a href="index.php?action=Communities&date=20040716&page=5">5</a>
 <a href="index.php?action=Communities&date=20040716&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=Communities&date=20040716&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Communities&date=20040716&page=4" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Communities&date=20040716&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040716&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040716&page=1#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20040712&page=1" title="Seattle, Washington">Prev Community</a> |
-<a href="index.php?action=Stats&stat=Communities&date=20040725&page=3" title="Sandpoint, Idaho">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20040712&page=1" title="Seattle, Washington">Prev Community: Seattle, Washington</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Communities&date=20040725&page=3" title="Sandpoint, Idaho">Next Community: Sandpoint, Idaho</a>
 <p>
 </center>

@@ -24,8 +24,9 @@ Here's the sign marking the up and coming curve in the street.  We used to use i
 Here's the house I grew up in.  For the longest time it was yellow with green shutters but near the end we painted it as you see it here.  Dad put on the addition to the right, that added a full bathroom, a vaulted family room, and a fireplace.  He really did a great job.  The house was build in the late 1800s and in the basement you could see the rough, heavy timbers with accompanying axe marks.
 <p>
 <center><hr>
-<a href="index.php?action=Communities&date=20040916&page=8" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Communities&date=20040916&page=8" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20040916&page=1">1</a>
 <a href="index.php?action=Communities&date=20040916&page=2">2</a>
 <a href="index.php?action=Communities&date=20040916&page=3">3</a>
@@ -41,13 +42,13 @@ Here's the house I grew up in.  For the longest time it was yellow with green sh
 <a href="index.php?action=Communities&date=20040916&page=13">13</a>
 <a href="index.php?action=Communities&date=20040916&page=14">14</a>
 <a href="index.php?action=Communities&date=20040916&page=15">15</a>
-&nbsp;&nbsp;<a href="index.php?action=Communities&date=20040916&page=10" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Communities&date=20040916&page=10" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Communities&date=20040916&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040916&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040916&page=3#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20040808&page=4" title="Jackson, Wyoming">Prev Community</a> |
-<a href="index.php?action=Stats&stat=Communities&date=20040924&page=6" title="Lake Placid, New York">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20040808&page=4" title="Jackson, Wyoming">Prev Community: Jackson, Wyoming</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Communities&date=20040924&page=6" title="Lake Placid, New York">Next Community: Lake Placid, New York</a>
 <p>
 </center>

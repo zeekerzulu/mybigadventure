@@ -28,19 +28,20 @@ And last but not least.  Are there any wild women out there?  Well they've got y
 Looking up at the sky I notice the evening has arrived.  My stomach is telling me it's time to get something for dinner which effectively signals the end of my tour.  In summary, Lake Placid is a nice place to visit.  My little stroll on Main Street, while a little touristy, was a pleasure.  I rate my tour of Lake Placid 4.5 thumbs-up out of a possible 5 thumbs.
 <p>
 <center><hr>
-<a href="index.php?action=Communities&date=20040924&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Communities&date=20040924&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20040924&page=1">1</a>
 <a href="index.php?action=Communities&date=20040924&page=2">2</a>
 <a href="index.php?action=Communities&date=20040924&page=3">3</a>
 <a href="index.php?action=Communities&date=20040924&page=4">4</a>
+</span>
 <b>5</b><hr>
 <p>
 <a href="index.php?action=Communities&date=20040924&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040924&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040924&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20040916&page=5" title="Oakfield, New York">Prev Community</a> |
-<a href="index.php?action=Stats&stat=Communities&date=20041004&page=7" title="Montpelier, Vermont">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20040916&page=5" title="Oakfield, New York">Prev Community: Oakfield, New York</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Communities&date=20041004&page=7" title="Montpelier, Vermont">Next Community: Montpelier, Vermont</a>
 <p>
 </center>

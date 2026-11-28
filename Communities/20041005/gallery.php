@@ -51,14 +51,16 @@ include 'renderheading.php';
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20041005&page=1">1</a>
 <a href="index.php?action=Communities&date=20041005&page=2">2</a>
 <a href="index.php?action=Communities&date=20041005&page=3">3</a>
+</span>
 <a href="index.php?action=Communities&date=20041005&page=4">4</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20041005&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041005&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20041004&page=7" title="Montpelier, Vermont">Prev Community</a>  |
-<a href="index.php?action=Stats&stat=Communities&date=20041020&page=9" title="Boston, Massachusetts">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20041004&page=7" title="Montpelier, Vermont">Prev Community: Montpelier, Vermont</a>  |
+<a href="index.php?action=Stats&stat=Communities&date=20041020&page=9" title="Boston, Massachusetts">Next Community: Boston, Massachusetts</a>
 <p>
 </center>

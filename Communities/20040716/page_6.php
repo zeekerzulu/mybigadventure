@@ -38,20 +38,21 @@ After touring the Classical Chinese Garden I fetch my bike and ride down to the 
 Well that concludes my time spent in Vancouver.  During my stay I really grew to like the city, I could see myself moving here if the opportunity ever presented itself.  I rate my tour of Vancouver a solid 5 thumbs-up, a perfect rating!
 <p>
 <center><hr>
-<a href="index.php?action=Communities&date=20040716&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Communities&date=20040716&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20040716&page=1">1</a>
 <a href="index.php?action=Communities&date=20040716&page=2">2</a>
 <a href="index.php?action=Communities&date=20040716&page=3">3</a>
 <a href="index.php?action=Communities&date=20040716&page=4">4</a>
 <a href="index.php?action=Communities&date=20040716&page=5">5</a>
+</span>
 <b>6</b><hr>
 <p>
 <a href="index.php?action=Communities&date=20040716&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040716&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040716&page=1#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20040712&page=1" title="Seattle, Washington">Prev Community</a> |
-<a href="index.php?action=Stats&stat=Communities&date=20040725&page=3" title="Sandpoint, Idaho">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20040712&page=1" title="Seattle, Washington">Prev Community: Seattle, Washington</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Communities&date=20040725&page=3" title="Sandpoint, Idaho">Next Community: Sandpoint, Idaho</a>
 <p>
 </center>

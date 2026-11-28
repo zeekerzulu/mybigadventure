@@ -83,16 +83,17 @@ include 'renderheading.php';
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Communities&date=20040716&page=1">1</a>
 <a href="index.php?action=Communities&date=20040716&page=2">2</a>
 <a href="index.php?action=Communities&date=20040716&page=3">3</a>
 <a href="index.php?action=Communities&date=20040716&page=4">4</a>
 <a href="index.php?action=Communities&date=20040716&page=5">5</a>
+</span>
 <a href="index.php?action=Communities&date=20040716&page=6">6</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040716&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040716&page=1#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Communities&date=20040712&page=1" title="Seattle, Washington">Prev Community</a> |
-<a href="index.php?action=Stats&stat=Communities&date=20040725&page=3" title="Sandpoint, Idaho">Next Community</a>
+<a href="index.php?action=Stats&stat=Communities&date=20040712&page=1" title="Seattle, Washington">Prev Community: Seattle, Washington</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Communities&date=20040725&page=3" title="Sandpoint, Idaho">Next Community: Sandpoint, Idaho</a>
 <p>
 </center>
