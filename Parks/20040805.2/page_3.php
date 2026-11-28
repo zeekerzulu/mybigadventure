@@ -52,8 +52,9 @@ Nearby there are a number of beautifully colored springs.
 <p>
 <center>
 <hr>
-<a href="index.php?action=Parks&date=20040805.2&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040805.2&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040805.2&page=1">1</a>
 <a href="index.php?action=Parks&date=20040805.2&page=2">2</a>
 <b>3</b>
@@ -64,12 +65,13 @@ Nearby there are a number of beautifully colored springs.
 <a href="index.php?action=Parks&date=20040805.2&page=8">8</a>
 <a href="index.php?action=Parks&date=20040805.2&page=9">9</a>
 <a href="index.php?action=Parks&date=20040805.2&page=10">10</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040805.2&page=4" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040805.2&page=4" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Parks&date=20040805.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040805&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040805&page=9#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Parks&date=20040805.1&page=1" title="Yellowstone National Park - Mammoth Hot Springs">Prev Park Sight</a> | <a href="index.php?action=Parks&date=20040806.1&page=1" title="Yellowstone National Park - Fountain Paint Pot Area">Next Park Sight</a>
+<a href="index.php?action=Parks&date=20040805.1&page=1" title="Yellowstone National Park - Mammoth Hot Springs">Prev Park Sight: Yellowstone National Park - Mammoth Hot Springs</a><span class='PgSep'> | </span><a href="index.php?action=Parks&date=20040806.1&page=1" title="Yellowstone National Park - Fountain Paint Pot Area">Next Park Sight: Yellowstone National Park - Fountain Paint Pot Area</a>
 <p>
 </center>

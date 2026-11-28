@@ -17,17 +17,18 @@ With completion of my lighthouse tour I discover my time in Acadia National Park
 <p>
 <hr>
 <center>
-<a href="index.php?action=Parks&date=20041005&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20041005&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20041005&page=1">1</a>
 <a href="index.php?action=Parks&date=20041005&page=2">2</a>
 <b>3</b>
+</span>
 <hr>
 <a href="index.php?action=Parks&date=20041005&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041005&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040921&page=8" title="Adirondack State Park"">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20041106&page=10" title="Mammoth Cave National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040921&page=8" title="Adirondack State Park"">Prev Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20041106&page=10" title="Mammoth Cave National Park">Next Park: Mammoth Cave National Park</a>
 <p>
 </center>

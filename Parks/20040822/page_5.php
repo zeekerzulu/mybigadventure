@@ -31,8 +31,9 @@ After a little more driving I encounter the most colorful section of the park.  
 Driving along I see in the distance a splash of yellow.  The second picture should be more yellow but the shot doesn't quite show it.  The yellow is a result of decayed marine life.
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040822&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040822&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040822&page=1">1</a>
 <a href="index.php?action=Parks&date=20040822&page=2">2</a>
 <a href="index.php?action=Parks&date=20040822&page=3">3</a>
@@ -44,12 +45,13 @@ Driving along I see in the distance a splash of yellow.  The second picture shou
 <a href="index.php?action=Parks&date=20040822&page=9">9</a>
 <a href="index.php?action=Parks&date=20040822&page=10">10</a>
 <a href="index.php?action=Parks&date=20040822&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040822&page=6" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040822&page=6" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Parks&date=20040822&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040822&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040815&page=5" title="Grand Teton National Park">Prev Park</a> | <a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040815&page=5" title="Grand Teton National Park">Prev Park: Grand Teton National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Next Park: Indiana Dunes National Park</a>
 <p>
 </center>

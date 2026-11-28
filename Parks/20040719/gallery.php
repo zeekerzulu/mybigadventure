@@ -64,16 +64,17 @@ include 'renderheading.php';
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040719&page=1">1</a>
 <a href="index.php?action=Parks&date=20040719&page=2">2</a>
 <a href="index.php?action=Parks&date=20040719&page=3">3</a>
+</span>
 <a href="index.php?action=Parks&date=20040719&page=4">4</a><hr>
 <p>
 <a href="index.php?action=Parks&date=20040719&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040719&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040719&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040711&page=1" title="Mount Rainier National Park">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20040728&page=3" title="Glacier National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040711&page=1" title="Mount Rainier National Park">Prev Park: Mount Rainier National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040728&page=3" title="Glacier National Park">Next Park: Glacier National Park</a>
 <p>
 </center>

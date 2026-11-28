@@ -28,8 +28,9 @@ I'm surrounded by tall, majestic mountains while still traveling on relativlely 
 A tunnel soon finds its way into view and offers a hidden treasure missed by most folks, all couped up and partially blinded in their cars and SUVs.  The acoustics in the tunnel are on the otherside of spectacular. Once mid-way in the tunnel, I dismount my bike then begin shouting and stomping my feet.  The reverberation of sound is amazing, it bounces around for a good 4-5 seconds.  I have never experienced tunnel echoing to this degree.  Needless to say, I spend about 10 minutes entertaining myself with my new-found tunnel toy.
 <p> 
 <center><hr>
-<a href="index.php?action=Parks&date=20040728&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040728&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040728&page=1">1</a>
 <a href="index.php?action=Parks&date=20040728&page=2">2</a>
 <b>3</b>
@@ -39,13 +40,13 @@ A tunnel soon finds its way into view and offers a hidden treasure missed by mos
 <a href="index.php?action=Parks&date=20040728&page=7">7</a>
 <a href="index.php?action=Parks&date=20040728&page=8">8</a>
 <a href="index.php?action=Parks&date=20040728&page=9">9</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040728&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040728&page=4" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Parks&date=20040728&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040728&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="North Cascades National Park">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20040805&page=4" title="Yellowstone National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="North Cascades National Park">Prev Park: North Cascades National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040805&page=4" title="Yellowstone National Park">Next Park: Yellowstone National Park</a>
 <p>
 </center>

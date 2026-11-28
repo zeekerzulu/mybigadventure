@@ -34,8 +34,9 @@ Beauty and Chromatic Pools.  "Beauty Pool shows its brightest colors when its wa
 <p>
 <center>
 <hr>
-<a href="index.php?action=Parks&date=20040806.2&page=8" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040806.2&page=8" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040806.2&page=1">1</a>
 <a href="index.php?action=Parks&date=20040806.2&page=2">2</a>
 <a href="index.php?action=Parks&date=20040806.2&page=3">3</a>
@@ -46,12 +47,13 @@ Beauty and Chromatic Pools.  "Beauty Pool shows its brightest colors when its wa
 <a href="index.php?action=Parks&date=20040806.2&page=8">8</a>
 <b>9</b>
 <a href="index.php?action=Parks&date=20040806.2&page=10">10</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040806.2&page=10" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040806.2&page=10" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Parks&date=20040806.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040806&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040806&page=6#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Parks&date=20040806.1&page=1" title="Yellowstone National Park - Fountain Paint Pot Area">Prev Park Sight</a> | <a href="index.php?action=Parks&date=20040806.3&page=1" title="Yellowstone National Park - West Thumb Geyser Basin">Next Park Sight</a>
+<a href="index.php?action=Parks&date=20040806.1&page=1" title="Yellowstone National Park - Fountain Paint Pot Area">Prev Park Sight: Yellowstone National Park - Fountain Paint Pot Area</a><span class='PgSep'> | </span><a href="index.php?action=Parks&date=20040806.3&page=1" title="Yellowstone National Park - West Thumb Geyser Basin">Next Park Sight: Yellowstone National Park - West Thumb Geyser Basin</a>
 <p>
 </center>

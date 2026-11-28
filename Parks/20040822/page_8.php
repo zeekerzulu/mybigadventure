@@ -25,8 +25,9 @@ A nearby spire.  Too much weight on this formation would surely cause it to crum
 One part of the trail is so steep the Park Service provides a ladder to help traverse upward and over.
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040822&page=7" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040822&page=7" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040822&page=1">1</a>
 <a href="index.php?action=Parks&date=20040822&page=2">2</a>
 <a href="index.php?action=Parks&date=20040822&page=3">3</a>
@@ -38,12 +39,13 @@ One part of the trail is so steep the Park Service provides a ladder to help tra
 <a href="index.php?action=Parks&date=20040822&page=9">9</a>
 <a href="index.php?action=Parks&date=20040822&page=10">10</a>
 <a href="index.php?action=Parks&date=20040822&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040822&page=9" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040822&page=9" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Parks&date=20040822&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040822&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040815&page=5" title="Grand Teton National Park">Prev Park</a> | <a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040815&page=5" title="Grand Teton National Park">Prev Park: Grand Teton National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Next Park: Indiana Dunes National Park</a>
 <p>
 </center>

@@ -26,8 +26,9 @@ On the way up I encounter this enormous hoodoo, it is about 15 feet tall.  A Hoo
 At the top of the hike I encounter a field full of hoodoos.
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040822&page=9" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040822&page=9" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040822&page=1">1</a>
 <a href="index.php?action=Parks&date=20040822&page=2">2</a>
 <a href="index.php?action=Parks&date=20040822&page=3">3</a>
@@ -39,12 +40,13 @@ At the top of the hike I encounter a field full of hoodoos.
 <a href="index.php?action=Parks&date=20040822&page=9">9</a>
 <b>10</b>
 <a href="index.php?action=Parks&date=20040822&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040822&page=11" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040822&page=11" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Parks&date=20040822&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040822&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040815&page=5" title="Grand Teton National Park">Prev Park</a> | <a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040815&page=5" title="Grand Teton National Park">Prev Park: Grand Teton National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Next Park: Indiana Dunes National Park</a>
 <p>
 </center>

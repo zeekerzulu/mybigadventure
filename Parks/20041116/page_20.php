@@ -35,8 +35,9 @@ I give my tour of Carlsbad Caverns a 5 thumbs-up, a perfect rating!
 <p>
 <center>
 <hr>
-<a href="index.php?action=Parks&date=20041116&page=19" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20041116&page=19" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20041116&page=1">1</a>
 <a href="index.php?action=Parks&date=20041116&page=2">2</a>
 <a href="index.php?action=Parks&date=20041116&page=3">3</a>
@@ -57,11 +58,12 @@ I give my tour of Carlsbad Caverns a 5 thumbs-up, a perfect rating!
 <a href="index.php?action=Parks&date=20041116&page=18">18</a>
 <a href="index.php?action=Parks&date=20041116&page=19">19</a>
 <b>20</b>
+</span>
 <hr>
 <a href="index.php?action=Parks&date=20041116&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041116&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041116&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20041107&page=11" title="Great Smoky Mountains National Park">Prev Park</a><!-- | <a href="index.php?action=Stats&stat=Parks&date=20041119&page=13" title="Cimarron Canyon State Park">Next Park</a>-->
+<a href="index.php?action=Stats&stat=Parks&date=20041107&page=11" title="Great Smoky Mountains National Park">Prev Park: Great Smoky Mountains National Park</a><!-- | <a href="index.php?action=Stats&stat=Parks&date=20041119&page=13" title="Cimarron Canyon State Park">Next Park: Cimarron Canyon State Park</a>-->
 <p>
 </center>

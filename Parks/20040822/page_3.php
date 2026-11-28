@@ -38,8 +38,9 @@ A number of backcountry hiking trails spider out from Sage Creek Basin Overlook.
 I'm just amazed at the variety of plant life around me.  It's close to 100 degrees today and the plants are not only surviving, they're thriving.  Built tough, the plants are well suited to live in a climate that provides only 15 inches of rain a year.
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040822&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040822&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040822&page=1">1</a>
 <a href="index.php?action=Parks&date=20040822&page=2">2</a>
 <b>3</b>
@@ -51,12 +52,13 @@ I'm just amazed at the variety of plant life around me.  It's close to 100 degre
 <a href="index.php?action=Parks&date=20040822&page=9">9</a>
 <a href="index.php?action=Parks&date=20040822&page=10">10</a>
 <a href="index.php?action=Parks&date=20040822&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040822&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040822&page=4" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Parks&date=20040822&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040822&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040815&page=5" title="Grand Teton National Park">Prev Park</a> | <a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040815&page=5" title="Grand Teton National Park">Prev Park: Grand Teton National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Next Park: Indiana Dunes National Park</a>
 <p>
 </center>

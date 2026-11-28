@@ -46,18 +46,19 @@ My first stop is Mt. Baldy.  Ha! Mt. Baldy.  That's an appropriate name for a la
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Parks&date=20040901&page=2">2</a>
 <a href="index.php?action=Parks&date=20040901&page=3">3</a>
 <a href="index.php?action=Parks&date=20040901&page=4">4</a>
 <a href="index.php?action=Parks&date=20040901&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040901&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040901&page=2" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Parks&date=20040901&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040901&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040901&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040822&page=6" title="Badlands National Park">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20040921&page=8" title="Adirondack State Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040822&page=6" title="Badlands National Park">Prev Park: Badlands National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040921&page=8" title="Adirondack State Park">Next Park: Adirondack State Park</a>
 <p>
 </center>

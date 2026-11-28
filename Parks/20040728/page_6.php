@@ -40,8 +40,9 @@ More great views.
 I then cross a pretty scary bridge.  It looks like it's next on the list of up-and-coming highway failures.
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040728&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040728&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040728&page=1">1</a>
 <a href="index.php?action=Parks&date=20040728&page=2">2</a>
 <a href="index.php?action=Parks&date=20040728&page=3">3</a>
@@ -51,13 +52,13 @@ I then cross a pretty scary bridge.  It looks like it's next on the list of up-a
 <a href="index.php?action=Parks&date=20040728&page=7">7</a>
 <a href="index.php?action=Parks&date=20040728&page=8">8</a>
 <a href="index.php?action=Parks&date=20040728&page=9">9</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040728&page=7" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040728&page=7" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Parks&date=20040728&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040728&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="North Cascades National Park">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20040805&page=4" title="Yellowstone National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="North Cascades National Park">Prev Park: North Cascades National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040805&page=4" title="Yellowstone National Park">Next Park: Yellowstone National Park</a>
 <p>
 </center>

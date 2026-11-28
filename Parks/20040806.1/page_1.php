@@ -53,16 +53,18 @@ Most of the trail is on boardwalk.  As you can see, there are a lot of people en
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Parks&date=20040806.1&page=2">2</a>
 <a href="index.php?action=Parks&date=20040806.1&page=3">3</a>
 <a href="index.php?action=Parks&date=20040806.1&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040806.1&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040806.1&page=2" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Parks&date=20040806.1&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040806&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040806&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Parks&date=20040805.2&page=1" title="Yellowstone National Park - Norris Geyser Basin">Prev Park Sight</a> | <a href="index.php?action=Parks&date=20040806.2&page=1" title="Yellowstone National Park - Old Faithful Area">Next Park Sight</a>
+<a href="index.php?action=Parks&date=20040805.2&page=1" title="Yellowstone National Park - Norris Geyser Basin">Prev Park Sight: Yellowstone National Park - Norris Geyser Basin</a><span class='PgSep'> | </span><a href="index.php?action=Parks&date=20040806.2&page=1" title="Yellowstone National Park - Old Faithful Area">Next Park Sight: Yellowstone National Park - Old Faithful Area</a>
 <p>
 </center>

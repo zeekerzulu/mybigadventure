@@ -32,19 +32,20 @@ Some peaks off in the distance.
 Beautiful Lake Diablo.  This is my lame attempt at a 360-degree panorama, the camera is reacting badly to the sunlight changes as I rotate around.  Too bad, it's spectacular in person.  Seems like you'll have to go there yourself.
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040719&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040719&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040719&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Parks&date=20040719&page=3">3</a>
 <a href="index.php?action=Parks&date=20040719&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040719&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040719&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Parks&date=20040719&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040719&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040719&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040711&page=1" title="Mount Rainier National Park">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20040728&page=3" title="Glacier National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040711&page=1" title="Mount Rainier National Park">Prev Park: Mount Rainier National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040728&page=3" title="Glacier National Park">Next Park: Glacier National Park</a>
 <p>
 </center>

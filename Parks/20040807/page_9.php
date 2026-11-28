@@ -37,8 +37,9 @@ I rate my tour of Yellowstone's Canyon Area a perfect 5 thumbs-up!
 <p>
 <center>
 <hr>
-<a href="index.php?action=Parks&date=20040807&page=8" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040807&page=8" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040807&page=1">1</a>
 <a href="index.php?action=Parks&date=20040807&page=2">2</a>
 <a href="index.php?action=Parks&date=20040807&page=3">3</a>
@@ -48,11 +49,12 @@ I rate my tour of Yellowstone's Canyon Area a perfect 5 thumbs-up!
 <a href="index.php?action=Parks&date=20040807&page=7">7</a>
 <a href="index.php?action=Parks&date=20040807&page=8">8</a>
 <b>9</b>
+</span>
 <hr>
 <a href="index.php?action=Parks&date=20040807&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040807&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040807&page=6#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Parks&date=20040806.4&page=1" title="Yellowstone National Park - Mud Volcano">Prev Park Sight</a> | <a href="index.php?action=Stats&stat=Parks&date=20040815&page=5" title="Grand Teton National Park">Next Park</a>
+<a href="index.php?action=Parks&date=20040806.4&page=1" title="Yellowstone National Park - Mud Volcano">Prev Park Sight: Yellowstone National Park - Mud Volcano</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040815&page=5" title="Grand Teton National Park">Next Park: Grand Teton National Park</a>
 <p>
 </center>

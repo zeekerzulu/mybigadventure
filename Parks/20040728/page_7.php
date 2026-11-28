@@ -29,8 +29,9 @@ Just another 1/2 mile to the pass.
 I pull over to have a snack in celebration of my almost making it to the top.  In the process, the noise of my opening trail bar prompts this little opportunist to take a front row seat in the hope I'll give him a little part in my eating performance.  Unfortunately for him, he goes away empty handed, much to his disgust, I'm sure.
 <p>
 <center>
-<a href="index.php?action=Parks&date=20040728&page=6" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040728&page=6" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040728&page=1">1</a>
 <a href="index.php?action=Parks&date=20040728&page=2">2</a>
 <a href="index.php?action=Parks&date=20040728&page=3">3</a>
@@ -40,13 +41,13 @@ I pull over to have a snack in celebration of my almost making it to the top.  I
 <b>7</b>
 <a href="index.php?action=Parks&date=20040728&page=8">8</a>
 <a href="index.php?action=Parks&date=20040728&page=9">9</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040728&page=8" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040728&page=8" title="Next Page">>>></a></span>
 <p>
 <a href="index.php?action=Parks&date=20040728&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040728&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="North Cascades National Park">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20040805&page=4" title="Yellowstone National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="North Cascades National Park">Prev Park: North Cascades National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040805&page=4" title="Yellowstone National Park">Next Park: Yellowstone National Park</a>
 <p>
 </center>

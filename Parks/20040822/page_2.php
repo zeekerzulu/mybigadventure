@@ -34,8 +34,9 @@ The erosion escallates as I continue on down the road.
 The interesting scenery slowly slips away, turning more grassy and less colorful.
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040822&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040822&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040822&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Parks&date=20040822&page=3">3</a>
@@ -47,12 +48,13 @@ The interesting scenery slowly slips away, turning more grassy and less colorful
 <a href="index.php?action=Parks&date=20040822&page=9">9</a>
 <a href="index.php?action=Parks&date=20040822&page=10">10</a>
 <a href="index.php?action=Parks&date=20040822&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040822&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040822&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Parks&date=20040822&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040822&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040815&page=5" title="Grand Teton National Park">Prev Park</a> | <a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040815&page=5" title="Grand Teton National Park">Prev Park: Grand Teton National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Next Park: Indiana Dunes National Park</a>
 <p>
 </center>

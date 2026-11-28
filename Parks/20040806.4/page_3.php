@@ -38,16 +38,18 @@ I give Mud Volcano a personal rating of 4 thumbs-up out of a possible 5 thumbs.
 <p>
 <center>
 <hr>
-<a href="index.php?action=Parks&date=20040806.4&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040806.4&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040806.4&page=1">1</a>
 <a href="index.php?action=Parks&date=20040806.4&page=2">2</a>
 <b>3</b>
+</span>
 <hr>
 <a href="index.php?action=Parks&date=20040806.4&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040806&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040806&page=8#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Parks&date=20040806.3&page=1" title="Yellowstone National Park - West Thumb Geyser Basin">Prev Park Sight</a> | <a href="index.php?action=Parks&date=20040807&page=1" title="Yellowstone National Park - Canyon Area">Next Park Sight</a>
+<a href="index.php?action=Parks&date=20040806.3&page=1" title="Yellowstone National Park - West Thumb Geyser Basin">Prev Park Sight: Yellowstone National Park - West Thumb Geyser Basin</a><span class='PgSep'> | </span><a href="index.php?action=Parks&date=20040807&page=1" title="Yellowstone National Park - Canyon Area">Next Park Sight: Yellowstone National Park - Canyon Area</a>
 <p>
 </center>

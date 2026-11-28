@@ -39,8 +39,9 @@ I take my boring, adult self to the start my first hike, Andrews Bald.
 <p>
 <center>
 <hr>
-<a href="index.php?action=Parks&date=20041107&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20041107&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20041107&page=1">1</a>
 <a href="index.php?action=Parks&date=20041107&page=2">2</a>
 <a href="index.php?action=Parks&date=20041107&page=3">3</a>
@@ -50,13 +51,14 @@ I take my boring, adult self to the start my first hike, Andrews Bald.
 <a href="index.php?action=Parks&date=20041107&page=7">7</a>
 <a href="index.php?action=Parks&date=20041107&page=8">8</a>
 <a href="index.php?action=Parks&date=20041107&page=9">9</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20041107&page=6" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20041107&page=6" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Parks&date=20041107&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041106&page=1" title="Top of Travel Log">Travel Log</a> | 
 <a href="index.php?action=DailyEvents&date=20041107&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20041106&page=10" title="Mammoth Cave National Park">Prev Park</a> | <a href="index.php?action=Stats&stat=Parks&date=20041116&page=12" title="Carlsbad Caverns National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20041106&page=10" title="Mammoth Cave National Park">Prev Park: Mammoth Cave National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20041116&page=12" title="Carlsbad Caverns National Park">Next Park: Carlsbad Caverns National Park</a>
 <p>
 </center>

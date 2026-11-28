@@ -18,17 +18,19 @@ I rate my tour of the West Thumb Geyser Basin Trail a solid 5 thumbs-up, a perfe
 <p>
 <center>
 <hr>
-<a href="index.php?action=Parks&date=20040806.3&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040806.3&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040806.3&page=1">1</a>
 <a href="index.php?action=Parks&date=20040806.3&page=2">2</a>
 <a href="index.php?action=Parks&date=20040806.3&page=3">3</a>
 <a href="index.php?action=Parks&date=20040806.3&page=4">4</a>
 <b>5</b>
+</span>
 <hr>
 <a href="index.php?action=Parks&date=20040806.3&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040806&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040806&page=7#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Parks&date=20040806.2&page=1" title="Yellowstone National Park - Old Faithful Area">Prev Park Sight</a> | <a href="index.php?action=Parks&date=20040806.4&page=1" title="Yellowstone National Park - Mud Volcano">Next Park Sight</a>
+<a href="index.php?action=Parks&date=20040806.2&page=1" title="Yellowstone National Park - Old Faithful Area">Prev Park Sight: Yellowstone National Park - Old Faithful Area</a><span class='PgSep'> | </span><a href="index.php?action=Parks&date=20040806.4&page=1" title="Yellowstone National Park - Mud Volcano">Next Park Sight: Yellowstone National Park - Mud Volcano</a>
 </center>

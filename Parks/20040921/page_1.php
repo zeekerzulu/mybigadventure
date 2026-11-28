@@ -45,6 +45,7 @@ Adirondack.  Now, that's a funny name.  What does it mean?  Is it animal, minera
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Parks&date=20040921&page=2">2</a>
 <a href="index.php?action=Parks&date=20040921&page=3">3</a>
@@ -65,13 +66,13 @@ Adirondack.  Now, that's a funny name.  What does it mean?  Is it animal, minera
 <a href="index.php?action=Parks&date=20040921&page=18">18</a>
 <a href="index.php?action=Parks&date=20040921&page=19">19</a>
 <a href="index.php?action=Parks&date=20040921&page=20">20</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040921&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040921&page=2" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Parks&date=20040921&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040921&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20041005&page=9" title="Acadia National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Prev Park: Indiana Dunes National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20041005&page=9" title="Acadia National Park">Next Park: Acadia National Park</a>
 <p>
 </center>

@@ -49,6 +49,7 @@ The western portion of the canyon is comprised of two waterfalls, a 109-foot Upp
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Parks&date=20040807&page=2">2</a>
 <a href="index.php?action=Parks&date=20040807&page=3">3</a>
@@ -58,12 +59,13 @@ The western portion of the canyon is comprised of two waterfalls, a 109-foot Upp
 <a href="index.php?action=Parks&date=20040807&page=7">7</a>
 <a href="index.php?action=Parks&date=20040807&page=8">8</a>
 <a href="index.php?action=Parks&date=20040807&page=9">9</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040807&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040807&page=2" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Parks&date=20040807&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040807&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040807&page=6#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Parks&date=20040806.4&page=1" title="Yellowstone National Park - Mud Volcano">Prev Park Sight</a> | <a href="index.php?action=Stats&stat=Parks&date=20040815&page=5" title="Grand Teton National Park">Next Park</a>
+<a href="index.php?action=Parks&date=20040806.4&page=1" title="Yellowstone National Park - Mud Volcano">Prev Park Sight: Yellowstone National Park - Mud Volcano</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040815&page=5" title="Grand Teton National Park">Next Park: Grand Teton National Park</a>
 <p>
 </center>

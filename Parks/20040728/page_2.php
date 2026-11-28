@@ -28,8 +28,9 @@ I notice along the lake one can pull off the road and hike down to the shoreline
 After a little more driving and sightseeing I reach Avalanche Creek Campgrounds, apparently I've entered bear country.  I park the van and set to task, figuring out this afternoon's biking venue.  I'm in the mood for some serious road biking, a ride to test my endurance and strength.  Given all the elevation the park has to offer, I don't have to look very far.  Using my GPS software I devise a route to depart Avalanche Creek Campground and travel uphill to Logan Pass, some 15 miles away and 3,000+ feet up.
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040728&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040728&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040728&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Parks&date=20040728&page=3">3</a>
@@ -39,13 +40,13 @@ After a little more driving and sightseeing I reach Avalanche Creek Campgrounds,
 <a href="index.php?action=Parks&date=20040728&page=7">7</a>
 <a href="index.php?action=Parks&date=20040728&page=8">8</a>
 <a href="index.php?action=Parks&date=20040728&page=9">9</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040728&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040728&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Parks&date=20040728&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040728&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="North Cascades National Park">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20040805&page=4" title="Yellowstone National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="North Cascades National Park">Prev Park: North Cascades National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040805&page=4" title="Yellowstone National Park">Next Park: Yellowstone National Park</a>
 <p>
 </center>

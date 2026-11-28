@@ -33,8 +33,9 @@ Tupper Lake deepens and expands outward from my viewpoint.
 More riding, more colors.  I'm almost to the midway point of the ride, just about another mile to go.  Tupper Lake has disappeared from view.  Where did it go?  All I see is colorful forest.
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040921&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040921&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040921&page=1">1</a>
 <a href="index.php?action=Parks&date=20040921&page=2">2</a>
 <a href="index.php?action=Parks&date=20040921&page=3">3</a>
@@ -55,13 +56,13 @@ More riding, more colors.  I'm almost to the midway point of the ride, just abou
 <a href="index.php?action=Parks&date=20040921&page=18">18</a>
 <a href="index.php?action=Parks&date=20040921&page=19">19</a>
 <a href="index.php?action=Parks&date=20040921&page=20">20</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040921&page=5" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040921&page=5" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Parks&date=20040921&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040921&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20041005&page=9" title="Acadia National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Prev Park: Indiana Dunes National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20041005&page=9" title="Acadia National Park">Next Park: Acadia National Park</a>
 <p>
 </center>

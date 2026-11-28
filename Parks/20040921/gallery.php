@@ -257,6 +257,7 @@ include 'renderheading.php';
 <a href="index.php?action=Pics&name=Daily/20040927/DSCN0551.JPG"><img src="Pics/Daily/20040927/Small/DSCN0551.jpg"></a>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040921&page=1">1</a>
 <a href="index.php?action=Parks&date=20040921&page=2">2</a>
 <a href="index.php?action=Parks&date=20040921&page=3">3</a>
@@ -276,11 +277,11 @@ include 'renderheading.php';
 <a href="index.php?action=Parks&date=20040921&page=17">17</a>
 <a href="index.php?action=Parks&date=20040921&page=18">18</a>
 <a href="index.php?action=Parks&date=20040921&page=19">19</a>
+</span>
 <a href="index.php?action=Parks&date=20040921&page=20">20</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040921&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20041005&page=9" title="Acadia National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Prev Park: Indiana Dunes National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20041005&page=9" title="Acadia National Park">Next Park: Acadia National Park</a>
 <p>
 </center>

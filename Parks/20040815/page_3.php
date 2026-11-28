@@ -37,8 +37,9 @@ The ride continues to be fairly level as it has been since the start.  But that 
 And just after that thought crosses my mind, the sign for Signal Mounted presents itself and I make a right turn.
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040815&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040815&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040815&page=1">1</a>
 <a href="index.php?action=Parks&date=20040815&page=2">2</a>
 <b>3</b>
@@ -47,12 +48,13 @@ And just after that thought crosses my mind, the sign for Signal Mounted present
 <a href="index.php?action=Parks&date=20040815&page=6">6</a>
 <a href="index.php?action=Parks&date=20040815&page=7">7</a>
 <a href="index.php?action=Parks&date=20040815&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040815&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040815&page=4" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Parks&date=20040815&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040815&page=1">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040805&page=4" title="Yellowstone National Park">Prev Park</a> | <a href="index.php?action=Stats&stat=Parks&date=20040822&page=6" title="Badlands National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040805&page=4" title="Yellowstone National Park">Prev Park: Yellowstone National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040822&page=6" title="Badlands National Park">Next Park: Badlands National Park</a>
 <p>
 </center>

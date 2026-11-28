@@ -37,14 +37,15 @@ include 'renderheading.php';
 <p>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20041005&page=1">1</a>
 <a href="index.php?action=Parks&date=20041005&page=2">2</a>
 <a href="index.php?action=Parks&date=20041005&page=3">3</a>
+</span>
 <hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20041005&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040921&page=8" title="Adirondack State Park"">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20041106&page=10" title="Mammoth Cave National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040921&page=8" title="Adirondack State Park"">Prev Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20041106&page=10" title="Mammoth Cave National Park">Next Park: Mammoth Cave National Park</a>
 <p>
 </center>

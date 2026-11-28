@@ -28,19 +28,20 @@ Surrounding vegetation is everywhere.
 The park proves to be a great place to get away and relax.  During my visit the weather is pleasant and only a few people are milling about which is an added bonus.  I rate my visit to the Indiana Dune National Park a 4 thumbs-up out of a possible 5 thumbs.
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040901&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040901&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040901&page=1">1</a>
 <a href="index.php?action=Parks&date=20040901&page=2">2</a>
 <a href="index.php?action=Parks&date=20040901&page=3">3</a>
 <a href="index.php?action=Parks&date=20040901&page=4">4</a>
+</span>
 <b>5</b><hr>
 <p>
 <a href="index.php?action=Parks&date=20040901&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040901&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040901&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040822&page=6" title="Badlands National Park">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20040921&page=8" title="Adirondack State Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040822&page=6" title="Badlands National Park">Prev Park: Badlands National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040921&page=8" title="Adirondack State Park">Next Park: Adirondack State Park</a>
 <p>
 </center>

@@ -26,12 +26,14 @@ include 'renderheading.php';
 <a href="index.php?action=Pics&name=Daily/20040711/96.JPG"><img src="Pics/Daily/20040711/96_sm.JPG"></a>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040711&page=1">1</a>
 <a href="index.php?action=Parks&date=20040711&page=2">2</a>
+</span>
 <a href="index.php?action=Parks&date=20040711&page=3">3</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040711&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040711&page=1#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="North Cascades National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="North Cascades National Park">Next Park: North Cascades National Park</a>
 <p>
 </center>

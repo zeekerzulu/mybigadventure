@@ -26,8 +26,9 @@ Hoping to descend quickly to shake away the cold temperature, I proceed back dow
 I finally finish my bike ride just as the sun is setting, its diminished rays are casting beautiful red hues on the surrounding mountain tops.  My tour of Glacier National Park via bike is a smashing success.  The scenery on the ride was top-notch.  The only thing that could have made the experience better was if God Himself descended out of the Heavens.  I rate my tour a solid 5 thumbs-up, a perfect score!  I -will- come back to Glacier another day to do more exploring.  
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040728&page=8" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040728&page=8" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040728&page=1">1</a>
 <a href="index.php?action=Parks&date=20040728&page=2">2</a>
 <a href="index.php?action=Parks&date=20040728&page=3">3</a>
@@ -36,13 +37,13 @@ I finally finish my bike ride just as the sun is setting, its diminished rays ar
 <a href="index.php?action=Parks&date=20040728&page=6">6</a>
 <a href="index.php?action=Parks&date=20040728&page=7">7</a>
 <a href="index.php?action=Parks&date=20040728&page=8">8</a>
+</span>
 <b>9</b><hr>
 <p>
 <a href="index.php?action=Parks&date=20040728&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040728&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="North Cascades National Park">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20040805&page=4" title="Yellowstone National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="North Cascades National Park">Prev Park: North Cascades National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040805&page=4" title="Yellowstone National Park">Next Park: Yellowstone National Park</a>
 <p>
 </center>

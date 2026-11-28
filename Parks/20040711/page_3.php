@@ -28,16 +28,18 @@ Finally!  The sun is starting to set.  The pictures turn out well I think, I'm h
 With the setting sun I hike back to the van and after a little driving exit the park.  Mount Rainier National Park turns out to be a nice park for sunset pictures, expecially when Mount Rainier is the subject of the photo.  Too bad I don't have more time to check out the park but that's okay, I live fairly close so I can always come back another time with relative ease.  I rate my tour of Mount Rainier National Park a 4.5 thumbs-up out of a possible 5 thumbs.
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040711&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040711&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040711&page=1">1</a>
 <a href="index.php?action=Parks&date=20040711&page=2">2</a>
+</span>
 <b>3</b><hr>
 <p>
 <a href="index.php?action=Parks&date=20040711&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040711&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040711&page=1#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="North Cascades National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="North Cascades National Park">Next Park: North Cascades National Park</a>
 <p>
 </center>

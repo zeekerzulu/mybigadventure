@@ -34,8 +34,9 @@ The morning greets me with a hazy, overcast smile.  The weather looks like it co
 After a short drive I arrive at the base of the mountain.  Whiteface Mountain, standing at 4,867 feet, is the 5th highest peak in Adirondack State Park.  Years ago they constructed the Whiteface Mountain Ski Area which boasts a multitude of great ski runs that start as high as 4,416 feet, providing a maximum vertical drop of 3216 feet, which is pretty awesome.
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040921&page=11" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040921&page=11" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040921&page=1">1</a>
 <a href="index.php?action=Parks&date=20040921&page=2">2</a>
 <a href="index.php?action=Parks&date=20040921&page=3">3</a>
@@ -56,13 +57,13 @@ After a short drive I arrive at the base of the mountain.  Whiteface Mountain, s
 <a href="index.php?action=Parks&date=20040921&page=18">18</a>
 <a href="index.php?action=Parks&date=20040921&page=19">19</a>
 <a href="index.php?action=Parks&date=20040921&page=20">20</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040921&page=13" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040921&page=13" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Parks&date=20040921&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040921&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20041005&page=9" title="Acadia National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Prev Park: Indiana Dunes National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20041005&page=9" title="Acadia National Park">Next Park: Acadia National Park</a>
 <p>
 </center>

@@ -43,8 +43,9 @@ Well, my tour is over, time to head back to the surface.
 <p>
 <center>
 <hr>
-<a href="index.php?action=Parks&date=20041116&page=18" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20041116&page=18" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20041116&page=1">1</a>
 <a href="index.php?action=Parks&date=20041116&page=2">2</a>
 <a href="index.php?action=Parks&date=20041116&page=3">3</a>
@@ -65,12 +66,13 @@ Well, my tour is over, time to head back to the surface.
 <a href="index.php?action=Parks&date=20041116&page=18">18</a>
 <b>19</b>
 <a href="index.php?action=Parks&date=20041116&page=20">20</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20041116&page=20" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20041116&page=20" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Parks&date=20041116&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041116&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041116&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20041107&page=11" title="Great Smoky Mountains National Park">Prev Park</a><!-- | <a href="index.php?action=Stats&stat=Parks&date=20041119&page=13" title="Cimarron Canyon State Park">Next Park</a>-->
+<a href="index.php?action=Stats&stat=Parks&date=20041107&page=11" title="Great Smoky Mountains National Park">Prev Park: Great Smoky Mountains National Park</a><!-- | <a href="index.php?action=Stats&stat=Parks&date=20041119&page=13" title="Cimarron Canyon State Park">Next Park: Cimarron Canyon State Park</a>-->
 <p>
 </center>

@@ -41,8 +41,9 @@ Downhill I go.  Not many cars are on the road so I pretty much have the whole ro
 After the downhill, I backtrack my way back to the Teton Range.
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040815&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040815&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040815&page=1">1</a>
 <a href="index.php?action=Parks&date=20040815&page=2">2</a>
 <a href="index.php?action=Parks&date=20040815&page=3">3</a>
@@ -51,12 +52,13 @@ After the downhill, I backtrack my way back to the Teton Range.
 <b>6</b>
 <a href="index.php?action=Parks&date=20040815&page=7">7</a>
 <a href="index.php?action=Parks&date=20040815&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040815&page=7" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040815&page=7" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Parks&date=20040815&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040815&page=1">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040805&page=4" title="Yellowstone National Park">Prev Park</a> | <a href="index.php?action=Stats&stat=Parks&date=20040822&page=6" title="Badlands National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040805&page=4" title="Yellowstone National Park">Prev Park: Yellowstone National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040822&page=6" title="Badlands National Park">Next Park: Badlands National Park</a>
 <p>
 </center>

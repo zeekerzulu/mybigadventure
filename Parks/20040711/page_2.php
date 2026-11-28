@@ -24,17 +24,19 @@ So here I sit and wait.  I still have a while to wait and I am bored once again.
 So I climb a little higher and discover the slope recedes quite a bit.  It's a rather quiet and magical place.  A place long lost but now rediscovered by yours truly.
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040711&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040711&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040711&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Parks&date=20040711&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040711&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040711&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Parks&date=20040711&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040711&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040711&page=1#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="North Cascades National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="North Cascades National Park">Next Park: North Cascades National Park</a>
 <p>
 </center>

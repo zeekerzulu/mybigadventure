@@ -58,16 +58,17 @@ A little more driving takes me to Blackwoods Campground.  I quickly grab a camps
 <hr>
 <center>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Parks&date=20041005&page=2">2</a>
 <a href="index.php?action=Parks&date=20041005&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20041005&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20041005&page=2" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Parks&date=20041005&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041005&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040921&page=8" title="Adirondack State Park"">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20041106&page=10" title="Mammoth Cave National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040921&page=8" title="Adirondack State Park"">Prev Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20041106&page=10" title="Mammoth Cave National Park">Next Park: Mammoth Cave National Park</a>
 <p>
 </center>

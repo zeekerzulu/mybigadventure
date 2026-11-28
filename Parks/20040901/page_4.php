@@ -32,20 +32,21 @@ Access to the lake requires a trek up some stairs and through the woods, to Gran
 Rip current is a bad thing, especially on a full stomach (note: they left that warning off the sign for some reason).
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040901&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040901&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040901&page=1">1</a>
 <a href="index.php?action=Parks&date=20040901&page=2">2</a>
 <a href="index.php?action=Parks&date=20040901&page=3">3</a>
 <b>4</b>
 <a href="index.php?action=Parks&date=20040901&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040901&page=5" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040901&page=5" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Parks&date=20040901&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040901&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040901&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040822&page=6" title="Badlands National Park">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20040921&page=8" title="Adirondack State Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040822&page=6" title="Badlands National Park">Prev Park: Badlands National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040921&page=8" title="Adirondack State Park">Next Park: Adirondack State Park</a>
 <p>
 </center>

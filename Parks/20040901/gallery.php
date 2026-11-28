@@ -54,15 +54,16 @@ include 'renderheading.php';
 <a href="index.php?action=Pics&name=Daily/20040901/DSCN0092.JPG"><img src="Pics/Daily/20040901/Small/DSCN0092.JPG"></a>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040901&page=1">1</a>
 <a href="index.php?action=Parks&date=20040901&page=2">2</a>
 <a href="index.php?action=Parks&date=20040901&page=3">3</a>
 <a href="index.php?action=Parks&date=20040901&page=4">4</a>
+</span>
 <a href="index.php?action=Parks&date=20040901&page=5">5</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040901&page=1" title="Top of Travel Log"">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040901&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040822&page=6" title="Badlands National Park">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20040921&page=8" title="Adirondack State Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040822&page=6" title="Badlands National Park">Prev Park: Badlands National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040921&page=8" title="Adirondack State Park">Next Park: Adirondack State Park</a>
 <p>
 </center>

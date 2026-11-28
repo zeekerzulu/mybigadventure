@@ -34,8 +34,9 @@ Sans pictures, the balance of my day is spent completing my bike ride.  I contin
 In the morning I drive to Wall, SD to buy 2 disposable 35mm film cameras.  I will use them as a stop gap measure, I plan to buy a new digital camera once I get to Minneapolis, MN, my next destination after Badlands.  My photography today will be limited to the 26 shots on the first disposable camera.  Bummer, I'm used to taking 10 times that number with my old digital.
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040822&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040822&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040822&page=1">1</a>
 <a href="index.php?action=Parks&date=20040822&page=2">2</a>
 <a href="index.php?action=Parks&date=20040822&page=3">3</a>
@@ -47,12 +48,13 @@ In the morning I drive to Wall, SD to buy 2 disposable 35mm film cameras.  I wil
 <a href="index.php?action=Parks&date=20040822&page=9">9</a>
 <a href="index.php?action=Parks&date=20040822&page=10">10</a>
 <a href="index.php?action=Parks&date=20040822&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=Parks&date=20040822&page=5" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Parks&date=20040822&page=5" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Parks&date=20040822&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040822&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040815&page=5" title="Grand Teton National Park">Prev Park</a> | <a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040815&page=5" title="Grand Teton National Park">Prev Park: Grand Teton National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040901&page=7" title="Indiana Dunes National Park">Next Park: Indiana Dunes National Park</a>
 <p>
 </center>

@@ -32,18 +32,19 @@ On the way down from the pass.  The sun is starting to set, there's a pink tinge
 Well that concludes my quick van tour of the North Cascades National Park.  I'm very surprised by the park's rugged beauty and wonderful vistas.  I must make a point to visit the park again sometime in the near future, when I have more time to hike and bike.  I rate North Cascades National Park a solid 4.5 thumbs-up out of a possible 5 thumbs.  Simply put, it's a spectacular park.
 <p>
 <center><hr>
-<a href="index.php?action=Parks&date=20040719&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Parks&date=20040719&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040719&page=1">1</a>
 <a href="index.php?action=Parks&date=20040719&page=2">2</a>
 <a href="index.php?action=Parks&date=20040719&page=3">3</a>
+</span>
 <b>4</b><hr>
 <p>
 <a href="index.php?action=Parks&date=20040719&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040719&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040719&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Parks&date=20040711&page=1" title="Mount Rainier National Park">Prev Park</a> |
-<a href="index.php?action=Stats&stat=Parks&date=20040728&page=3" title="Glacier National Park">Next Park</a>
+<a href="index.php?action=Stats&stat=Parks&date=20040711&page=1" title="Mount Rainier National Park">Prev Park: Mount Rainier National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Parks&date=20040728&page=3" title="Glacier National Park">Next Park: Glacier National Park</a>
 <p>
 </center>

@@ -29,14 +29,16 @@ include 'renderheading.php';
 <p>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Parks&date=20040806.1&page=1">1</a>
 <a href="index.php?action=Parks&date=20040806.1&page=2">2</a>
 <a href="index.php?action=Parks&date=20040806.1&page=3">3</a>
 <a href="index.php?action=Parks&date=20040806.1&page=4">4</a>
+</span>
 <hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040806&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040806&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Parks&date=20040805.2&page=1" title="Yellowstone National Park - Norris Geyser Basin">Prev Park Sight</a> | <a href="index.php?action=Parks&date=20040806.2&page=1" title="Yellowstone National Park - Old Faithful Area">Next Park Sight</a>
+<a href="index.php?action=Parks&date=20040805.2&page=1" title="Yellowstone National Park - Norris Geyser Basin">Prev Park Sight: Yellowstone National Park - Norris Geyser Basin</a><span class='PgSep'> | </span><a href="index.php?action=Parks&date=20040806.2&page=1" title="Yellowstone National Park - Old Faithful Area">Next Park Sight: Yellowstone National Park - Old Faithful Area</a>
 <p>
 </center>
