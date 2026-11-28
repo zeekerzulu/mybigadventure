@@ -43,16 +43,18 @@ Leaving Bighorn National Forest I run into this syncline thrust fault.  You know
 Well, I've just pass through Bighorn National Forest.  It was an interesting tour due to all the elevation gain and loss as I traversed the Bighorn Mountains from west to east.  Too bad it's such a crummy day weather-wise.  I rate my tour of Bighorn National Park a solid 4 thumbs-up out of a possible 5 thumbs.
 <p>
 <center><hr>
-<a href="index.php?action=Forests&date=20040817&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Forests&date=20040817&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Forests&date=20040817&page=1">1</a>
 <a href="index.php?action=Forests&date=20040817&page=2">2</a>
 <a href="index.php?action=Forests&date=20040817&page=3">3</a>
+</span>
 <b>4</b><hr>
 <p>
 <a href="index.php?action=Forests&date=20040817&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040817&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040817&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<!--<a href="index.php?action=Forests&date=20040818&page=1" title="Devils Tower">Next Forest</a>-->
+<!--<a href="index.php?action=Forests&date=20040818&page=1" title="Devils Tower">Next Forest: Devils Tower</a>-->
 </center>

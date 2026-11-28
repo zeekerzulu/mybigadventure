@@ -34,17 +34,19 @@ This desolate place actually nurtures wildflowers, I'm shocked!
 A cut-away hillside nearby displays interesting ribbons of color. The rockface shows evidence of past drill holes that were used to blast the rock apart to make way for the road.
 <p>
 <center><hr>
-<a href="index.php?action=Forests&date=20040817&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Forests&date=20040817&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Forests&date=20040817&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Forests&date=20040817&page=3">3</a>
 <a href="index.php?action=Forests&date=20040817&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=Forests&date=20040817&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Forests&date=20040817&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Forests&date=20040817&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040817&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040817&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<!--<a href="index.php?action=Forests&date=20040818&page=1" title="Devils Tower">Next Forest</a>-->
+<!--<a href="index.php?action=Forests&date=20040818&page=1" title="Devils Tower">Next Forest: Devils Tower</a>-->
 </center>

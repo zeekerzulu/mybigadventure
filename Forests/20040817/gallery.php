@@ -65,12 +65,14 @@ include 'renderheading.php';
 <a href="index.php?action=Pics&name=Favorites/Pictures/5038.JPG&nogallery=1"><img src="Pics/Favorites/Pictures/Small/5038.jpg"></a>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Forests&date=20040817&page=1">1</a>
 <a href="index.php?action=Forests&date=20040817&page=2">2</a>
 <a href="index.php?action=Forests&date=20040817&page=3">3</a>
+</span>
 <a href="index.php?action=Forests&date=20040817&page=4">4</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040817&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040817&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<!--<a href="index.php?action=Forests&date=20040818&page=1" title="Devils Tower">Next Forest</a>-->
+<!--<a href="index.php?action=Forests&date=20040818&page=1" title="Devils Tower">Next Forest: Devils Tower</a>-->
 </center>
