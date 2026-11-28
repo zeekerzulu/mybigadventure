@@ -1021,7 +1021,7 @@ body {
     clear: both;
     width: 100%;
     max-width: 340px;
-    margin: 0;
+    margin: 8px 0;
     line-height: 30px;
     text-align: left;
     word-spacing: -4px;
