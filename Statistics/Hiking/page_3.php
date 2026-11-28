@@ -46,8 +46,8 @@ Do you have your hiking boots on yet?  You do?  Great!  Come on, let's get hikin
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Hiking&date=20040807&page=2" title="Prev Hike"><<<</a>&nbsp;&nbsp;
-<b>Hike</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Hiking&date=20040807&page=2" title="Prev Hike"><<< Bunsen Peak - Yellowstone National Park</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Hiking&date=20040807.1&page=1" title="Sepulcher Mountain - Yellowstone National Park">1</a>
 <a href="index.php?action=Stats&stat=Hiking&date=20040807.2&page=2" title="Bunsen Peak - Yellowstone National Park">2</a>
 <b>3</b>
@@ -76,7 +76,8 @@ Do you have your hiking boots on yet?  You do?  Great!  Come on, let's get hikin
 <a href="index.php?action=Stats&stat=Hiking&date=20050109&page=26" title="Thomas Creek Bridge Viewpoint - Central Oregon Coast">26</a>
 <a href="index.php?action=Stats&stat=Hiking&date=20050110.1&page=27" title="Sand Lake, Northern Oregon Coast">27</a>
 <a href="index.php?action=Stats&stat=Hiking&date=20050110.2&page=28" title="Cannon Beach, Northern Oregon Coast">28</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Hiking&date=20040824&page=4" title="Next Hike">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Hiking&date=20040824&page=4" title="Next Hike">Saddle Pass Trail - Badlands National Park >>></a></span>
 <hr>
 <p>
 </center>

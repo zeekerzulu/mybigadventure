@@ -25,7 +25,7 @@ So many questions.  Think about them.  You may have a revelation of your own.
 <p>
 <center>
 <hr>
-<b>Revelation</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Stats&stat=Revelations&date=20040801&page=2" title="Hair is Overrated">2</a>
 <a href="index.php?action=Stats&stat=Revelations&date=20040804&page=3" title="Eating">3</a>
@@ -37,7 +37,8 @@ So many questions.  Think about them.  You may have a revelation of your own.
 <a href="index.php?action=Stats&stat=Revelations&date=2004&page=8">8</a>
 <a href="index.php?action=Stats&stat=Revelations&date=2004&page=9">9</a>
 <a href="index.php?action=Stats&stat=Revelations&date=20040729&page=10">10</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Revelations&date=20040801&page=2" title="Next Revelation">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Revelations&date=20040801&page=2" title="Next Revelation">Hair is Overrated >>></a></span>
 <hr>
 <p>
 </center>

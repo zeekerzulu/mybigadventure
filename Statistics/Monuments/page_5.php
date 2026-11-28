@@ -44,15 +44,16 @@ Even from a distance the monument looms large and impressive.  Come with me, and
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Monuments&date=20041021&page=4" title="Prev Monument"><<<</a>&nbsp;&nbsp;
-<b>Monument</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Monuments&date=20041021&page=4" title="Prev Monument"><<< Pilgrim Monument</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Monuments&date=20040708&page=1" title="Mount St. Helens National Volcanic Mountain">1</a>
 <a href="index.php?action=Stats&stat=Monuments&date=20040818&page=2" title="Devils Tower National Monument">2</a>
 <a href="index.php?action=Stats&stat=Monuments&date=20040821&page=3" title="Jewel Cave National Monument">3</a>
 <a href="index.php?action=Stats&stat=Monuments&date=20041021&page=4" title="Pilgrim Monument">4</a>
 <b>5</b>
 <a href="index.php?action=Stats&stat=Monuments&date=20041027&page=6" title="Washington Monument">6</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Monuments&date=20041027&page=6" title="Next Monument">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Monuments&date=20041027&page=6" title="Next Monument">Washington Monument >>></a></span>
 <hr>
 <p>
 </center>

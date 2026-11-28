@@ -20,8 +20,8 @@ Well, it must be, otherwise I could just spit it out and put it all out of my mi
 So, if anyone ever tells you they want to eat something just because it tastes good has unintentionally left out an important fact.  They enjoy eating it because it tastes good -and- they get to swallow it.
 <p>
 <center>
-<a href="index.php?action=Stats&stat=Revelations&date=20040801&page=2" title="Prev Revelation"><<<</a>&nbsp;&nbsp;
-<b>Revelation</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Revelations&date=20040801&page=2" title="Prev Revelation"><<< Hair is Overrated</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Revelations&date=20040729&page=1" title="Vista Disconnect">1</a>
 <a href="index.php?action=Stats&stat=Revelations&date=20040801&page=2" title="Hair is Overrated">2</a>
 <b>3</b>
@@ -33,5 +33,6 @@ So, if anyone ever tells you they want to eat something just because it tastes g
 <a href="index.php?action=Stats&stat=Revelations&date=2004&page=8">8</a>
 <a href="index.php?action=Stats&stat=Revelations&date=2004&page=9">9</a>
 <a href="index.php?action=Stats&stat=Revelations&date=20040729&page=10">10</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Revelations&date=20040806&page=4" title="Next Revelation">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Revelations&date=20040806&page=4" title="Next Revelation">The Mirror Trap >>></a></span>
 </center>

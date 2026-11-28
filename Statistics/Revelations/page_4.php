@@ -25,8 +25,8 @@ P.S. I dropped the mirror a week ago. No bad luck so far, fingers crossed.
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Revelations&date=20040804&page=3" title="Prev Revelation"><<<</a>&nbsp;&nbsp;
-<b>Revelation</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Revelations&date=20040804&page=3" title="Prev Revelation"><<< Eating</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Revelations&date=20040729&page=1" title="Vista Disconnect">1</a>
 <a href="index.php?action=Stats&stat=Revelations&date=20040801&page=2" title="Hair is Overrated">2</a>
 <a href="index.php?action=Stats&stat=Revelations&date=20040804&page=3" title="Eating">3</a>
@@ -38,7 +38,8 @@ P.S. I dropped the mirror a week ago. No bad luck so far, fingers crossed.
 <a href="index.php?action=Stats&stat=Revelations&date=2004&page=8">8</a>
 <a href="index.php?action=Stats&stat=Revelations&date=2004&page=9">9</a>
 <a href="index.php?action=Stats&stat=Revelations&date=20040729&page=10">10</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Revelations&date=20040807&page=5" title="Next Revelation">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Revelations&date=20040807&page=5" title="Next Revelation">Water >>></a></span>
 <hr>
 <p>
 </center>

@@ -24,8 +24,9 @@ Click <a href="index.php?action=StatsIndex&stat=Mishaps&page=1">here</a> to acce
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Favorites&subject=Oddities&page=14" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Favorites&subject=Oddities&page=14" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Favorites&subject=Pictures&page=1" title="Pictures">1</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Panoramas&page=2" title="Panoramas">2</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Biking&page=3" title="Biking">3</a>
@@ -42,6 +43,7 @@ Click <a href="index.php?action=StatsIndex&stat=Mishaps&page=1">here</a> to acce
 <a href="index.php?action=Stats&stat=Favorites&subject=Oddities&page=14" title="Oddities">14</a>
 <b>15</b>
 <a href="index.php?action=Stats&stat=Favorites&subject=Revelations&page=16" title="Revelations">16</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Favorites&subject=Revelations&page=16" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Favorites&subject=Revelations&page=16" title="Next Page">>>></a></span>
 <hr>
 </center>

@@ -26,8 +26,8 @@ I miss you Tim.
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Friends&date=20040907&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
-<b>Friend</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Friends&date=20040907&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Friends&date=20040720&page=1" title="Gil">1</a>
 <a href="index.php?action=Stats&stat=Friends&date=20040825&page=2" title="Greg">2</a>
 <a href="index.php?action=Stats&stat=Friends&date=20040905&page=3" title="Dan">3</a>
@@ -36,6 +36,7 @@ I miss you Tim.
 <b>6</b>
 <a href="index.php?action=Stats&stat=Friends&date=20040909&page=7" title="Sofia">7</a>
 <a href="index.php?action=Stats&stat=Friends&date=20040910&page=8" title="Mike">8</a>
+</span>
 <a href="index.php?action=Stats&stat=Friends&date=20040918&page=9" title="Gary, Shirley, Becky & Sherry">9 10 11 12</a>
 <a href="index.php?action=Stats&stat=Friends&date=20040919&page=10" title="Gary">13</a>
 <a href="index.php?action=Stats&stat=Friends&date=20040920&page=11" title="Ben & June">14 15</a>

@@ -53,11 +53,13 @@
 <center>
 <p>
 <hr>
-<a href="index.php?action=StatsIndex&stat=Sites&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=StatsIndex&stat=Sites&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=StatsIndex&stat=Sites&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=StatsIndex&stat=Sites&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=StatsIndex&stat=Sites&page=3" title="Next Page">>>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=StatsIndex&stat=Sites&page=3" title="Next Page">>>></a></span><hr>
 <p>
 </center>

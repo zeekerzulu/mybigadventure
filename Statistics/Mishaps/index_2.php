@@ -8,8 +8,10 @@
 <center>
 <p>
 <hr>
-<a href="index.php?action=StatsIndex&stat=Mishaps&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=StatsIndex&stat=Mishaps&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=StatsIndex&stat=Mishaps&page=1">1</a>
+</span>
 <b>2</b><hr>
 </center>

@@ -24,10 +24,11 @@ Christine & Ingrid, thanks for the lemonade and keep up the good work!
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=People&date=20040712.2&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
-<b>Person</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=People&date=20040712.2&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=People&date=20040712.1&page=1" title="Alexander">1</a>
 <a href="index.php?action=Stats&stat=People&date=20040712.2&page=2" title="Ted">2</a>
+</span>
 <b>3 4</b>
 <a href="index.php?action=Stats&stat=People&date=20040714.2&page=4" title="Paula & Rosemary">5 6</a>
 <a href="index.php?action=Stats&stat=People&date=20040716&page=5" title="Monica">7</a>

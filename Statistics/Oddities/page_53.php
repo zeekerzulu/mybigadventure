@@ -20,8 +20,8 @@ It's all good, right?  Different strokes for different folks, embrace diversity,
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Oddities&date=20041112.1&page=52" title="Prev Oddity"><<<</a>&nbsp;&nbsp;
-<b>Oddity</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Oddities&date=20041112.1&page=52" title="Prev Oddity"><<< Later Gater</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Oddities&date=20040708.1&page=1" title="Long Trek to the Bathroom">1</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20040708.2&page=2" title="Where the Rubber Meets the Road">2</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20040711&page=3" title="Lost Civilization">3</a>
@@ -134,6 +134,7 @@ It's all good, right?  Different strokes for different folks, embrace diversity,
 <a href="index.php?action=Stats&stat=Oddities&date=20050109.1&page=110" title="Run for the Hills!">110</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20050109.2&page=111" title="Mountain Injection">111</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20051010&page=112" title="Psychedelic Sand">112</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Oddities&date=20041116&page=54" title="Next Oddity">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Oddities&date=20041116&page=54" title="Next Oddity">Dripping Concoction >>></a></span>
 <hr>
 </center>

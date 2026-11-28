@@ -13,7 +13,7 @@ There's a public restroom in Speelyai Bay Park, near Cougar, Washington, that ha
 <p>
 <center>
 <hr>
-<b>Oddity</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Stats&stat=Oddities&date=20040708.2&page=2" title="Where the Rubber Meets the Road">2</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20040711&page=3" title="Lost Civilization">3</a>
@@ -126,6 +126,7 @@ There's a public restroom in Speelyai Bay Park, near Cougar, Washington, that ha
 <a href="index.php?action=Stats&stat=Oddities&date=20050109.1&page=110" title="Run for the Hills!">110</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20050109.2&page=111" title="Mountain Injection">111</a>
 <a href="index.php?action=Stats&stat=Oddities&date=20051010&page=112" title="Psychedelic Sand">112</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Oddities&date=20040708.2&page=2" title="Next Oddity">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Oddities&date=20040708.2&page=2" title="Next Oddity">Where the Rubber Meets the Road >>></a></span>
 <hr>
 </center>

@@ -28,7 +28,7 @@ Come with me now as I begin my tour of the island by road bike.
 <p>
 <center>
 <hr>
-<b>Sight</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Stats&stat=Sites&date=20040717&page=2" title="Dr. Sun Yat-Sen Classical Chinese Garden">2</a>
 <a href="index.php?action=Stats&stat=Sites&date=20040804&page=3" title="Montana Grizzly Encounters">3</a>
@@ -88,6 +88,7 @@ Come with me now as I begin my tour of the island by road bike.
 <a href="index.php?action=Stats&stat=Sites&date=20050110.1&page=57" title="Sand Lake">57</a>
 <a href="index.php?action=Stats&stat=Sites&date=20050110.2&page=58" title="Largest U.S. Sitka Spruce Tree">58</a>
 <a href="index.php?action=Stats&stat=Sites&date=20050110.3&page=59" title="Camp 18">59</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Sites&date=20040717&page=2" title="Next Sight">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Sites&date=20040717&page=2" title="Next Sight">Dr. Sun Yat-Sen Classical Chinese Garden >>></a></span>
 <hr><p>
 </center>

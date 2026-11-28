@@ -34,8 +34,8 @@ I suspect it won't take too much arm-pulling to get you to come tour the factory
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Sites&date=20040928&page=16" title="Prev Sight"><<<</a>&nbsp;&nbsp;
-<b>Sight</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Sites&date=20040928&page=16" title="Prev Sight"><<< Lake Champlain</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Sites&date=20040714&page=1" title="San Juan Island">1</a>
 <a href="index.php?action=Stats&stat=Sites&date=20040717&page=2" title="Dr. Sun Yat-Sen Classical Chinese Garden">2</a>
 <a href="index.php?action=Stats&stat=Sites&date=20040804&page=3" title="Montana Grizzly Encounters">3</a>
@@ -95,7 +95,8 @@ I suspect it won't take too much arm-pulling to get you to come tour the factory
 <a href="index.php?action=Stats&stat=Sites&date=20050110.1&page=57" title="Sand Lake">57</a>
 <a href="index.php?action=Stats&stat=Sites&date=20050110.2&page=58" title="Largest U.S. Sitka Spruce Tree">58</a>
 <a href="index.php?action=Stats&stat=Sites&date=20050110.3&page=59" title="Camp 18">59</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Sites&date=20041008.1&page=18" title="Next Sight">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Sites&date=20041008.1&page=18" title="Next Sight">Cadillac Mountain Sunrise >>></a></span>
 <hr>
 <p>
 </center>

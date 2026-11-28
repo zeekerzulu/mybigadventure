@@ -42,8 +42,8 @@ Hey, join me, I'm about to tour this spectacular tribute to an individual who wa
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Memorials&date=20040821&page=1" title="Prev Memorial"><<<</a>&nbsp;&nbsp;
-<b>Memorial</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Memorials&date=20040821&page=1" title="Prev Memorial"><<< Mount Rushmore National Memorial</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Memorials&date=20040821&page=1" title="Mount Rushmore National Memorial">1</a>
 <b>2</b>
 <a href="index.php?action=Stats&stat=Memorials&date=20041027.1&page=3" title="World War II Memorial">3</a>
@@ -52,6 +52,7 @@ Hey, join me, I'm about to tour this spectacular tribute to an individual who wa
 <a href="index.php?action=Stats&stat=Memorials&date=20041027.4&page=6" title="Korean War Veterans Memorial">6</a>
 <a href="index.php?action=Stats&stat=Memorials&date=20041027.5&page=7" title="Franklin Delano Roosevelt Memorial">7</a>
 <a href="index.php?action=Stats&stat=Memorials&date=20041027.6&page=8" title="Thomas Jefferson Memorial">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Memorials&date=20041027.1&page=3" title="Next Memorial">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Memorials&date=20041027.1&page=3" title="Next Memorial">World War II Memorial >>></a></span>
 <hr>
 </center>

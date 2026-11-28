@@ -33,8 +33,8 @@ I've just stepped off the brewery shuttle with an afternoon to kill.  Come along
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Communities&date=20041119.2&page=14" title="Prev Community"><<<</a>&nbsp;&nbsp;
-<b>Community</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Communities&date=20041119.2&page=14" title="Prev Community"><<< Taos Pueblo, New Mexico</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Communities&date=20040712&page=1" title="Seattle, Washington">1</a>
 <a href="index.php?action=Stats&stat=Communities&date=20040716&page=2" title="Vancouver, British Columbia">2</a>
 <a href="index.php?action=Stats&stat=Communities&date=20040725&page=3" title="Sandpoint, Idaho">3</a>
@@ -50,6 +50,7 @@ I've just stepped off the brewery shuttle with an afternoon to kill.  Come along
 <a href="index.php?action=Stats&stat=Communities&date=20041119&page=13" title="Taos, New Mexico">13</a>
 <a href="index.php?action=Stats&stat=Communities&date=20041119.2&page=14" title="Taos Pueblo, New Mexico">14</a>
 <b>15</b>
+</span>
 <hr>
 <p>
 </center>

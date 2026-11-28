@@ -44,7 +44,7 @@ I've just saddled up.  Come join me as I venture my first try at some semi-serio
 <p>
 <center>
 <hr>
-<b>Bike</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Fifes Ridge">2</a>
 <a href="index.php?action=Stats&stat=Biking&date=20040712&page=3" title="Downtown Seattle">3</a>
@@ -64,7 +64,8 @@ I've just saddled up.  Come join me as I venture my first try at some semi-serio
 <a href="index.php?action=Stats&stat=Biking&date=20041006&page=17" title="Acadia National Bike">17</a>
 <a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">18</a>
 <a href="index.php?action=Stats&stat=Biking&date=20041118&page=19" title="Rio Grande del Rancho">19</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Next Bike">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Next Bike">Fifes Ridge >>></a></span>
 <hr>
 <p>
 </center>

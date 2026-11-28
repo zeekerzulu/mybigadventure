@@ -23,8 +23,8 @@ For a better world please chant this mantra. Hair, BAAAAAD! Baldness, GOOOOOOD!
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Revelations&date=20040729&page=1" title="Prev Revelation"><<<</a>&nbsp;&nbsp;
-<b>Revelation</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Revelations&date=20040729&page=1" title="Prev Revelation"><<< Vista Disconnect</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Revelations&date=20040729&page=1" title="Vista Disconnect">1</a>
 <b>2</b>
 <a href="index.php?action=Stats&stat=Revelations&date=20040804&page=3" title="Eating">3</a>
@@ -36,7 +36,8 @@ For a better world please chant this mantra. Hair, BAAAAAD! Baldness, GOOOOOOD!
 <a href="index.php?action=Stats&stat=Revelations&date=2004&page=8">8</a>
 <a href="index.php?action=Stats&stat=Revelations&date=2004&page=9">9</a>
 <a href="index.php?action=Stats&stat=Revelations&date=20040729&page=10">10</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Revelations&date=20040804&page=3" title="Next Revelation">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Revelations&date=20040804&page=3" title="Next Revelation">Eating >>></a></span>
 <hr>
 <p>
 </center>

@@ -52,8 +52,8 @@ Hey, I'm about to enter the park now, come along with me as I make haste to inve
 <p>
 <hr>
 <center>
-<a href="index.php?action=Stats&stat=Parks&date=20041107&page=11" title="Prev Park"><<<</a>&nbsp;&nbsp;
-<b>Park</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Parks&date=20041107&page=11" title="Prev Park"><<< Great Smoky Mountains National Park</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Parks&date=20040711&page=1" title="Mount Rainier National Park">1</a>
 <a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="North Cascades National Park">2</a>
 <a href="index.php?action=Stats&stat=Parks&date=20040728&page=3" title="Glacier National Park">3</a>
@@ -74,6 +74,7 @@ Hey, I'm about to enter the park now, come along with me as I make haste to inve
 <a href="index.php?action=Stats&stat=Parks&date=20041217&page=18" title="Petrified Forest National Park">18</a>
 <a href="index.php?action=Stats&stat=Parks&date=20050106&page=19" title="Yosemite National Park">19</a>
 <a href="index.php?action=Stats&stat=Parks&date=20050108&page=20" title="Humboldt Redwood State Park">20</a>
+</span>
 &nbsp;&nbsp;<a href="index.php?action=Stats&stat=Parks&date=20041119&page=13" title="Next Park">>>></a>-->
 <hr>
 <p>

@@ -52,6 +52,7 @@
 <center>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=StatsIndex&stat=People&page=2">2</a>
 <!--
@@ -59,5 +60,6 @@
 <a href="index.php?action=Stats&stat=People&date=2004&page=4">4</a>
 <a href="index.php?action=Stats&stat=People&date=2004&page=5">5</a>
 <a href="index.php?action=Stats&stat=People&date=2004&page=6">6</a>-->
-&nbsp;&nbsp;<a href="index.php?action=StatsIndex&stat=People&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=StatsIndex&stat=People&page=2" title="Next Page">>>></a></span><hr>
 </center>

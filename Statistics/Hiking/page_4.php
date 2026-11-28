@@ -46,8 +46,8 @@ Are you ready to blast through multiple zones of geology with me in record time?
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Hiking&date=20040824&page=3" title="Prev Hike"><<<</a>&nbsp;&nbsp;
-<b>Hike</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Hiking&date=20040824&page=3" title="Prev Hike"><<< Notch Trail - Badlands National Park</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Hiking&date=20040807.1&page=1" title="Sepulcher Mountain - Yellowstone National Park">1</a>
 <a href="index.php?action=Stats&stat=Hiking&date=20040807.2&page=2" title="Bunsen Peak - Yellowstone National Park">2</a>
 <a href="index.php?action=Stats&stat=Hiking&date=20040824.1&page=3" title="Notch Trail - Badlands National Park">3</a>
@@ -76,7 +76,8 @@ Are you ready to blast through multiple zones of geology with me in record time?
 <a href="index.php?action=Stats&stat=Hiking&date=20050109&page=26" title="Thomas Creek Bridge Viewpoint - Central Oregon Coast">26</a>
 <a href="index.php?action=Stats&stat=Hiking&date=20050110.1&page=27" title="Sand Lake, Northern Oregon Coast">27</a>
 <a href="index.php?action=Stats&stat=Hiking&date=20050110.2&page=28" title="Cannon Beach, Northern Oregon Coast">28</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Hiking&date=20040923&page=5" title="Next Hike">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Hiking&date=20040923&page=5" title="Next Hike">Mount Marcy - Adirondack State Park >>></a></span>
 <hr>
 <p>
 </center>

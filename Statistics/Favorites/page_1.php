@@ -16,6 +16,7 @@ Click <a href="index.php?action=FavoritePictures&page=1">here</a> for a tour of 
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Stats&stat=Favorites&subject=Panoramas&page=2" title="Panoramas">2</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Biking&page=3" title="Biking">3</a>
@@ -32,6 +33,7 @@ Click <a href="index.php?action=FavoritePictures&page=1">here</a> for a tour of 
 <a href="index.php?action=Stats&stat=Favorites&subject=Oddities&page=14" title="Oddities">14</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Mishaps&page=15" title="Mishaps">15</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Revelations&page=16" title="Revelations">16</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Favorites&subject=Panoramas&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Favorites&subject=Panoramas&page=2" title="Next Page">>>></a></span>
 <hr>
 </center>

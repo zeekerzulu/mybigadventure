@@ -39,8 +39,8 @@ I'm heading into Bar Harbor now, so jump in the van and let's tour this charming
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Communities&date=20041004&page=7" title="Prev Community"><<<</a>&nbsp;&nbsp;
-<b>Community</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Communities&date=20041004&page=7" title="Prev Community"><<< Montpelier, Vermont</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Communities&date=20040712&page=1" title="Seattle, Washington">1</a>
 <a href="index.php?action=Stats&stat=Communities&date=20040716&page=2" title="Vancouver, British Columbia">2</a>
 <a href="index.php?action=Stats&stat=Communities&date=20040725&page=3" title="Sandpoint, Idaho">3</a>
@@ -56,7 +56,8 @@ I'm heading into Bar Harbor now, so jump in the van and let's tour this charming
 <a href="index.php?action=Stats&stat=Communities&date=20041119&page=13" title="Taos, New Mexico">13</a>
 <a href="index.php?action=Stats&stat=Communities&date=20041119.2&page=14" title="Taos Pueblo, New Mexico">14</a>
 <a href="index.php?action=Stats&stat=Communities&date=20041122&page=15" title="Golden, Colorado">15</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Communities&date=20041020&page=9" title="Next Community">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Communities&date=20041020&page=9" title="Next Community">Boston, Massachusetts >>></a></span>
 <hr>
 <p>
 </center>

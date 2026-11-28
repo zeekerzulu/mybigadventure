@@ -69,14 +69,15 @@ Due to the Museum's size, I'm going to have to take care to pick the best exhibi
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Museums&date=20040801&page=1" title="Prev Museum"><<<</a>&nbsp;&nbsp;
-<b>Museum</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Museums&date=20040801&page=1" title="Prev Museum"><<< Museum of the Rockies</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Museums&date=20040801&page=1" title="Museum of the Rockies">1</a>
 <b>2</b>
 <a href="index.php?action=Stats&stat=Museums&date=20041029&page=3" title="Smithsonian Institution National Museum of Natural History">3</a>
 <a href="index.php?action=Stats&stat=Museums&date=20041117&page=4" title="International UFO Museum and Research Center">4</a>
 <a href="index.php?action=Stats&stat=Museums&date=20041122&page=5" title="Buffalo Bill Museum & Grave">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Museums&date=20041029&page=3" title="Next Museum">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Museums&date=20041029&page=3" title="Next Museum">Smithsonian Institution National Museum of Natural History >>></a></span>
 <hr>
 </center>
 <p>

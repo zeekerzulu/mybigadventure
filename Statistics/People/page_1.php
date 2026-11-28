@@ -20,9 +20,10 @@ He tells me he isn't worried about anything though, his trust is with the Lord. 
 <p>
 <center>
 <hr>
-<b>Person</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Stats&stat=People&date=20040712.2&page=2" title="Ted">2</a>
+</span>
 <a href="index.php?action=Stats&stat=People&date=20040714.1&page=3" title="Christine & Ingrid">3 4</a>
 <a href="index.php?action=Stats&stat=People&date=20040714.2&page=4" title="Paula & Rosemary">5 6</a>
 <a href="index.php?action=Stats&stat=People&date=20040716&page=5" title="Monica">7</a>

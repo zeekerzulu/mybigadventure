@@ -43,8 +43,8 @@ Rather than present my tour chronologically, I've decided to categorize the sigh
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Communities&date=20041110&page=11" title="Prev Community"><<<</a>&nbsp;&nbsp;
-<b>Community</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Communities&date=20041110&page=11" title="Prev Community"><<< Memphis, Tennessee</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Communities&date=20040712&page=1" title="Seattle, Washington">1</a>
 <a href="index.php?action=Stats&stat=Communities&date=20040716&page=2" title="Vancouver, British Columbia">2</a>
 <a href="index.php?action=Stats&stat=Communities&date=20040725&page=3" title="Sandpoint, Idaho">3</a>
@@ -60,7 +60,8 @@ Rather than present my tour chronologically, I've decided to categorize the sigh
 <a href="index.php?action=Stats&stat=Communities&date=20041119&page=13" title="Taos, New Mexico">13</a>
 <a href="index.php?action=Stats&stat=Communities&date=20041119.2&page=14" title="Taos Pueblo, New Mexico">14</a>
 <a href="index.php?action=Stats&stat=Communities&date=20041122&page=15" title="Golden, Colorado">15</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Communities&date=20041119&page=13" title="Next Community">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Communities&date=20041119&page=13" title="Next Community">Taos, New Mexico >>></a></span>
 <hr>
 <p>
 </center>

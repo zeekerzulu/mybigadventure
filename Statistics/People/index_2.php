@@ -11,9 +11,11 @@
 <div class='Clear'></div>
 <p>
 <center><hr>
-<a href="index.php?action=StatsIndex&stat=People&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=StatsIndex&stat=People&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=StatsIndex&stat=People&page=1">1</a>
+</span>
 <b>2</b><hr>
 <!--
 <a href="index.php?action=Stats&stat=People&date=2004&page=3">3</a>

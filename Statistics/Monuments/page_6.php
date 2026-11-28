@@ -44,14 +44,15 @@ The monument is closed today, so all I can do is take pictures of it at a distan
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Monuments&date=20041023&page=5" title="Prev Monument"><<<</a>&nbsp;&nbsp;
-<b>Monument</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Monuments&date=20041023&page=5" title="Prev Monument"><<< National Monument to the Forefathers</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Monuments&date=20040708&page=1" title="Mount St. Helens National Volcanic Mountain">1</a>
 <a href="index.php?action=Stats&stat=Monuments&date=20040818&page=2" title="Devils Tower National Monument">2</a>
 <a href="index.php?action=Stats&stat=Monuments&date=20040821&page=3" title="Jewel Cave National Monument">3</a>
 <a href="index.php?action=Stats&stat=Monuments&date=20041021&page=4" title="Pilgrim Monument">4</a>
 <a href="index.php?action=Stats&stat=Monuments&date=20041023&page=5" title="National Monument to the Forefathers">5</a>
 <b>6</b>
+</span>
 <hr>
 <p>
 </center>

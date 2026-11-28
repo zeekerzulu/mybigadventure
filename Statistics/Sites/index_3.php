@@ -27,10 +27,12 @@
 <center>
 <p>
 <hr>
-<a href="index.php?action=StatsIndex&stat=Sites&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=StatsIndex&stat=Sites&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=StatsIndex&stat=Sites&page=1">1</a>
 <a href="index.php?action=StatsIndex&stat=Sites&page=2">2</a>
 <b>3</b>
+</span>
 <hr>
 </center>

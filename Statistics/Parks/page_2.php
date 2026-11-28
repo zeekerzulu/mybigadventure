@@ -48,8 +48,8 @@ Come on, jump in the van and accompany me as I drive through this spectacular na
 <p>
 <hr>
 <center>
-<a href="index.php?action=Stats&stat=Parks&date=20040711&page=1" title="Prev Park"><<<</a>&nbsp;&nbsp;
-<b>Park</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Parks&date=20040711&page=1" title="Prev Park"><<< Mount Rainier National Park</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Parks&date=20040711&page=1" title="Mount Rainier National Park">1</a>
 <b>2</b>
 <a href="index.php?action=Stats&stat=Parks&date=20040728&page=3" title="Glacier National Park">3</a>
@@ -70,7 +70,8 @@ Come on, jump in the van and accompany me as I drive through this spectacular na
 <a href="index.php?action=Stats&stat=Parks&date=20041217&page=18" title="Petrified Forest National Park">18</a>
 <a href="index.php?action=Stats&stat=Parks&date=20050106&page=19" title="Yosemite National Park">19</a>
 <a href="index.php?action=Stats&stat=Parks&date=20050108&page=20" title="Humboldt Redwood State Park">20</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Parks&date=20040728&page=3" title="Next Park">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Parks&date=20040728&page=3" title="Next Park">Glacier National Park >>></a></span>
 <hr>
 <p>
 </center>

@@ -40,13 +40,14 @@ Come with me up the hill for a look around, and a story about why there's concre
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Museums&date=20041117&page=4" title="Prev Museum"><<<</a>&nbsp;&nbsp;
-<b>Museum</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Museums&date=20041117&page=4" title="Prev Museum"><<< International UFO Museum and Research Center</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Museums&date=20040801&page=1" title="Museum of the Rockies">1</a>
 <a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Smithsonian Institution National Air & Space Museum">2</a>
 <a href="index.php?action=Stats&stat=Museums&date=20041029&page=3" title="Smithsonian Institution National Museum of Natural History">3</a>
 <a href="index.php?action=Stats&stat=Museums&date=20041117&page=4" title="International UFO Museum and Research Center">4</a>
 <b>5</b>
+</span>
 <hr>
 </center>
 <p>

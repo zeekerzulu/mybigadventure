@@ -44,8 +44,8 @@ Come along with me and experience the shame of my high altitude struggle and toi
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="Prev Bike"><<<</a>&nbsp;&nbsp;
-<b>Bike</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="Prev Bike"><<< The Heart of Acadia - Acadia National Park</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Biking&date=20040709&page=1" title="Lewis River - Gifford Pinchot National Forest">1</a>
 <a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Fifes Ridge - Mount Baker/Snoqualmie National Forest">2</a>
 <a href="index.php?action=Stats&stat=Biking&date=20040712&page=3" title="Downtown Seattle - Seattle Washington">3</a>
@@ -65,6 +65,7 @@ Come along with me and experience the shame of my high altitude struggle and toi
 <a href="index.php?action=Stats&stat=Biking&date=20041006&page=17" title="Acadia National Park - Central Maine Coast">17</a>
 <a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia - Acadia National Park">18</a>
 <b>19</b>
+</span>
 <hr>
 <p>
 </center>

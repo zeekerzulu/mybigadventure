@@ -83,6 +83,7 @@ Jump in the van with me as I drive through this spectacular national park.
 <p>
 <center>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Stats&stat=Parks&date=20040719&page=2">2</a>
 <a href="index.php?action=Stats&stat=Parks&date=20040728&page=3">3</a>
@@ -103,6 +104,7 @@ Jump in the van with me as I drive through this spectacular national park.
 <a href="index.php?action=Stats&stat=Parks&date=20040711&page=18">18</a>
 <a href="index.php?action=Stats&stat=Parks&date=20040711&page=19">19</a>
 <a href="index.php?action=Stats&stat=Parks&date=20040719&page=20">20</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="Next Page">>>></a></span>
 <p>
 </center>-->

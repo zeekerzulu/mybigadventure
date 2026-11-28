@@ -34,8 +34,8 @@ Are you ready for some bonzi tree action?  Come with me as I begin my tour.
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Sites&date=20040714&page=1" title="Prev Sight"><<<</a>&nbsp;&nbsp;
-<b>Sight</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Sites&date=20040714&page=1" title="Prev Sight"><<< San Juan Island</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Sites&date=20040714&page=1" title="San Juan Island">1</a>
 <b>2</b>
 <a href="index.php?action=Stats&stat=Sites&date=20040804&page=3" title="Montana Grizzly Encounters">3</a>
@@ -95,6 +95,7 @@ Are you ready for some bonzi tree action?  Come with me as I begin my tour.
 <a href="index.php?action=Stats&stat=Sites&date=20050110.1&page=57" title="Sand Lake">57</a>
 <a href="index.php?action=Stats&stat=Sites&date=20050110.2&page=58" title="Largest U.S. Sitka Spruce Tree">58</a>
 <a href="index.php?action=Stats&stat=Sites&date=20050110.3&page=59" title="Camp 18">59</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Sites&date=20040804&page=3" title="Next Sight">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Sites&date=20040804&page=3" title="Next Sight">Montana Grizzly Encounters >>></a></span>
 <hr><p>
 </center>

@@ -52,8 +52,8 @@ Has your interest been sufficiently piqued?  Do you want to learn more about the
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Hiking&date=20041005&page=6" title="Prev Hike"><<<</a>&nbsp;&nbsp;
-<b>Hike</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Hiking&date=20041005&page=6" title="Prev Hike"><<< Cadillac Mountain - Acadia National Park</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Hiking&date=20040807.1&page=1" title="Sepulcher Mountain - Yellowstone National Park">1</a>
 <a href="index.php?action=Stats&stat=Hiking&date=20040807.2&page=2" title="Bunsen Peak - Yellowstone National Park">2</a>
 <a href="index.php?action=Stats&stat=Hiking&date=20040824.1&page=3" title="Notch Trail - Badlands National Park">3</a>
@@ -82,7 +82,8 @@ Has your interest been sufficiently piqued?  Do you want to learn more about the
 <a href="index.php?action=Stats&stat=Hiking&date=20050109&page=26" title="Thomas Creek Bridge Viewpoint - Central Oregon Coast">26</a>
 <a href="index.php?action=Stats&stat=Hiking&date=20050110.1&page=27" title="Sand Lake, Northern Oregon Coast">27</a>
 <a href="index.php?action=Stats&stat=Hiking&date=20050110.2&page=28" title="Cannon Beach, Northern Oregon Coast">28</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Hiking&date=20041017&page=8" title="Next Hike">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Hiking&date=20041017&page=8" title="Next Hike">Pleasant Mountain - Southern Maine >>></a></span>
 <hr>
 <p>
 </center>

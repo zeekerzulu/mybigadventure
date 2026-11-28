@@ -15,7 +15,7 @@ Fortunately, I manage to find it not far from where I first noticed it missing. 
 <p>
 <center>
 <hr>
-<b>Mishap</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Stats&stat=Mishaps&date=20040709.2&page=2" title="Missing Watch">2</a>
 <a href="index.php?action=Stats&stat=Mishaps&date=20040710.1&page=3" title="Nocturnal Muscle Cramp">3</a>
@@ -43,6 +43,7 @@ Fortunately, I manage to find it not far from where I first noticed it missing. 
 <a href="index.php?action=Stats&stat=Mishaps&date=20050102&page=24" title="Little Rock Slide">24</a>
 <a href="index.php?action=Stats&stat=Mishaps&date=20050103&page=25" title="Big Rock Slide">25</a>
 <a href="index.php?action=Stats&stat=Mishaps&date=20050105&page=26" title="Violated Camper">26</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Mishaps&date=20040709.2&page=2" title="Next Mishap">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Mishaps&date=20040709.2&page=2" title="Next Mishap">Missing Watch >>></a></span>
 <hr>
 </center>

@@ -41,7 +41,7 @@ Today I'll be spending a full day in Seattle touring the city on my bicycle.  Co
 <p>
 <center>
 <hr>
-<b>Community</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Stats&stat=Communities&date=20040716&page=2" title="Vancouver, British Columbia">2</a>
 <a href="index.php?action=Stats&stat=Communities&date=20040725&page=3" title="Sandpoint, Idaho">3</a>
@@ -57,7 +57,8 @@ Today I'll be spending a full day in Seattle touring the city on my bicycle.  Co
 <a href="index.php?action=Stats&stat=Communities&date=20041119&page=13" title="Taos, New Mexico">13</a>
 <a href="index.php?action=Stats&stat=Communities&date=20041119.2&page=14" title="Taos Pueblo, New Mexico">14</a>
 <a href="index.php?action=Stats&stat=Communities&date=20041122&page=15" title="Golden, Colorado">15</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Communities&date=20040716&page=2" title="Next Community">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Communities&date=20040716&page=2" title="Next Community">Vancouver, British Columbia >>></a></span>
 <hr>
 <p>
 </center>

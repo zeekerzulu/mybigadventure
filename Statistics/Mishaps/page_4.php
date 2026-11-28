@@ -13,8 +13,8 @@ After arriving at the Crow Creek Campground in Central Washington State, I walk 
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Mishaps&date=20040710.1&page=3" title="Prev Mishap"><<<</a>&nbsp;&nbsp;
-<b>Mishap</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Mishaps&date=20040710.1&page=3" title="Prev Mishap"><<< Nocturnal Muscle Cramp</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Mishaps&date=20040709.1&page=1" title="Lost Bike Computer">1</a>
 <a href="index.php?action=Stats&stat=Mishaps&date=20040709.2&page=2" title="Missing Watch">2</a>
 <a href="index.php?action=Stats&stat=Mishaps&date=20040710.1&page=3" title="Nocturnal Muscle Cramp">3</a>
@@ -42,6 +42,7 @@ After arriving at the Crow Creek Campground in Central Washington State, I walk 
 <a href="index.php?action=Stats&stat=Mishaps&date=20050102&page=24" title="Little Rock Slide">24</a>
 <a href="index.php?action=Stats&stat=Mishaps&date=20050103&page=25" title="Big Rock Slide">25</a>
 <a href="index.php?action=Stats&stat=Mishaps&date=20050105&page=26" title="Violated Camper">26</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Mishaps&date=20040721&page=5" title="Next Mishap">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Mishaps&date=20040721&page=5" title="Next Mishap">Idiotic Road Rash >>></a></span>
 <hr>
 </center>

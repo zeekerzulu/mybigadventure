@@ -46,7 +46,7 @@ I see my daylight is burning quickly, there's no time to waste, no room for hast
 <p>
 <center>
 <hr>
-<b>Hike</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Stats&stat=Hiking&date=20040807.2&page=2" title="Bunsen Peak - Yellowstone National Park">2</a>
 <a href="index.php?action=Stats&stat=Hiking&date=20040824.1&page=3" title="Notch Trail - Badlands National Park">3</a>
@@ -75,7 +75,8 @@ I see my daylight is burning quickly, there's no time to waste, no room for hast
 <a href="index.php?action=Stats&stat=Hiking&date=20050109&page=26" title="Thomas Creek Bridge Viewpoint - Central Oregon Coast">26</a>
 <a href="index.php?action=Stats&stat=Hiking&date=20050110.1&page=27" title="Sand Lake, Northern Oregon Coast">27</a>
 <a href="index.php?action=Stats&stat=Hiking&date=20050110.2&page=28" title="Cannon Beach, Northern Oregon Coast">28</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Hiking&date=20040807&page=2" title="Next Hike">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Hiking&date=20040807&page=2" title="Next Hike">Bunsen Peak - Yellowstone National Park >>></a></span>
 <hr>
 <p>
 </center>

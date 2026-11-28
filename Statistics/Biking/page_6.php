@@ -42,8 +42,8 @@ Well, it's time to push off to Chinatown.  Are you interested in Chinese culture
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Biking&date=20040716&page=5" title="Prev Bike"><<<</a>&nbsp;&nbsp;
-<b>Bike</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Biking&date=20040716&page=5" title="Prev Bike"><<< Vancouver Waterfront</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Biking&date=20040709&page=1" title="Lewis River">1</a>
 <a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Fifes Ridge">2</a>
 <a href="index.php?action=Stats&stat=Biking&date=20040712&page=3" title="Downtown Seattle">3</a>
@@ -63,7 +63,8 @@ Well, it's time to push off to Chinatown.  Are you interested in Chinese culture
 <a href="index.php?action=Stats&stat=Biking&date=20041006&page=17" title="Acadia National Bike">17</a>
 <a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">18</a>
 <a href="index.php?action=Stats&stat=Biking&date=20041118&page=19" title="Rio Grande del Rancho">19</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Biking&date=20040721&page=7" title="Next Bike">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Biking&date=20040721&page=7" title="Next Bike">Cenntenial Trail >>></a></span>
 <hr>
 <p>
 </center>

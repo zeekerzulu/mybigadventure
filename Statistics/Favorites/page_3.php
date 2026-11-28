@@ -28,8 +28,9 @@ Click <a href="index.php?action=StatsIndex&stat=Biking&page=1">here</a> to acces
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Favorites&subject=Panoramas&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Favorites&subject=Panoramas&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Favorites&subject=Pictures&page=1" title="Pictures">1</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Panoramas&page=2" title="Panoramas">2</a>
 <b>3</b>
@@ -46,6 +47,7 @@ Click <a href="index.php?action=StatsIndex&stat=Biking&page=1">here</a> to acces
 <a href="index.php?action=Stats&stat=Favorites&subject=Oddities&page=14" title="Oddities">14</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Mishaps&page=15" title="Mishaps">15</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Revelations&page=16" title="Revelations">16</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Favorites&subject=Hiking&page=4" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Favorites&subject=Hiking&page=4" title="Next Page">>>></a></span>
 <hr>
 </center>

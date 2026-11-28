@@ -12,8 +12,9 @@
 <div class='Clear'></div></div>
 <p>
 <center>
-<a href="index.php?action=StatsIndex&stat=States&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=StatsIndex&stat=States&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=StatsIndex&stat=States&page=1">1</a>
 <a href="index.php?action=StatsIndex&stat=States&page=2">2</a>
 <b>3</b>
@@ -21,6 +22,7 @@
 <a href="index.php?action=StatsIndex&stat=States&page=4">4</a>
 <a href="index.php?action=StatsIndex&stat=States&page=5">5</a>
 <a href="index.php?action=StatsIndex&stat=States&page=6">6</a>
+</span>
 &nbsp;&nbsp;<a href="index.php?action=StatsIndex&stat=State&page=2" title="Next Page">>>></a>-->
 <p>
 </center>

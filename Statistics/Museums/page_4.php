@@ -41,14 +41,15 @@ Are you interesting in learning more about UFOs?  I know I am.  Come with me now
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Museums&date=20041029&page=3" title="Prev Museum"><<<</a>&nbsp;&nbsp;
-<b>Museum</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Museums&date=20041029&page=3" title="Prev Museum"><<< Smithsonian Institution National Museum of Natural History</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Museums&date=20040801&page=1" title="Museum of the Rockies">1</a>
 <a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Smithsonian Institution National Air & Space Museum">2</a>
 <a href="index.php?action=Stats&stat=Museums&date=20041028&page=3" title="Smithsonian Institution National Museum of Natural History">3</a>
 <b>4</b>
 <a href="index.php?action=Stats&stat=Museums&date=20041122&page=5" title="Buffalo Bill Museum & Grave">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Museums&date=20041122&page=5" title="Next Museum">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Museums&date=20041122&page=5" title="Next Museum">Buffalo Bill Museum & Grave >>></a></span>
 <hr>
 </center>
 <p>

@@ -46,8 +46,8 @@ I just arrived at the Memorial.  I'm finding myself rather interested in taking 
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Memorials&date=20041027.3&page=5" title="Prev Memorial"><<<</a>&nbsp;&nbsp;
-<b>Memorial</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Memorials&date=20041027.3&page=5" title="Prev Memorial"><<< Lincoln Memorial</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Memorials&date=20040821&page=1" title="Mount Rushmore National Memorial">1</a>
 <a href="index.php?action=Stats&stat=Memorials&date=20041025&page=2" title="Ulysses S. Grant Memorial">2</a>
 <a href="index.php?action=Stats&stat=Memorials&date=20041027.1&page=3" title="World War II Memorial">3</a>
@@ -56,6 +56,7 @@ I just arrived at the Memorial.  I'm finding myself rather interested in taking 
 <b>6</b>
 <a href="index.php?action=Stats&stat=Memorials&date=20041027.5&page=7" title="Franklin Delano Roosevelt Memorial">7</a>
 <a href="index.php?action=Stats&stat=Memorials&date=20041027.6&page=8" title="Thomas Jefferson Memorial">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Memorials&date=20041027.5&page=7" title="Next Memorial">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Memorials&date=20041027.5&page=7" title="Next Memorial">Franklin Delano Roosevelt Memorial >>></a></span>
 <hr>
 </center>

@@ -48,8 +48,8 @@ I've arrive at the entrance of the Memorial and I'm getting ready to enter its f
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Memorials&date=20041027.4&page=6" title="Prev Memorial"><<<</a>&nbsp;&nbsp;
-<b>Memorial</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Memorials&date=20041027.4&page=6" title="Prev Memorial"><<< Korean War Veterans Memorial</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Memorials&date=20040821&page=1" title="Mount Rushmore National Memorial">1</a>
 <a href="index.php?action=Stats&stat=Memorials&date=20041025&page=2" title="Ulysses S. Grant Memorial">2</a>
 <a href="index.php?action=Stats&stat=Memorials&date=20041027.1&page=3" title="World War II Memorial">3</a>
@@ -58,6 +58,7 @@ I've arrive at the entrance of the Memorial and I'm getting ready to enter its f
 <a href="index.php?action=Stats&stat=Memorials&date=20041027.4&page=6" title="Korean War Veterans Memorial">6</a>
 <b>7</b>
 <a href="index.php?action=Stats&stat=Memorials&date=20041027.5&page=8" title="Thomas Jefferson Memorial">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Memorials&date=20041027.5&page=8" title="Next Memorial">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Memorials&date=20041027.5&page=8" title="Next Memorial">Thomas Jefferson Memorial >>></a></span>
 <hr>
 </center>

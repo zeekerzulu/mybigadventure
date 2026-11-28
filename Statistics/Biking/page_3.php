@@ -44,8 +44,8 @@ Well, I'm ready to paint the town by bike.  Come along with me for some city bik
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Prev Bike"><<<</a>&nbsp;&nbsp;
-<b>Bike</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Prev Bike"><<< Fifes Ridge</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Biking&date=20040709&page=1" title="Lewis River">1</a>
 <a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Fifes Ridge">2</a>
 <b>3</b>
@@ -65,7 +65,8 @@ Well, I'm ready to paint the town by bike.  Come along with me for some city bik
 <a href="index.php?action=Stats&stat=Biking&date=20041006&page=17" title="Acadia National Bike">17</a>
 <a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">18</a>
 <a href="index.php?action=Stats&stat=Biking&date=20041118&page=19" title="Rio Grande del Rancho">19</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Biking&date=20040714&page=4" title="Next Bike">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Biking&date=20040714&page=4" title="Next Bike">San Juan Island >>></a></span>
 <hr>
 <p>
 </center>

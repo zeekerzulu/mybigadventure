@@ -50,7 +50,7 @@ Come along with me as I start my hike to the photoshoot location.
 <p>
 <hr>
 <center>
-<b>Park</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="North Cascades National Park">2</a>
 <a href="index.php?action=Stats&stat=Parks&date=20040728&page=3" title="Glacier National Park">3</a>
@@ -71,7 +71,8 @@ Come along with me as I start my hike to the photoshoot location.
 <a href="index.php?action=Stats&stat=Parks&date=20041217&page=18" title="Petrified Forest National Park">18</a>
 <a href="index.php?action=Stats&stat=Parks&date=20050106&page=19" title="Yosemite National Park">19</a>
 <a href="index.php?action=Stats&stat=Parks&date=20050108&page=20" title="Humboldt Redwood State Park">20</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="Next Park">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Parks&date=20040719&page=2" title="Next Park">North Cascades National Park >>></a></span>
 <hr>
 <p>
 </center>

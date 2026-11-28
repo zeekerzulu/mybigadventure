@@ -44,15 +44,16 @@ I'm ready to start my tour of the monument so come with me.  Don't worry, there 
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Monuments&date=20040708&page=1" title="Prev Monument"><<<</a>&nbsp;&nbsp;
-<b>Monument</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Monuments&date=20040708&page=1" title="Prev Monument"><<< Mount St. Helens National Volcanic Mountain</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Monuments&date=20040708&page=1" title="Mount St. Helens National Volcanic Mountain">1</a>
 <b>2</b>
 <a href="index.php?action=Stats&stat=Monuments&date=20040821&page=3" title="Jewel Cave National Monument">3</a>
 <a href="index.php?action=Stats&stat=Monuments&date=20041021&page=4" title="Pilgrim Monument">4</a>
 <a href="index.php?action=Stats&stat=Monuments&date=20041023&page=5" title="National Monument to the Forefathers">5</a>
 <a href="index.php?action=Stats&stat=Monuments&date=20041027&page=6" title="Washington Monument">6</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Monuments&date=20040821&page=3" title="Next Monument">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Monuments&date=20040821&page=3" title="Next Monument">Jewel Cave National Monument >>></a></span>
 <hr>
 <p>
 </center>

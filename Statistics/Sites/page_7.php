@@ -34,8 +34,8 @@ Are you ready to experience an interesting slice of Americana?  I just pulled in
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Sites&date=20040816&page=6" title="Prev Sight"><<<</a>&nbsp;&nbsp;
-<b>Sight</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Sites&date=20040816&page=6" title="Prev Sight"><<< Cody Nite Rodeo</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Sites&date=20040714&page=1" title="San Juan Island">1</a>
 <a href="index.php?action=Stats&stat=Sites&date=20040717&page=2" title="Dr. Sun Yat-Sen Classical Chinese Garden">2</a>
 <a href="index.php?action=Stats&stat=Sites&date=20040804&page=3" title="Montana Grizzly Encounters">3</a>
@@ -95,6 +95,7 @@ Are you ready to experience an interesting slice of Americana?  I just pulled in
 <a href="index.php?action=Stats&stat=Sites&date=20050110.1&page=57" title="Sand Lake">57</a>
 <a href="index.php?action=Stats&stat=Sites&date=20050110.2&page=58" title="Largest U.S. Sitka Spruce Tree">58</a>
 <a href="index.php?action=Stats&stat=Sites&date=20050110.3&page=59" title="Camp 18">59</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Sites&date=20040829&page=8" title="Next Sight">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Sites&date=20040829&page=8" title="Next Sight">Mall of America >>></a></span>
 <hr><p>
 </center>

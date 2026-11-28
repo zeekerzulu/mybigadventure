@@ -52,13 +52,15 @@
 <center>
 <p>
 <hr>
-<a href="index.php?action=StatsIndex&stat=Oddities&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=StatsIndex&stat=Oddities&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=StatsIndex&stat=Oddities&page=1">1</a>
 <a href="index.php?action=StatsIndex&stat=Oddities&page=2">2</a>
 <a href="index.php?action=StatsIndex&stat=Oddities&page=3">3</a>
 <b>4</b>
 <a href="index.php?action=StatsIndex&stat=Oddities&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=StatsIndex&stat=Oddities&page=5" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=StatsIndex&stat=Oddities&page=5" title="Next Page">>>></a></span>
 <hr>
 </center>

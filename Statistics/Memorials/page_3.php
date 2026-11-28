@@ -48,8 +48,8 @@ Wow!  This memorial sounds quite impressive.  Just on size alone makes it worth 
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Memorials&date=20041025&page=2" title="Prev Memorial"><<<</a>&nbsp;&nbsp;
-<b>Memorial</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Memorials&date=20041025&page=2" title="Prev Memorial"><<< Ulysses S. Grant Memorial</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Memorials&date=20040821&page=1" title="Mount Rushmore National Memorial">1</a>
 <a href="index.php?action=Stats&stat=Memorials&date=20041025&page=2" title="Ulysses S. Grant Memorial">2</a>
 <b>3</b>
@@ -58,6 +58,7 @@ Wow!  This memorial sounds quite impressive.  Just on size alone makes it worth 
 <a href="index.php?action=Stats&stat=Memorials&date=20041027.4&page=6" title="Korean War Veterans Memorial">6</a>
 <a href="index.php?action=Stats&stat=Memorials&date=20041027.5&page=7" title="Franklin Delano Roosevelt Memorial">7</a>
 <a href="index.php?action=Stats&stat=Memorials&date=20041027.6&page=8" title="Thomas Jefferson Memorial">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Memorials&date=20041027.2&page=4" title="Next Memorial">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Memorials&date=20041027.2&page=4" title="Next Memorial">Vietnam Veterans Memorial >>></a></span>
 <hr>
 </center>

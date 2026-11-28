@@ -43,8 +43,8 @@ I'm getting a late start today, but I'm hopeful to get an eyeful of Boston befor
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Communities&date=20041005&page=8" title="Prev Community"><<<</a>&nbsp;&nbsp;
-<b>Community</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Communities&date=20041005&page=8" title="Prev Community"><<< Bar Harbor, Maine</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Communities&date=20040712&page=1" title="Seattle, Washington">1</a>
 <a href="index.php?action=Stats&stat=Communities&date=20040716&page=2" title="Vancouver, British Columbia">2</a>
 <a href="index.php?action=Stats&stat=Communities&date=20040725&page=3" title="Sandpoint, Idaho">3</a>
@@ -60,7 +60,8 @@ I'm getting a late start today, but I'm hopeful to get an eyeful of Boston befor
 <a href="index.php?action=Stats&stat=Communities&date=20041119&page=13" title="Taos, New Mexico">13</a>
 <a href="index.php?action=Stats&stat=Communities&date=20041119.2&page=14" title="Taos Pueblo, New Mexico">14</a>
 <a href="index.php?action=Stats&stat=Communities&date=20041122&page=15" title="Golden, Colorado">15</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Communities&date=20041025&page=10" title="Next Community">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Communities&date=20041025&page=10" title="Next Community">Washington, D.C. >>></a></span>
 <hr>
 <p>
 </center>

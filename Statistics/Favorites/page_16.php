@@ -22,8 +22,9 @@ Click <a href="index.php?action=StatsIndex&stat=Revelations&page=1">here</a> to 
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Favorites&subject=Mishaps&page=15" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Favorites&subject=Mishaps&page=15" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Favorites&subject=Pictures&page=1" title="Pictures">1</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Panoramas&page=2" title="Panoramas">2</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Biking&page=3" title="Biking">3</a>
@@ -40,5 +41,6 @@ Click <a href="index.php?action=StatsIndex&stat=Revelations&page=1">here</a> to 
 <a href="index.php?action=Stats&stat=Favorites&subject=Oddities&page=14" title="Oddities">14</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Mishaps&page=15" title="Mishaps">15</a>
 <b>16</b>
+</span>
 <hr>
 </center>

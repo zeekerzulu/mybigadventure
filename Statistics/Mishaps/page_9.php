@@ -21,8 +21,8 @@ They finally take leave of me and I'm on my own once again.  I decide to get out
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Mishaps&date=20040820&page=8" title="Prev Mishap"><<<</a>&nbsp;&nbsp;
-<b>Mishap</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Mishaps&date=20040820&page=8" title="Prev Mishap"><<< Paranoia Runs Wild</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Mishaps&date=20040709.1&page=1" title="Lost Bike Computer">1</a>
 <a href="index.php?action=Stats&stat=Mishaps&date=20040709.2&page=2" title="Missing Watch">2</a>
 <a href="index.php?action=Stats&stat=Mishaps&date=20040710.1&page=3" title="Nocturnal Muscle Cramp">3</a>
@@ -50,6 +50,7 @@ They finally take leave of me and I'm on my own once again.  I decide to get out
 <a href="index.php?action=Stats&stat=Mishaps&date=20050102&page=24" title="Little Rock Slide">24</a>
 <a href="index.php?action=Stats&stat=Mishaps&date=20050103&page=25" title="Big Rock Slide">25</a>
 <a href="index.php?action=Stats&stat=Mishaps&date=20050105&page=26" title="Violated Camper">26</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Mishaps&date=20040921&page=10" title="Next Mishap">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Mishaps&date=20040921&page=10" title="Next Mishap">Ronald's Accident >>></a></span>
 <hr>
 </center>

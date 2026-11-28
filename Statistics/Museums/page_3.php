@@ -43,14 +43,15 @@ Wow, now that's an impressive list!  See anything that interests you?  Well, sin
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Prev Museum"><<<</a>&nbsp;&nbsp;
-<b>Museum</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Prev Museum"><<< Smithsonian Institution National Air & Space Museum</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Museums&date=20040801&page=1" title="Museum of the Rockies">1</a>
 <a href="index.php?action=Stats&stat=Museums&date=20041028&page=2" title="Smithsonian Institution National Air & Space Museum">2</a>
 <b>3</b>
 <a href="index.php?action=Stats&stat=Museums&date=20041117&page=4" title="International UFO Museum and Research Center">4</a>
 <a href="index.php?action=Stats&stat=Museums&date=20041122&page=5" title="Buffalo Bill Museum & Grave">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Museums&date=20041117&page=4" title="Next Museum">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Museums&date=20041117&page=4" title="Next Museum">International UFO Museum and Research Center >>></a></span>
 <hr>
 </center>
 <p>

@@ -25,10 +25,11 @@ I really like Dave & Jana, too bad I won't have another opportunity to hike with
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=People&date=20040804&page=9" title="Prev Page"><<<</a>&nbsp;&nbsp;
-<b>Person</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=People&date=20040804&page=9" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=People&date=20040712.1&page=1" title="Alexander">1</a>
 <a href="index.php?action=Stats&stat=People&date=20040712.2&page=2" title="Ted">2</a>
+</span>
 <a href="index.php?action=Stats&stat=People&date=20040714.1&page=3" title="Christine & Ingrid">3 4</a>
 <a href="index.php?action=Stats&stat=People&date=20040714.2&page=4" title="Paula & Rosemary">5 6</a>
 <a href="index.php?action=Stats&stat=People&date=20040716&page=5" title="Monica">7</a>

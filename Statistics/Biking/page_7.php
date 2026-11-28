@@ -42,8 +42,8 @@ After shoving multiple handfuls of dried fruit and energy bars into my backpack,
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Biking&date=20040717&page=6" title="Prev Bike"><<<</a>&nbsp;&nbsp;
-<b>Bike</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Biking&date=20040717&page=6" title="Prev Bike"><<< Vancouver Chinatown</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Biking&date=20040709&page=1" title="Lewis River">1</a>
 <a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Fifes Ridge">2</a>
 <a href="index.php?action=Stats&stat=Biking&date=20040712&page=3" title="Downtown Seattle">3</a>
@@ -63,7 +63,8 @@ After shoving multiple handfuls of dried fruit and energy bars into my backpack,
 <a href="index.php?action=Stats&stat=Biking&date=20041006&page=17" title="Acadia National Bike">17</a>
 <a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">18</a>
 <a href="index.php?action=Stats&stat=Biking&date=20041118&page=19" title="Rio Grande del Rancho">19</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Biking&date=20040726&page=8" title="Next Bike">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Biking&date=20040726&page=8" title="Next Bike">Gold Hill North >>></a></span>
 <hr>
 <p>
 </center>

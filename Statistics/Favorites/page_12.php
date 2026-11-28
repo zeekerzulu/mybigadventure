@@ -16,8 +16,9 @@ Here is my one and only favorite landmark.
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Favorites&subject=Memorials&page=11" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Favorites&subject=Memorials&page=11" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Favorites&subject=Pictures&page=1" title="Pictures">1</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Panoramas&page=2" title="Panoramas">2</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Biking&page=3" title="Biking">3</a>
@@ -34,6 +35,7 @@ Here is my one and only favorite landmark.
 <a href="index.php?action=Stats&stat=Favorites&subject=Oddities&page=14" title="Oddities">14</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Mishaps&page=15" title="Mishaps">15</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Revelations&page=16" title="Revelations">16</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Favorites&subject=Museums&page=13" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Favorites&subject=Museums&page=13" title="Next Page">>>></a></span>
 <hr>
 </center>

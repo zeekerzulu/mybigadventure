@@ -20,8 +20,8 @@ I wake in the morning and discover I'm good to go, my muscles are back on task a
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Mishaps&date=20040709.2&page=2" title="Prev Mishap"><<<</a>&nbsp;&nbsp;
-<b>Mishap</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Mishaps&date=20040709.2&page=2" title="Prev Mishap"><<< Missing Watch</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Mishaps&date=20040709.1&page=1" title="Lost Bike Computer">1</a>
 <a href="index.php?action=Stats&stat=Mishaps&date=20040709.2&page=2" title="Missing Watch">2</a>
 <b>3</b>
@@ -49,6 +49,7 @@ I wake in the morning and discover I'm good to go, my muscles are back on task a
 <a href="index.php?action=Stats&stat=Mishaps&date=20050102&page=24" title="Little Rock Slide">24</a>
 <a href="index.php?action=Stats&stat=Mishaps&date=20050103&page=25" title="Big Rock Slide">25</a>
 <a href="index.php?action=Stats&stat=Mishaps&date=20050105&page=26" title="Violated Camper">26</a>-->
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Mishaps&date=20040710.2&page=4" title="Next Mishap">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Mishaps&date=20040710.2&page=4" title="Next Mishap">Bike Rack Breakdown >>></a></span>
 <hr>
 </center>

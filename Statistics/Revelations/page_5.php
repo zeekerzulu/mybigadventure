@@ -22,8 +22,8 @@ The next time you're brushing your teeth, please shut off the water between brus
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Revelations&date=20040806&page=4" title="Prev Revelation"><<<</a>&nbsp;&nbsp;
-<b>Revelation</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Revelations&date=20040806&page=4" title="Prev Revelation"><<< The Mirror Trap</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Revelations&date=20040729&page=1" title="Vista Disconnect">1</a>
 <a href="index.php?action=Stats&stat=Revelations&date=20040801&page=2" title="Hair is Overrated">2</a>
 <a href="index.php?action=Stats&stat=Revelations&date=20040804&page=3" title="Eating">3</a>
@@ -35,6 +35,7 @@ The next time you're brushing your teeth, please shut off the water between brus
 <a href="index.php?action=Stats&stat=Revelations&date=2004&page=8">8</a>
 <a href="index.php?action=Stats&stat=Revelations&date=2004&page=9">9</a>
 <a href="index.php?action=Stats&stat=Revelations&date=20040729&page=10">10</a>
+</span>
 &nbsp;&nbsp;<a href="index.php?action=Stats&stat=Revelations&date=2004&page=" title="Next Revelation">>>></a>-->
 <hr>
 <p>

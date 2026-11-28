@@ -41,8 +41,8 @@ Hey, I've just thrown on my water pack and I've nosed my bike wheel onto the tra
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Biking&date=20040709&page=1" title="Prev Bike"><<<</a>&nbsp;&nbsp;
-<b>Bike</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Biking&date=20040709&page=1" title="Prev Bike"><<< Lewis River</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Biking&date=20040709&page=1" title="Lewis River">1</a>
 <b>2</b>
 <a href="index.php?action=Stats&stat=Biking&date=20040712&page=3" title="Downtown Seattle">3</a>
@@ -62,7 +62,8 @@ Hey, I've just thrown on my water pack and I've nosed my bike wheel onto the tra
 <a href="index.php?action=Stats&stat=Biking&date=20041006&page=17" title="Acadia National Bike">17</a>
 <a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">18</a>
 <a href="index.php?action=Stats&stat=Biking&date=20041118&page=19" title="Rio Grande del Rancho">19</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Biking&date=20040712&page=3" title="Next Bike">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Biking&date=20040712&page=3" title="Next Bike">Downtown Seattle >>></a></span>
 <hr>
 <p>
 </center>

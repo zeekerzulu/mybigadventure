@@ -50,8 +50,8 @@ Hey, the Lincoln Memorial is now within eyeshot.  Come with me to learn more abo
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Memorials&date=20041027.2&page=4" title="Prev Memorial"><<<</a>&nbsp;&nbsp;
-<b>Memorial</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Memorials&date=20041027.2&page=4" title="Prev Memorial"><<< Vietnam Veterans Memorial</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Memorials&date=20040821&page=1" title="Mount Rushmore National Memorial">1</a>
 <a href="index.php?action=Stats&stat=Memorials&date=20041025&page=2" title="Ulysses S. Grant Memorial">2</a>
 <a href="index.php?action=Stats&stat=Memorials&date=20041027.1&page=3" title="World War II Memorial">3</a>
@@ -60,6 +60,7 @@ Hey, the Lincoln Memorial is now within eyeshot.  Come with me to learn more abo
 <a href="index.php?action=Stats&stat=Memorials&date=20041027.4&page=6" title="Korean War Veterans Memorial">6</a>
 <a href="index.php?action=Stats&stat=Memorials&date=20041027.5&page=7" title="Franklin Delano Roosevelt Memorial">7</a>
 <a href="index.php?action=Stats&stat=Memorials&date=20041027.6&page=8" title="Thomas Jefferson Memorial">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Memorials&date=20041027.4&page=6" title="Next Memorial">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Memorials&date=20041027.4&page=6" title="Next Memorial">Korean War Veterans Memorial >>></a></span>
 <hr>
 </center>

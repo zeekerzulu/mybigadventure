@@ -19,8 +19,9 @@ Click <a href="index.php?action=StatsIndex&stat=Forests&page=1">here</a> to acce
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Favorites&subject=Parks&page=8" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Favorites&subject=Parks&page=8" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Favorites&subject=Pictures&page=1" title="Pictures">1</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Panoramas&page=2" title="Panoramas">2</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Biking&page=3" title="Biking">3</a>
@@ -37,6 +38,7 @@ Click <a href="index.php?action=StatsIndex&stat=Forests&page=1">here</a> to acce
 <a href="index.php?action=Stats&stat=Favorites&subject=Oddities&page=14" title="Oddities">14</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Mishaps&page=15" title="Mishaps">15</a>
 <a href="index.php?action=Stats&stat=Favorites&subject=Revelations&page=16" title="Revelations">16</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Favorites&subject=Monuments&page=10" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Favorites&subject=Monuments&page=10" title="Next Page">>>></a></span>
 <hr>
 </center>

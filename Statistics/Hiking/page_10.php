@@ -44,8 +44,8 @@ Come with me now, the hike is about to begin.  You wouldn't what to miss the opp
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Hiking&Date=20041107.1&page=9" title="Prev Hike"><<<</a>&nbsp;&nbsp;
-<b>Hike</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Hiking&Date=20041107.1&page=9" title="Prev Hike"><<< Andrews Bald - Great Smoky Mountains</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Hiking&Date=20040807&page=1" title="Sepulcher Mountain - Yellowstone National Park">1</a>
 <a href="index.php?action=Stats&stat=Hiking&Date=20040807&page=2" title="Bunsen Peak - Yellowstone National Park">2</a>
 <a href="index.php?action=Stats&stat=Hiking&Date=20040824&page=3" title="Notch Trail - Badlands National Park">3</a>
@@ -74,6 +74,7 @@ Come with me now, the hike is about to begin.  You wouldn't what to miss the opp
 <a href="index.php?action=Stats&stat=Hiking&date=20050109&page=26" title="Thomas Creek Bridge Viewpoint - Central Oregon Coast">26</a>
 <a href="index.php?action=Stats&stat=Hiking&date=20050110.1&page=27" title="Sand Lake, Northern Oregon Coast">27</a>
 <a href="index.php?action=Stats&stat=Hiking&date=20050110.2&page=28" title="Cannon Beach, Northern Oregon Coast">28</a>
+</span>
 &nbsp;&nbsp;<a href="index.php?action=Stats&stat=Hiking&date=20041130&page=11" title="Next Hike">>>></a>-->
 <hr>
 <p>

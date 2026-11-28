@@ -37,8 +37,8 @@ I'm really excited about my upcoming tour of Taos Pueblo. Can you say you've eve
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Communities&date=20041119&page=13" title="Prev Community"><<<</a>&nbsp;&nbsp;
-<b>Community</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Communities&date=20041119&page=13" title="Prev Community"><<< Taos, New Mexico</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Communities&date=20040712&page=1" title="Seattle, Washington">1</a>
 <a href="index.php?action=Stats&stat=Communities&date=20040716&page=2" title="Vancouver, British Columbia">2</a>
 <a href="index.php?action=Stats&stat=Communities&date=20040725&page=3" title="Sandpoint, Idaho">3</a>
@@ -54,7 +54,8 @@ I'm really excited about my upcoming tour of Taos Pueblo. Can you say you've eve
 <a href="index.php?action=Stats&stat=Communities&date=20041119&page=13" title="Taos, New Mexico">13</a>
 <b>14</b>
 <a href="index.php?action=Stats&stat=Communities&date=20041122&page=15" title="Golden, Colorado">15</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Communities&date=20041122&page=15" title="Next Community">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Communities&date=20041122&page=15" title="Next Community">Golden, Colorado >>></a></span>
 <hr>
 <p>
 </center>

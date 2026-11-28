@@ -54,7 +54,9 @@
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=StatsIndex&stat=Hiking&page=2">2</a>
-&nbsp;&nbsp;<a href="index.php?action=StatsIndex&stat=Hiking&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=StatsIndex&stat=Hiking&page=2" title="Next Page">>>></a></span><hr>
 </center>

@@ -44,8 +44,8 @@ The storm clouds are gathering in the distance, I'd better get the show on the r
 <p>
 <center>
 <hr>
-<a href="index.php?action=Stats&stat=Biking&date=20040814&page=11" title="Prev Bike"><<<</a>&nbsp;&nbsp;
-<b>Bike</b>
+<span class='PgPrev'><a href="index.php?action=Stats&stat=Biking&date=20040814&page=11" title="Prev Bike"><<< Shadow Mountain</a></span>&nbsp;&nbsp;
+<span class='PgNums'>
 <a href="index.php?action=Stats&stat=Biking&date=20040709&page=1" title="Lewis River">1</a>
 <a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Fifes Ridge">2</a>
 <a href="index.php?action=Stats&stat=Biking&date=20040712&page=3" title="Downtown Seattle">3</a>
@@ -65,7 +65,8 @@ The storm clouds are gathering in the distance, I'd better get the show on the r
 <a href="index.php?action=Stats&stat=Biking&date=20041006&page=17" title="Acadia National Bike">17</a>
 <a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">18</a>
 <a href="index.php?action=Stats&stat=Biking&date=20041118&page=19" title="Rio Grande del Rancho">19</a>
-&nbsp;&nbsp;<a href="index.php?action=Stats&stat=Biking&date=20040822&page=13" title="Next Bike">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Stats&stat=Biking&date=20040822&page=13" title="Next Bike">The Badlands >>></a></span>
 <hr>
 <p>
 </center>
