@@ -1016,8 +1016,10 @@ body {
   }
   .PgNums {
     display: block;
+    max-width: 350px;
     margin: 4px 0;
     line-height: 36px;
+    text-align: left;
   }
   .PgNums a, .PgNums b {
     display: inline-block;
