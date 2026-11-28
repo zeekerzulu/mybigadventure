@@ -1016,10 +1016,10 @@ body {
     line-height: 1.3;
   }
   .PgPrev {
-    margin-top: 8px;
+    padding-top: 14px;
   }
   .PgNext {
-    margin-bottom: 8px;
+    padding-bottom: 14px;
   }
   .PgNums {
     display: block;
