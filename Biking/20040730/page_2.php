@@ -30,19 +30,20 @@ There's bears in them there hills, so I opt to I bring along my bear bell.  Not 
 The trail soon turns gnarly and steep. I'm really starting to feel the "leg burn" now.  I need to take a few rest breaks but to my surprise my wind comes back really quickly, time and time again.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040730&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040730&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040730&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Biking&date=20040730&page=3">3</a>
 <a href="index.php?action=Biking&date=20040730&page=4">4</a>
 <a href="index.php?action=Biking&date=20040730&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040730&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040730&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040730&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040730&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040730&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040728&page=9" title="Logan Pass">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040814&page=11" title="Shadow Mountain">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040728&page=9" title="Logan Pass">Prev Bike: Logan Pass</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040814&page=11" title="Shadow Mountain">Next Bike: Shadow Mountain</a>
 </center>

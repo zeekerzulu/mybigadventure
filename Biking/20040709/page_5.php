@@ -26,17 +26,19 @@ All in all it was a good bike ride, I didn't get injured and I learned a lot abo
 Out of a maximum rating of 5 thumbs-up, this trail receives a solid 4.5 thumbs.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040709&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040709&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040709&page=1">1</a>
 <a href="index.php?action=Biking&date=20040709&page=2">2</a>
 <a href="index.php?action=Biking&date=20040709&page=3">3</a>
 <a href="index.php?action=Biking&date=20040709&page=4">4</a>
+</span>
 <b>5</b><hr>
 <p>
 <a href="index.php?action=Biking&date=20040709&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040709&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040709&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Fifes Ridge">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Fifes Ridge">Next Bike: Fifes Ridge</a>
 </center>

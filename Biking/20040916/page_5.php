@@ -24,8 +24,9 @@ A portion of the new hangers that I haven't seen before.
 Here is the office.  I didn't go inside because I'm wearing silly biking gear and that makes me feel stupid.  Yeah, I know, dumb reason.
 <p> 
 <center><hr>
-<a href="index.php?action=Biking&date=20040916&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040916&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040916&page=1">1</a>
 <a href="index.php?action=Biking&date=20040916&page=2">2</a>
 <a href="index.php?action=Biking&date=20040916&page=3">3</a>
@@ -34,12 +35,12 @@ Here is the office.  I didn't go inside because I'm wearing silly biking gear an
 <a href="index.php?action=Biking&date=20040916&page=6">6</a>
 <a href="index.php?action=Biking&date=20040916&page=7">7</a>
 <a href="index.php?action=Biking&date=20040916&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040916&page=6" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040916&page=6" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040916&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040916&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040916&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040822&page=13" title="The Badlands">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040922&page=15" title="Adirondack State Park">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040822&page=13" title="The Badlands">Prev Bike: The Badlands</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040922&page=15" title="Adirondack State Park">Next Bike: Adirondack State Park</a>
 </center>

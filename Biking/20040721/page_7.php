@@ -19,20 +19,21 @@ I then head back to my starting point, my friend Gil's house, and round out my r
 Overall I rate riding the Centennial trail from Spokane, WA and Coeur D-Alene, ID and back again a paltry 3 thumbs-up out of a possible 5 thumbs.  But in all fairness, I have to mention the Washington portion of the trail is great, receiving 4.5 thumbs.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040721&page=6" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040721&page=6" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040721&page=1">1</a>
 <a href="index.php?action=Biking&date=20040721&page=2">2</a>
 <a href="index.php?action=Biking&date=20040721&page=3">3</a>
 <a href="index.php?action=Biking&date=20040721&page=4">4</a>
 <a href="index.php?action=Biking&date=20040721&page=5">5</a>
 <a href="index.php?action=Biking&date=20040721&page=6">6</a>
+</span>
 <b>7</b><hr>
 <p>
 <a href="index.php?action=Biking&date=20040721&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040721&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040721&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040717&page=6" title="Vancouver Chinatown">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040726&page=8" title="Gold Hill North">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040717&page=6" title="Vancouver Chinatown">Prev Bike: Vancouver Chinatown</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040726&page=8" title="Gold Hill North">Next Bike: Gold Hill North</a>
 </center>

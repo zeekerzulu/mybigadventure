@@ -45,8 +45,9 @@ There are a number of folks milling about, enjoying the surf and sun.  It's a li
 Back on the road bike once again, a bit of climbing produces heightened views of <xa href="javascript:myPopup3('http://www.acadiamagic.com/SandBeach.html')">Sand Beach</a>.  Unfortunately, I'm now officially growing rather tired.  Sure, the scenery is nice enough, but the idea of thumbing a ride back to the campgrounds grows more and more appealing with each passing mile.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20041006&page=7" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20041006&page=7" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20041006&page=1">1</a>
 <a href="index.php?action=Biking&date=20041006&page=2">2</a>
 <a href="index.php?action=Biking&date=20041006&page=3">3</a>
@@ -58,12 +59,13 @@ Back on the road bike once again, a bit of climbing produces heightened views of
 <a href="index.php?action=Biking&date=20041006&page=9">9</a>
 <a href="index.php?action=Biking&date=20041006&page=10">10</a>
 <a href="index.php?action=Biking&date=20041006&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20041006&page=9" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20041006&page=9" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20041006&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041006&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041006&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040925&page=16" title="Whiteface Mountain">Prev Bike</a>  |
-<a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040925&page=16" title="Whiteface Mountain">Prev Bike: Whiteface Mountain</a>  |
+<a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">Next Bike: The Heart of Acadia</a>
 </center>

@@ -21,8 +21,9 @@ And one last one of me.
 The ride turned out to be a nice one, you just can't beat the kind of scenery this ride dished out. Unfortunately, I can't give this ride a perfect score because there wasn't a view of the Grand Tetons atop Signal Mountain.  Therefore, I'm forced to give this one 4.5 thumbs-up out of a possible 5 thumbs, still, a very respectable rating.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040815&page=7" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040815&page=7" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040815&page=1">1</a>
 <a href="index.php?action=Biking&date=20040815&page=2">2</a>
 <a href="index.php?action=Biking&date=20040815&page=3">3</a>
@@ -30,12 +31,12 @@ The ride turned out to be a nice one, you just can't beat the kind of scenery th
 <a href="index.php?action=Biking&date=20040815&page=5">5</a>
 <a href="index.php?action=Biking&date=20040815&page=6">6</a>
 <a href="index.php?action=Biking&date=20040815&page=7">7</a>
+</span>
 <b>8</b><hr>
 <p>
 <a href="index.php?action=Biking&date=20040815&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040815&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040815&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040814&page=11" title="Shadow Mountain">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040822&page=13" title="The Badlands">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040814&page=11" title="Shadow Mountain">Prev Bike: Shadow Mountain</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040822&page=13" title="The Badlands">Next Bike: The Badlands</a>
 </center>

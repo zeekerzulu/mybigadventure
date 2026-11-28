@@ -41,8 +41,9 @@ Road signs sprinkle my route, faithfully leading to areas unknown to me.
 As I ride around the northern section of Eagle Lake, I see colorful trees sharing space with large rocks, the latter having been carefully set in place along the roadside to keep carriages from wandering off into the woods.  The scenery here is quite serene, I believe I've found a good measure of peace in my day.  The weather is warming now and I catch myself wishing this day of riding would continue on forever and a day.  At least I'll have my memories when I depart from this place (as well as this website, of course).
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20041007&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20041007&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20041007&page=1">1</a>
 <a href="index.php?action=Biking&date=20041007&page=2">2</a>
 <a href="index.php?action=Biking&date=20041007&page=3">3</a>
@@ -52,11 +53,12 @@ As I ride around the northern section of Eagle Lake, I see colorful trees sharin
 <a href="index.php?action=Biking&date=20041007&page=7">7</a>
 <a href="index.php?action=Biking&date=20041007&page=8">8</a>
 <a href="index.php?action=Biking&date=20041007&page=9">9</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20041007&page=5" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20041007&page=5" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20041007&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041007&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041007&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20041007&page=17" title="Acadia National Park">Prev Bike</a> | <a href="index.php?action=Stats&stat=Biking&date=20041118&page=19" title="Rio Grande del Rancho">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20041007&page=17" title="Acadia National Park">Prev Bike: Acadia National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20041118&page=19" title="Rio Grande del Rancho">Next Bike: Rio Grande del Rancho</a>
 </center>

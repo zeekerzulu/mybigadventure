@@ -29,8 +29,9 @@ I pass across the intersection and continue biking for a bit until I reach yet a
 There used to be remnants of an old pole barn in this field but it has been since removed. It was actually only started, only the poles had been placed.  It had been a solid, immovable fixture during my childhood and adolescence as I passed on by.  It seemed rather strange, neglected and forgotten by its owner, it was simply suspended in time.  My memory of this pole barn skeleton always runs to the forefront of my mind whenever I think back to the route that I'm now biking.  The barn occasionally pops up in my dreams as well, so many years after leaving Western NY, maintaining a hold of some significance for me but I haven't a clue why.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040916&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040916&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040916&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Biking&date=20040916&page=3">3</a>
@@ -39,12 +40,12 @@ There used to be remnants of an old pole barn in this field but it has been sinc
 <a href="index.php?action=Biking&date=20040916&page=6">6</a>
 <a href="index.php?action=Biking&date=20040916&page=7">7</a>
 <a href="index.php?action=Biking&date=20040916&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040916&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040916&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040916&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040916&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040916&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040822&page=13" title="The Badlands">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040922&page=15" title="Adirondack State Park">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040822&page=13" title="The Badlands">Prev Bike: The Badlands</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040922&page=15" title="Adirondack State Park">Next Bike: Adirondack State Park</a>
 </center>

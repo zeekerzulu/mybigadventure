@@ -13,17 +13,18 @@ Well, it's a wrap!  My bike tour has ended and it was a smashing success.  I jus
 Out of a maximum rating of 5 thumbs-up, this bike tour receives 4.5 thumbs.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040712&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040712&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040712&page=1">1</a>
 <a href="index.php?action=Biking&date=20040712&page=2">2</a>
 <a href="index.php?action=Biking&date=20040712&page=3">3</a>
+</span>
 <b>4</b><hr>
 <p>
 <a href="index.php?action=Biking&date=20040712&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040712&page=1">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040712&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Fifes Ridge">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040714&page=4" title="San Juan Island">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Fifes Ridge">Prev Bike: Fifes Ridge</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040714&page=4" title="San Juan Island">Next Bike: San Juan Island</a>
 </center>

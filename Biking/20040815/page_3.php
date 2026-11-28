@@ -35,8 +35,9 @@ A warning sign of sorts, foretelling my future for the next 5 miles.  But I'm up
 Initially the upward grade isn't so bad.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040815&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040815&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040815&page=1">1</a>
 <a href="index.php?action=Biking&date=20040815&page=2">2</a>
 <b>3</b>
@@ -45,12 +46,12 @@ Initially the upward grade isn't so bad.
 <a href="index.php?action=Biking&date=20040815&page=6">6</a>
 <a href="index.php?action=Biking&date=20040815&page=7">7</a>
 <a href="index.php?action=Biking&date=20040815&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040815&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040815&page=4" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040815&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040815&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040815&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040814&page=11" title="Shadow Mountain">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040822&page=13" title="The Badlands">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040814&page=11" title="Shadow Mountain">Prev Bike: Shadow Mountain</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040822&page=13" title="The Badlands">Next Bike: The Badlands</a>
 </center>

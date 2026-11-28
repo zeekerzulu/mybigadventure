@@ -28,20 +28,21 @@ I sit there for a while enjoying the view.  All the exhausting effort to get her
 Regretfully, I get back on the bike and continue on up the trail.  The trail's slope is less now and I'm able to continue upward without taking any breaks.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040726&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040726&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040726&page=1">1</a>
 <a href="index.php?action=Biking&date=20040726&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=Biking&date=20040726&page=4">4</a>
 <a href="index.php?action=Biking&date=20040726&page=5">5</a>
 <a href="index.php?action=Biking&date=20040726&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040726&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040726&page=4" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040726&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040726&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040726&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040721&page=7" title="Centennial Trail">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040728&page=9" title="Logan Pass">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040721&page=7" title="Centennial Trail">Prev Bike: Centennial Trail</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040728&page=9" title="Logan Pass">Next Bike: Logan Pass</a>
 </center>

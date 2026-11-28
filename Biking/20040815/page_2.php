@@ -46,8 +46,9 @@ As I peddle along I slowly pass by the Teton Range.
 I eventually ride out of sight of the mountain range as my route turns to the northeast.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040815&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040815&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040815&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Biking&date=20040815&page=3">3</a>
@@ -56,12 +57,12 @@ I eventually ride out of sight of the mountain range as my route turns to the no
 <a href="index.php?action=Biking&date=20040815&page=6">6</a>
 <a href="index.php?action=Biking&date=20040815&page=7">7</a>
 <a href="index.php?action=Biking&date=20040815&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040815&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040815&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040815&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040815&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040815&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040814&page=11" title="Shadow Mountain">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040822&page=13" title="The Badlands">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040814&page=11" title="Shadow Mountain">Prev Bike: Shadow Mountain</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040822&page=13" title="The Badlands">Next Bike: The Badlands</a>
 </center>

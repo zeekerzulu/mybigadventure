@@ -37,18 +37,19 @@ I finally reach the end of the ride where my parked van is waiting for me.  The 
 I rate my bike ride of the Badlands 4.5 thumbs-up out of a possible 5 thumbs.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040822&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040822&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040822&page=1">1</a>
 <a href="index.php?action=Biking&date=20040822&page=2">2</a>
 <a href="index.php?action=Biking&date=20040822&page=3">3</a>
 <a href="index.php?action=Biking&date=20040822&page=4">4</a>
+</span>
 <b>5</b><hr>
 <p>
 <a href="index.php?action=Biking&date=20040822&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040822&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040822&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040815&page=12" title="Signal Mountain">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040916&page=14" title="Western New York">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040815&page=12" title="Signal Mountain">Prev Bike: Signal Mountain</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040916&page=14" title="Western New York">Next Bike: Western New York</a>
 </center>

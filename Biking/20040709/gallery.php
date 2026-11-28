@@ -40,13 +40,15 @@ include 'renderheading.php';
 <a href="index.php?action=Pics&name=Daily/20040709/34.JPG"><img src="Pics/Daily/20040709/34_sm.JPG"></a>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040709&page=1">1</a>
 <a href="index.php?action=Biking&date=20040709&page=2">2</a>
 <a href="index.php?action=Biking&date=20040709&page=3">3</a>
 <a href="index.php?action=Biking&date=20040709&page=4">4</a>
+</span>
 <a href="index.php?action=Biking&date=20040709&page=5">5</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040709&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040709&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Fifes Ridge">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Fifes Ridge">Next Bike: Fifes Ridge</a>
 </center>

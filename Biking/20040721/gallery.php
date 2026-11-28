@@ -70,16 +70,17 @@ include 'renderheading.php';
 <a href="index.php?action=Pics&name=Daily/20040721/98.JPG"><img src="Pics/Daily/20040721/98_sm.JPG"></a>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040721&page=1">1</a>
 <a href="index.php?action=Biking&date=20040721&page=2">2</a>
 <a href="index.php?action=Biking&date=20040721&page=3">3</a>
 <a href="index.php?action=Biking&date=20040721&page=4">4</a>
 <a href="index.php?action=Biking&date=20040721&page=5">5</a>
 <a href="index.php?action=Biking&date=20040721&page=6">6</a>
+</span>
 <a href="index.php?action=Biking&date=20040721&page=7">7</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040721&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040721&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040717&page=6" title="Vancouver Chinatown">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040726&page=8" title="Gold Hill North">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040717&page=6" title="Vancouver Chinatown">Prev Bike: Vancouver Chinatown</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040726&page=8" title="Gold Hill North">Next Bike: Gold Hill North</a>
 </center>

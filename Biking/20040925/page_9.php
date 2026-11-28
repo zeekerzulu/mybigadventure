@@ -31,8 +31,9 @@ Fast downhill on rough terrain really shakes up the bike.  So much so, my chain 
 I follow the lift towers down the hill to where a little path takes me to the right.  On my first run, I miss the path and continue down the hill, heading for the dirt road that goes by the Mid-Mountain Lodge.  I'm going too fast and just before the black asphalt walkway my front wheel digs in and I fly over the handlebars in a "superman" then "yard-sale" it on the hard asphalt.  Of all the places to fall I manage to find that surface.  But I'm okay.  Whenever I fall over the handlebars I always land on my back.  Which I think is a good thing because landing on outstretched arms increases the risks of broken arms, wrists, etc.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040925&page=8" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040925&page=8" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040925&page=1">1</a>
 <a href="index.php?action=Biking&date=20040925&page=2">2</a>
 <a href="index.php?action=Biking&date=20040925&page=3">3</a>
@@ -48,12 +49,12 @@ I follow the lift towers down the hill to where a little path takes me to the ri
 <a href="index.php?action=Biking&date=20040925&page=13">13</a>
 <a href="index.php?action=Biking&date=20040925&page=14">14</a>
 <a href="index.php?action=Biking&date=20040925&page=15">15</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040925&page=10" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040925&page=10" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040925&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040925&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040925&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040922&page=15" title="Adirondack State Park">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20041006&page=17" title="Acadia National Park Cruise">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040922&page=15" title="Adirondack State Park">Prev Bike: Adirondack State Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20041006&page=17" title="Acadia National Park Cruise">Next Bike: Acadia National Park Cruise</a>
 </center>

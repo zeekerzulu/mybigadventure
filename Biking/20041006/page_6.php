@@ -38,8 +38,9 @@ After a bit of riding I stop to admire the scenery.  Off in the distance I see a
 A panorama of <xa href="javascript:myPopup1('http://www.coastguides.com/r5/r5.html?http%3A//www.coastguides.com/r5/5.70FrenchmanBay.html')">Frenchman Bay</a>.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20041006&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20041006&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20041006&page=1">1</a>
 <a href="index.php?action=Biking&date=20041006&page=2">2</a>
 <a href="index.php?action=Biking&date=20041006&page=3">3</a>
@@ -51,12 +52,13 @@ A panorama of <xa href="javascript:myPopup1('http://www.coastguides.com/r5/r5.ht
 <a href="index.php?action=Biking&date=20041006&page=9">9</a>
 <a href="index.php?action=Biking&date=20041006&page=10">10</a>
 <a href="index.php?action=Biking&date=20041006&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20041006&page=7" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20041006&page=7" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20041006&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041006&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041006&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040925&page=16" title="Whiteface Mountain">Prev Bike</a>  |
-<a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040925&page=16" title="Whiteface Mountain">Prev Bike: Whiteface Mountain</a>  |
+<a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">Next Bike: The Heart of Acadia</a>
 </center>

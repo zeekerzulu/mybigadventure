@@ -25,8 +25,9 @@ After I turn left then right, I bike a ways and pass by what we call the "swamps
 After a little more riding I see Lamb Farms.  Located on the out-skirts of the village center, this dairy farm was pretty huge when I was growing up and I see it has expanded quite a bit since.  I estimate they have more than a 1,000 head of cattle.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040916&page=6" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040916&page=6" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040916&page=1">1</a>
 <a href="index.php?action=Biking&date=20040916&page=2">2</a>
 <a href="index.php?action=Biking&date=20040916&page=3">3</a>
@@ -35,12 +36,12 @@ After a little more riding I see Lamb Farms.  Located on the out-skirts of the v
 <a href="index.php?action=Biking&date=20040916&page=6">6</a>
 <b>7</b>
 <a href="index.php?action=Biking&date=20040916&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040916&page=8" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040916&page=8" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040916&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040916&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040916&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040822&page=13" title="The Badlands">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040922&page=15" title="Adirondack State Park">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040822&page=13" title="The Badlands">Prev Bike: The Badlands</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040922&page=15" title="Adirondack State Park">Next Bike: Adirondack State Park</a>
 </center>

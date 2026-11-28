@@ -49,17 +49,18 @@ As I ride, off to my right (north) is open prairie.
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Biking&date=20040822&page=2">2</a>
 <a href="index.php?action=Biking&date=20040822&page=3">3</a>
 <a href="index.php?action=Biking&date=20040822&page=4">4</a>
 <a href="index.php?action=Biking&date=20040822&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040822&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040822&page=2" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040822&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040822&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040822&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040815&page=12" title="Signal Mountain">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040916&page=14" title="Western New York">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040815&page=12" title="Signal Mountain">Prev Bike: Signal Mountain</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040916&page=14" title="Western New York">Next Bike: Western New York</a>
 </center>

@@ -49,14 +49,15 @@ include 'renderheading.php';
 <a href="index.php?action=Pics&name=Daily/20040730/P1010112.JPG"><img src="Pics/Daily/20040730/Small/P1010112.JPG"></a>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040730&page=1">1</a>
 <a href="index.php?action=Biking&date=20040730&page=2">2</a>
 <a href="index.php?action=Biking&date=20040730&page=3">3</a>
 <a href="index.php?action=Biking&date=20040730&page=4">4</a>
+</span>
 <a href="index.php?action=Biking&date=20040730&page=5">5</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040730&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040730&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040728&page=9" title="Logan Pass">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040814&page=11" title="Shadow Mountain">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040728&page=9" title="Logan Pass">Prev Bike: Logan Pass</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040814&page=11" title="Shadow Mountain">Next Bike: Shadow Mountain</a>
 </center>

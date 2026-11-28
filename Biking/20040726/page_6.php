@@ -17,19 +17,20 @@ After another mile of downhill fun, I reach the trailhead and feel rather good a
 Given all the wonderful things this trail has to offer, I rate this ride a solid 4.5 thumbs out of a possible 5 thumbs-up.  If you're ever in Sandpoint, ID and in need of a mountain bike ride fix, check this one out, you won't be disappointed.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040726&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040726&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040726&page=1">1</a>
 <a href="index.php?action=Biking&date=20040726&page=2">2</a>
 <a href="index.php?action=Biking&date=20040726&page=3">3</a>
 <a href="index.php?action=Biking&date=20040726&page=4">4</a>
 <a href="index.php?action=Biking&date=20040726&page=5">5</a>
+</span>
 <b>6</b><hr>
 <p>
 <a href="index.php?action=Biking&date=20040726&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040726&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040726&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040721&page=7" title="Centennial Trail">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040728&page=9" title="Logan Pass">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040721&page=7" title="Centennial Trail">Prev Bike: Centennial Trail</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040728&page=9" title="Logan Pass">Next Bike: Logan Pass</a>
 </center>

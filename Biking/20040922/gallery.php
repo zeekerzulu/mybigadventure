@@ -188,6 +188,7 @@ include 'renderheading.php';
 <a href="index.php?action=Pics&name=Daily/20040922.1/DSCN0419.JPG"><img src="Pics/Daily/20040922.1/Small/DSCN0419.jpg"></a>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040922&page=1">1</a>
 <a href="index.php?action=Biking&date=20040922&page=2">2</a>
 <a href="index.php?action=Biking&date=20040922&page=3">3</a>
@@ -201,10 +202,10 @@ include 'renderheading.php';
 <a href="index.php?action=Biking&date=20040922&page=11">11</a>
 <a href="index.php?action=Biking&date=20040922&page=12">12</a>
 <a href="index.php?action=Biking&date=20040922&page=13">13</a>
+</span>
 <a href="index.php?action=Biking&date=20040922&page=14">14</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040922&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040922&page=9#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040916&page=14" title="Western New York">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040925&page=16" title="Whiteface Mountain">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040916&page=14" title="Western New York">Prev Bike: Western New York</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040925&page=16" title="Whiteface Mountain">Next Bike: Whiteface Mountain</a>
 </center>

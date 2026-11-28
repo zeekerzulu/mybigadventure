@@ -26,8 +26,9 @@ Finally I reach Coeur D'Alene, Idaho.
 Apparently there's a <a href="index.php?action=Stats&stat=Oddities&date=20040721&page=11">concrete tarantula</a> problem in Coeur D'Alene.  Fortunately, this one has been subdued with orange safety cones.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040721&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040721&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040721&page=1">1</a>
 <a href="index.php?action=Biking&date=20040721&page=2">2</a>
 <a href="index.php?action=Biking&date=20040721&page=3">3</a>
@@ -35,12 +36,12 @@ Apparently there's a <a href="index.php?action=Stats&stat=Oddities&date=20040721
 <a href="index.php?action=Biking&date=20040721&page=5">5</a>
 <a href="index.php?action=Biking&date=20040721&page=6">6</a>
 <a href="index.php?action=Biking&date=20040721&page=7">7</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040721&page=5" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040721&page=5" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040721&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040721&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040721&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040717&page=6" title="Vancouver Chinatown">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040726&page=8" title="Gold Hill North">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040717&page=6" title="Vancouver Chinatown">Prev Bike: Vancouver Chinatown</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040726&page=8" title="Gold Hill North">Next Bike: Gold Hill North</a>
 </center>

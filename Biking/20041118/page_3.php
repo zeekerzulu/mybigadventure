@@ -51,8 +51,9 @@ You still here? If so, just a quick thank you for sticking in there. What's comi
 <p>
 <center>
 <hr>
-<a href="index.php?action=Biking&date=20041118&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20041118&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20041118&page=1">1</a>
 <a href="index.php?action=Biking&date=20041118&page=2">2</a>
 <b>3</b>
@@ -60,12 +61,13 @@ You still here? If so, just a quick thank you for sticking in there. What's comi
 <a href="index.php?action=Biking&date=20041118&page=5">5</a>
 <a href="index.php?action=Biking&date=20041118&page=6">6</a>
 <a href="index.php?action=Biking&date=20041118&page=7">7</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20041118&page=4" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20041118&page=4" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Biking&date=20041118&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041118&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041118&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">Prev Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">Prev Bike: The Heart of Acadia</a>
 </center>

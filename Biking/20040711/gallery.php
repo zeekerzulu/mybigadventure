@@ -42,14 +42,15 @@ include 'renderheading.php';
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040711&page=1">1</a>
 <a href="index.php?action=Biking&date=20040711&page=2">2</a>
 <a href="index.php?action=Biking&date=20040711&page=3">3</a>
 <a href="index.php?action=Biking&date=20040711&page=4">4</a>
+</span>
 <a href="index.php?action=Biking&date=20040711&page=5">5</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040711&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040711&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040709&page=1" title="Lewis River">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040712&page=3" title="Downtown Seattle">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040709&page=1" title="Lewis River">Prev Bike: Lewis River</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040712&page=3" title="Downtown Seattle">Next Bike: Downtown Seattle</a>
 </center>

@@ -35,8 +35,9 @@ I wrap up the bike ride in short order.  After losing sight of the ocean, I arri
 A little more riding and I'm back at my campsite and the van.  The ride is now over but pleasant memories of it live on as I stow my bike and clean-up.  The ride proves to be a good one.  Lots of forest, mountains, and coastline.  Despite the cool October temperatures, I rate my road bike ride of Acadia National Park 5 thumbs-up, the maximum rating possible.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20041006&page=10" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20041006&page=10" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20041006&page=1">1</a>
 <a href="index.php?action=Biking&date=20041006&page=2">2</a>
 <a href="index.php?action=Biking&date=20041006&page=3">3</a>
@@ -47,12 +48,13 @@ A little more riding and I'm back at my campsite and the van.  The ride is now o
 <a href="index.php?action=Biking&date=20041006&page=8">8</a>
 <a href="index.php?action=Biking&date=20041006&page=9">9</a>
 <a href="index.php?action=Biking&date=20041006&page=10">10</a>
+</span>
 <b>11</b><hr>
 <p>
 <a href="index.php?action=Biking&date=20041006&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041006&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041006&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040925&page=16" title="Whiteface Mountain">Prev Bike</a>  |
-<a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040925&page=16" title="Whiteface Mountain">Prev Bike: Whiteface Mountain</a>  |
+<a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">Next Bike: The Heart of Acadia</a>
 </center>

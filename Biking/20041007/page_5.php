@@ -37,8 +37,9 @@ The road throws me some uphill challenge so I slog my way along, all the while t
 The road enters into a switchback up the hill, and in the process repeatedly crosses the small brook.  I encounter multiple bridges in rapid succession.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20041007&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20041007&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20041007&page=1">1</a>
 <a href="index.php?action=Biking&date=20041007&page=2">2</a>
 <a href="index.php?action=Biking&date=20041007&page=3">3</a>
@@ -48,11 +49,12 @@ The road enters into a switchback up the hill, and in the process repeatedly cro
 <a href="index.php?action=Biking&date=20041007&page=7">7</a>
 <a href="index.php?action=Biking&date=20041007&page=8">8</a>
 <a href="index.php?action=Biking&date=20041007&page=9">9</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20041007&page=6" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20041007&page=6" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20041007&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041007&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041007&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20041007&page=17" title="Acadia National Park">Prev Bike</a> | <a href="index.php?action=Stats&stat=Biking&date=20041118&page=19" title="Rio Grande del Rancho">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20041007&page=17" title="Acadia National Park">Prev Bike: Acadia National Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20041118&page=19" title="Rio Grande del Rancho">Next Bike: Rio Grande del Rancho</a>
 </center>

@@ -28,8 +28,9 @@ For me, 10 miles of downhill is a lot, probably the most I have ever experienced
 Eventually I make it back to my campsite in one piece.  The ride turned out to be an absolutely perfect one.  It was filled to the brim with great challenges, wonderful views, and interesting wildlife just a stone's throw from the pavement.  This is the first ride of my trip that I'm giving a perfect rating, a 5 thumbs-up.  It wildly exceeded my expectations.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040728&page=9" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040728&page=9" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040728&page=1">1</a>
 <a href="index.php?action=Biking&date=20040728&page=2">2</a>
 <a href="index.php?action=Biking&date=20040728&page=3">3</a>
@@ -39,12 +40,13 @@ Eventually I make it back to my campsite in one piece.  The ride turned out to b
 <a href="index.php?action=Biking&date=20040728&page=7">7</a>
 <a href="index.php?action=Biking&date=20040728&page=8">8</a>
 <a href="index.php?action=Biking&date=20040728&page=9">9</a>
+</span>
 <b>10</b><hr>
 <p>
 <a href="index.php?action=Biking&date=20040728&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040728&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040728&page=7#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040726&page=8" title="Gold Hill North">Prev Bike</a> | 
-<a href="index.php?action=Stats&stat=Biking&date=20040730&page=10" title="Emerald Lake">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040726&page=8" title="Gold Hill North">Prev Bike: Gold Hill North</a> | 
+<a href="index.php?action=Stats&stat=Biking&date=20040730&page=10" title="Emerald Lake">Next Bike: Emerald Lake</a>
 </center>

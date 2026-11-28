@@ -31,8 +31,9 @@ I park the bike and hike down the path.
 Wow! Lake Jenny proves to be quite the looker. The sign says the lake was formed by a glacier and is 200 feet deep.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040815&page=6" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040815&page=6" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040815&page=1">1</a>
 <a href="index.php?action=Biking&date=20040815&page=2">2</a>
 <a href="index.php?action=Biking&date=20040815&page=3">3</a>
@@ -41,12 +42,12 @@ Wow! Lake Jenny proves to be quite the looker. The sign says the lake was formed
 <a href="index.php?action=Biking&date=20040815&page=6">6</a>
 <b>7</b>
 <a href="index.php?action=Biking&date=20040815&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040815&page=8" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040815&page=8" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040815&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040815&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040815&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040814&page=11" title="Shadow Mountain">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040822&page=13" title="The Badlands">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040814&page=11" title="Shadow Mountain">Prev Bike: Shadow Mountain</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040822&page=13" title="The Badlands">Next Bike: The Badlands</a>
 </center>

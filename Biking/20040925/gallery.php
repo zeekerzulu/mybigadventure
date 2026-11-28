@@ -233,6 +233,5 @@ include 'renderheading.php';
 <p>
 <a href="index.php?action=DailyEvents&date=20040925&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040925&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040922&page=15" title="Adirondack State Park">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20041006&page=17" title="Acadia National Park Cruise">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040922&page=15" title="Adirondack State Park">Prev Bike: Adirondack State Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20041006&page=17" title="Acadia National Park Cruise">Next Bike: Acadia National Park Cruise</a>
 </center>

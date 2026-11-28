@@ -38,8 +38,9 @@ After some uphill climb I breakout into sunshine and get a lofty eyefull of <xa 
 <xa href="javascript:myPopup6('http://www.acadiamagic.com/JordanPond.html')">Jordan Pond</a> is quickly swallowed by the forest as I pass by its western shore.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20041006&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20041006&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20041006&page=1">1</a>
 <a href="index.php?action=Biking&date=20041006&page=2">2</a>
 <b>3</b>
@@ -51,12 +52,13 @@ After some uphill climb I breakout into sunshine and get a lofty eyefull of <xa 
 <a href="index.php?action=Biking&date=20041006&page=9">9</a>
 <a href="index.php?action=Biking&date=20041006&page=10">10</a>
 <a href="index.php?action=Biking&date=20041006&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20041006&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20041006&page=4" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20041006&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041006&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041006&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040925&page=16" title="Whiteface Mountain">Prev Bike</a>  |
-<a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040925&page=16" title="Whiteface Mountain">Prev Bike: Whiteface Mountain</a>  |
+<a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">Next Bike: The Heart of Acadia</a>
 </center>

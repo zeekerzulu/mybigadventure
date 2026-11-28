@@ -28,19 +28,20 @@ There's a bit more uphill from the singletrack trailhead.  Some of it I can moto
 It's always good to verify that you are where you think you are.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040711&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040711&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040711&page=1">1</a>
 <a href="index.php?action=Biking&date=20040711&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=Biking&date=20040711&page=4">4</a>
 <a href="index.php?action=Biking&date=20040711&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040711&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040711&page=4" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040711&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040711&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040711&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040709&page=1" title="Lewis River">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040712&page=3" title="Downtown Seattle">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040709&page=1" title="Lewis River">Prev Bike: Lewis River</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040712&page=3" title="Downtown Seattle">Next Bike: Downtown Seattle</a>
 </center>

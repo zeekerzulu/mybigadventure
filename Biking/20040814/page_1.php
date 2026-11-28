@@ -43,17 +43,18 @@ The way up is via a gravel road.
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Biking&date=20040814&page=2">2</a>
 <a href="index.php?action=Biking&date=20040814&page=3">3</a>
 <a href="index.php?action=Biking&date=20040814&page=4">4</a>
 <a href="index.php?action=Biking&date=20040814&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040814&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040814&page=2" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040814&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040814&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040814&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040730&page=10" title="Emerald Lake">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040815&page=12" title="Signal Mountain">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040730&page=10" title="Emerald Lake">Prev Bike: Emerald Lake</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040815&page=12" title="Signal Mountain">Next Bike: Signal Mountain</a>
 </center>

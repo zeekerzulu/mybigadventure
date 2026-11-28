@@ -112,6 +112,7 @@ include 'renderheading.php';
 <a href="index.php?action=Pics&name=Daily/20040728/P1010236.JPG"><img src="Pics/Daily/20040728/Small/P1010236.JPG"></a>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040728&page=1">1</a>
 <a href="index.php?action=Biking&date=20040728&page=2">2</a>
 <a href="index.php?action=Biking&date=20040728&page=3">3</a>
@@ -121,10 +122,11 @@ include 'renderheading.php';
 <a href="index.php?action=Biking&date=20040728&page=7">7</a>
 <a href="index.php?action=Biking&date=20040728&page=8">8</a>
 <a href="index.php?action=Biking&date=20040728&page=9">9</a>
+</span>
 <a href="index.php?action=Biking&date=20040728&page=10">10</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040728&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040728&page=7#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040726&page=8" title="Gold Hill North">Prev Bike</a> | 
-<a href="index.php?action=Stats&stat=Biking&date=20040730&page=10" title="Emerald Lake">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040726&page=8" title="Gold Hill North">Prev Bike: Gold Hill North</a> | 
+<a href="index.php?action=Stats&stat=Biking&date=20040730&page=10" title="Emerald Lake">Next Bike: Emerald Lake</a>
 </center>

@@ -30,8 +30,9 @@ Here is a good view of runway "28."  Why 28?  Well the runway numbers correlate 
 It is time to go.  After one last look at the airport, I proceed to backtrack a little ways then find myself on my old route back to Oakfield, NY.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040916&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040916&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040916&page=1">1</a>
 <a href="index.php?action=Biking&date=20040916&page=2">2</a>
 <a href="index.php?action=Biking&date=20040916&page=3">3</a>
@@ -40,12 +41,12 @@ It is time to go.  After one last look at the airport, I proceed to backtrack a 
 <b>6</b>
 <a href="index.php?action=Biking&date=20040916&page=7">7</a>
 <a href="index.php?action=Biking&date=20040916&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040916&page=7" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040916&page=7" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040916&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040916&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040916&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040822&page=13" title="The Badlands">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040922&page=15" title="Adirondack State Park">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040822&page=13" title="The Badlands">Prev Bike: The Badlands</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040922&page=15" title="Adirondack State Park">Next Bike: Adirondack State Park</a>
 </center>

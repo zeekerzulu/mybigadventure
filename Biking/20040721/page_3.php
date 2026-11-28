@@ -27,8 +27,9 @@ During the course of my ride up to this point I've passed 4 bikers who all seeme
 When I finally hit the trail again I eventually catch up to the trailing rider.  I pull alongside and inquire if he is on a long distance bike ride.  It turns out <a href="index.php?action=Stats&stat=People&date=20040721&page=6">Adam</a> and the three other riders (John, John and Patrick) are indeed together and are on a long distance bike trip.  They all left Port Townsend, WA a while back and had traveled on SR-20 just as I had to get to Spokane, WA.  I must have passed them on the way but didn't take notice of them.  A little later I catch up with <a href="index.php?action=Stats&stat=People&date=20040721&page=6">John</a>, the ride leader.  We chat for a bit and over the course of the next few miles I kept running back into the group as I constantly needed to backtrack because Idaho does such a lousy job of marking the trail.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040721&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040721&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040721&page=1">1</a>
 <a href="index.php?action=Biking&date=20040721&page=2">2</a>
 <b>3</b>
@@ -36,12 +37,12 @@ When I finally hit the trail again I eventually catch up to the trailing rider. 
 <a href="index.php?action=Biking&date=20040721&page=5">5</a>
 <a href="index.php?action=Biking&date=20040721&page=6">6</a>
 <a href="index.php?action=Biking&date=20040721&page=7">7</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040721&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040721&page=4" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040721&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040721&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040721&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040717&page=6" title="Vancouver Chinatown">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040726&page=8" title="Gold Hill North">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040717&page=6" title="Vancouver Chinatown">Prev Bike: Vancouver Chinatown</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040726&page=8" title="Gold Hill North">Next Bike: Gold Hill North</a>
 </center>

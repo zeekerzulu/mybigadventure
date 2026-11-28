@@ -32,8 +32,9 @@ Just 5 miles to go to Tupper Lake.
 Hey, guess what?  More colors!
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040922&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040922&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040922&page=1">1</a>
 <a href="index.php?action=Biking&date=20040922&page=2">2</a>
 <a href="index.php?action=Biking&date=20040922&page=3">3</a>
@@ -48,12 +49,12 @@ Hey, guess what?  More colors!
 <a href="index.php?action=Biking&date=20040922&page=12">12</a>
 <a href="index.php?action=Biking&date=20040922&page=13">13</a>
 <a href="index.php?action=Biking&date=20040922&page=14">14</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040922&page=7" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040922&page=7" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040922&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040922&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040922&page=9#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040916&page=14" title="Western New York">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040925&page=16" title="Whiteface Mountain">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040916&page=14" title="Western New York">Prev Bike: Western New York</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040925&page=16" title="Whiteface Mountain">Next Bike: Whiteface Mountain</a>
 </center>

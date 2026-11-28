@@ -41,8 +41,9 @@ More views.
 I finally reach the visitor parking area at the top of the mountain.  Not terribly exciting eh?  You know what?  I took loads of pictures from atop <xa href="javascript:myPopup2('http://www.acadiamagic.com/CadillacMountain.html')">Cadillac Mountain</a> on my <a href="index.php?action=Stats&stat=Hiking&page=6">hiking trip</a> yesterday so I'm not going to bother doing it again.  I guess it all boils down to meeting the challenge of biking up the mountainside.  I rode up here not for the views, but rather, for the challenge of the ascent.  I didn't realize when I started that the ride up was all about the journey and nothing about the destination.  It's funny how things can sometimes flip around like that.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20041006&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20041006&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20041006&page=1">1</a>
 <a href="index.php?action=Biking&date=20041006&page=2">2</a>
 <a href="index.php?action=Biking&date=20041006&page=3">3</a>
@@ -54,12 +55,13 @@ I finally reach the visitor parking area at the top of the mountain.  Not terrib
 <a href="index.php?action=Biking&date=20041006&page=9">9</a>
 <a href="index.php?action=Biking&date=20041006&page=10">10</a>
 <a href="index.php?action=Biking&date=20041006&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20041006&page=6" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20041006&page=6" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20041006&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041006&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041006&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040925&page=16" title="Whiteface Mountain">Prev Bike</a>  |
-<a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040925&page=16" title="Whiteface Mountain">Prev Bike: Whiteface Mountain</a>  |
+<a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">Next Bike: The Heart of Acadia</a>
 </center>

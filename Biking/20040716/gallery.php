@@ -43,12 +43,13 @@ include 'renderheading.php';
 <a href="index.php?action=Pics&name=Daily/20040716/43.JPG"><img src="Pics/Daily/20040716/43_sm.JPG"></a>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040716&page=1">1</a>
 <a href="index.php?action=Biking&date=20040716&page=2">2</a>
+</span>
 <a href="index.php?action=Biking&date=20040716&page=3">3</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040716&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040716&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040714&page=4" title="San Juan Island">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040717&page=6" title="Vancouver Chinatown">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040714&page=4" title="San Juan Island">Prev Bike: San Juan Island</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040717&page=6" title="Vancouver Chinatown">Next Bike: Vancouver Chinatown</a>
 </center>

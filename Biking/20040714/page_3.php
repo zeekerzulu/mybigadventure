@@ -31,8 +31,9 @@ I soon depart Roche Harbor and once again enjoy the scenery whizz by as I bike u
 So on I peddle.  In the distance and quickly approaching is of all things a little lemonade stand attended by <a href="index.php?action=Stats&stat=People&date=20040714&page=3">Christine and Ingrid</a>.  From a country roadside they are selling regular lemonade and cookies this afternoon, their second day of selling.  I make their acquaintence and quickly purchase and down a tall glass of lemonade, it really hits the spot.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040714&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040714&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040714&page=1">1</a>
 <a href="index.php?action=Biking&date=20040714&page=2">2</a>
 <b>3</b>
@@ -40,12 +41,12 @@ So on I peddle.  In the distance and quickly approaching is of all things a litt
 <a href="index.php?action=Biking&date=20040714&page=5">5</a>
 <a href="index.php?action=Biking&date=20040714&page=6">6</a>
 <a href="index.php?action=Biking&date=20040714&page=7">7</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040714&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040714&page=4" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040714&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040714&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040714&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040712&page=3" title="Downtown Seattle">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040716&page=5" title="Vancouver Waterfront">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040712&page=3" title="Downtown Seattle">Prev Bike: Downtown Seattle</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040716&page=5" title="Vancouver Waterfront">Next Bike: Vancouver Waterfront</a>
 </center>

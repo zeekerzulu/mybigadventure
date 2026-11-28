@@ -38,12 +38,13 @@ include 'renderheading.php';
 <a href="index.php?action=Pics&name=Daily/20040717/81.JPG"><img src="Pics/Daily/20040717/81_sm.JPG"></a>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040717&page=1">1</a>
 <a href="index.php?action=Biking&date=20040717&page=2">2</a>
+</span>
 <a href="index.php?action=Biking&date=20040717&page=3">3</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040717&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040717&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040716&page=5" title="Vancouver Waterfront">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040721&page=7" title="Centennial Trail">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040716&page=5" title="Vancouver Waterfront">Prev Bike: Vancouver Waterfront</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040721&page=7" title="Centennial Trail">Next Bike: Centennial Trail</a>
 </center>

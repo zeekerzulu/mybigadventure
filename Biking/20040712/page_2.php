@@ -26,18 +26,19 @@ Bordering <a href="javascript:myPopup2('http://www.northwestplaces.com/WaState/P
 A good portion of the waterfront actually sits out over the water on many piers.  The piers are all numbered for easy reference.  The two shots are supposed to be panoramic but it looks a little disconnected.  I'm still trying to get a hang of shooting them.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040712&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040712&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040712&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Biking&date=20040712&page=3">3</a>
 <a href="index.php?action=Biking&date=20040712&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040712&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040712&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040712&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040712&page=1">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040712&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Fifes Ridge">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040714&page=4" title="San Juan Island">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Fifes Ridge">Prev Bike: Fifes Ridge</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040714&page=4" title="San Juan Island">Next Bike: San Juan Island</a>
 </center>

@@ -45,6 +45,7 @@ The road is generally in good condition with shoulders in most places.  My only 
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Biking&date=20040714&page=2">2</a>
 <a href="index.php?action=Biking&date=20040714&page=3">3</a>
@@ -52,12 +53,12 @@ The road is generally in good condition with shoulders in most places.  My only 
 <a href="index.php?action=Biking&date=20040714&page=5">5</a>
 <a href="index.php?action=Biking&date=20040714&page=6">6</a>
 <a href="index.php?action=Biking&date=20040714&page=7">7</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040714&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040714&page=2" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040714&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040714&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040714&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040712&page=3" title="Downtown Seattle">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040716&page=5" title="Vancouver Waterfront">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040712&page=3" title="Downtown Seattle">Prev Bike: Downtown Seattle</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040716&page=5" title="Vancouver Waterfront">Next Bike: Vancouver Waterfront</a>
 </center>

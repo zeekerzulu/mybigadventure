@@ -34,20 +34,21 @@ There is a small break in the treeline with a view from up on high.
 More uphill on FR 2642, some of it is rather steep.  After some effort I finally arrive at my singletrack ticket to downhill fun.  At this point I'll be backtracking on the singletrack that brought me up here.  Since it's repeat territory, I securely tuck away my camera, my concentration is now fully focused on the up-and-coming downhill action.  The climax of my trip is at hand.  Sure, the views are nice, but they are only the thin icing, now is time for some serious downhill singletrack cake.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040726&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040726&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040726&page=1">1</a>
 <a href="index.php?action=Biking&date=20040726&page=2">2</a>
 <a href="index.php?action=Biking&date=20040726&page=3">3</a>
 <a href="index.php?action=Biking&date=20040726&page=4">4</a>
 <b>5</b>
 <a href="index.php?action=Biking&date=20040726&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040726&page=6" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040726&page=6" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040726&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040726&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040726&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040721&page=7" title="Centennial Trail">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040728&page=9" title="Logan Pass">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040721&page=7" title="Centennial Trail">Prev Bike: Centennial Trail</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040728&page=9" title="Logan Pass">Next Bike: Logan Pass</a>
 </center>

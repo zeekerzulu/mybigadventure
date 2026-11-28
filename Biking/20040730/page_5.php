@@ -30,18 +30,19 @@ Amidst my downward bumpfest I stop from time to time to snap a few shots of my n
 This ride deserves a solid 4.5 thumbs out of possible 5 thumbs-up.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040730&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040730&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040730&page=1">1</a>
 <a href="index.php?action=Biking&date=20040730&page=2">2</a>
 <a href="index.php?action=Biking&date=20040730&page=3">3</a>
 <a href="index.php?action=Biking&date=20040730&page=4">4</a>
+</span>
 <b>5</b><hr>
 <p>
 <a href="index.php?action=Biking&date=20040730&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040730&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040730&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040728&page=9" title="Logan Pass">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040814&page=11" title="Shadow Mountain">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040728&page=9" title="Logan Pass">Prev Bike: Logan Pass</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040814&page=11" title="Shadow Mountain">Next Bike: Shadow Mountain</a>
 </center>

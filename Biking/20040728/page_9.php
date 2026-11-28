@@ -30,8 +30,9 @@ At the top I see this rather docile ram who's up for the photo shoot, well sorta
 Where's the spaceship?  It looks like the set from Close Encounters of the Third Kind.  The colors in this rock formation are just incredible, unfortunately the picture fails to capture their full glory. I'm staring to think I should have brought a better camera on my trip.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040728&page=8" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040728&page=8" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040728&page=1">1</a>
 <a href="index.php?action=Biking&date=20040728&page=2">2</a>
 <a href="index.php?action=Biking&date=20040728&page=3">3</a>
@@ -42,12 +43,13 @@ Where's the spaceship?  It looks like the set from Close Encounters of the Third
 <a href="index.php?action=Biking&date=20040728&page=8">8</a>
 <b>9</b>
 <a href="index.php?action=Biking&date=20040728&page=10">10</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040728&page=10" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040728&page=10" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040728&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040728&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040728&page=7#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040726&page=8" title="Gold Hill North">Prev Bike</a> | 
-<a href="index.php?action=Stats&stat=Biking&date=20040730&page=10" title="Emerald Lake">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040726&page=8" title="Gold Hill North">Prev Bike: Gold Hill North</a> | 
+<a href="index.php?action=Stats&stat=Biking&date=20040730&page=10" title="Emerald Lake">Next Bike: Emerald Lake</a>
 </center>

@@ -49,8 +49,9 @@ Here is more for your viewing pleasure.  I wonder, how did it all get here?  Thi
 <p>
 <center>
 <hr>
-<a href="index.php?action=Biking&date=20041118&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20041118&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20041118&page=1">1</a>
 <a href="index.php?action=Biking&date=20041118&page=2">2</a>
 <a href="index.php?action=Biking&date=20041118&page=3">3</a>
@@ -58,12 +59,13 @@ Here is more for your viewing pleasure.  I wonder, how did it all get here?  Thi
 <b>5</b>
 <a href="index.php?action=Biking&date=20041118&page=6">6</a>
 <a href="index.php?action=Biking&date=20041118&page=7">7</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20041118&page=6" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20041118&page=6" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Biking&date=20041118&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041118&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041118&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">Prev Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20041007&page=18" title="The Heart of Acadia">Prev Bike: The Heart of Acadia</a>
 </center>

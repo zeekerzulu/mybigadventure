@@ -20,20 +20,21 @@ The bike tour takes most of my day to complete.  I end up biking a little more t
 Out of a maximum rating of 5 thumbs-up, this bike tour receives a solid 4.5 thumbs.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040714&page=6" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040714&page=6" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040714&page=1">1</a>
 <a href="index.php?action=Biking&date=20040714&page=3">3</a>
 <a href="index.php?action=Biking&date=20040714&page=2">2</a>
 <a href="index.php?action=Biking&date=20040714&page=4">4</a>
 <a href="index.php?action=Biking&date=20040714&page=5">5</a>
 <a href="index.php?action=Biking&date=20040714&page=6">6</a>
+</span>
 <b>7</b><hr>
 <p>
 <a href="index.php?action=Biking&date=20040714&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040714&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040714&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040712&page=3" title="Downtown Seattle">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040716&page=5" title="Vancouver Waterfront">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040712&page=3" title="Downtown Seattle">Prev Bike: Downtown Seattle</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040716&page=5" title="Vancouver Waterfront">Next Bike: Vancouver Waterfront</a>
 </center>

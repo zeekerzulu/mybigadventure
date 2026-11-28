@@ -36,8 +36,9 @@ The Mountain Bike Center is where I pick up my lift ticket.
 I'm told to affix it to the back of my seat.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040925&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040925&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040925&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Biking&date=20040925&page=3">3</a>
@@ -53,12 +54,12 @@ I'm told to affix it to the back of my seat.
 <a href="index.php?action=Biking&date=20040925&page=13">13</a>
 <a href="index.php?action=Biking&date=20040925&page=14">14</a>
 <a href="index.php?action=Biking&date=20040925&page=15">15</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040925&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040925&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040925&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040925&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040925&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040922&page=15" title="Adirondack State Park">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20041006&page=17" title="Acadia National Park Cruise">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040922&page=15" title="Adirondack State Park">Prev Bike: Adirondack State Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20041006&page=17" title="Acadia National Park Cruise">Next Bike: Acadia National Park Cruise</a>
 </center>

@@ -27,18 +27,20 @@ But soon enough the trail turns to singletrack and is more of a challenge to nav
 As you can see, the trail borders the Lewis River.  My singletrack trek is generally downhill, losing 1,800 feet in about 10 miles or so.  Some sections of the river contain deep pools of crystal clear water which are all beautiful to behold.  Frequently along the trail I'm tempted to dismount the bike and jump in for a little swim but I don't since the water is ice cold.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040709&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040709&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040709&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Biking&date=20040709&page=3">3</a>
 <a href="index.php?action=Biking&date=20040709&page=4">4</a>
 <a href="index.php?action=Biking&date=20040709&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040709&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040709&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040709&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040709&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040709&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Fifes Ridge">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Fifes Ridge">Next Bike: Fifes Ridge</a>
 </center>

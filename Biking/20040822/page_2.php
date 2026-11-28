@@ -35,19 +35,20 @@ Oh, there is one, way off in the distance. Can you see it?  It is the artist? Pr
 Being so far away, the only thing I have to beware of was stepping in their plops.  Maybe the Park Service should either change the warning sign or add a supplemental sign?  Just a thought.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040822&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040822&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040822&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Biking&date=20040822&page=3">3</a>
 <a href="index.php?action=Biking&date=20040822&page=4">4</a>
 <a href="index.php?action=Biking&date=20040822&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040822&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040822&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040822&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040822&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040822&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040815&page=12" title="Signal Mountain">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040916&page=14" title="Western New York">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040815&page=12" title="Signal Mountain">Prev Bike: Signal Mountain</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040916&page=14" title="Western New York">Next Bike: Western New York</a>
 </center>

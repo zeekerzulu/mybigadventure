@@ -28,17 +28,18 @@ Cruise ship services are available to those interested in sailing out to English
 The Granville and Burrard Bridges respectively.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040716&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040716&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040716&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Biking&date=20040716&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040716&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040716&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040716&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040716&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040716&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040714&page=4" title="San Juan Island">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20040717&page=6" title="Vancouver Chinatown">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040714&page=4" title="San Juan Island">Prev Bike: San Juan Island</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20040717&page=6" title="Vancouver Chinatown">Next Bike: Vancouver Chinatown</a>
 </center>

@@ -27,18 +27,20 @@ Another of many deep pools of crystal clear water beside the trail.
 A portion of the trail is bordered by lush ferns and horsetails.
 <p>
 <center><hr>
-<a href="index.php?action=Biking&date=20040709&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040709&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040709&page=1">1</a>
 <a href="index.php?action=Biking&date=20040709&page=2">2</a>
 <a href="index.php?action=Biking&date=20040709&page=3">3</a>
 <b>4</b>
 <a href="index.php?action=Biking&date=20040709&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040709&page=5" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040709&page=5" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040709&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040709&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040709&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Fifes Ridge">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040711&page=2" title="Fifes Ridge">Next Bike: Fifes Ridge</a>
 </center>

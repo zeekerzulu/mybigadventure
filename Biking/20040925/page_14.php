@@ -34,8 +34,9 @@ I board the gondola for one last ride up.  On the way up I'm feeling rather tire
 The gondola ride only takes 14 minutes.  It smokes me by 10 minutes.  Damn!
 <p> 
 <center><hr>
-<a href="index.php?action=Biking&date=20040925&page=13" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Biking&date=20040925&page=13" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Biking&date=20040925&page=1">1</a>
 <a href="index.php?action=Biking&date=20040925&page=2">2</a>
 <a href="index.php?action=Biking&date=20040925&page=3">3</a>
@@ -51,12 +52,12 @@ The gondola ride only takes 14 minutes.  It smokes me by 10 minutes.  Damn!
 <a href="index.php?action=Biking&date=20040925&page=13">13</a>
 <b>14</b>
 <a href="index.php?action=Biking&date=20040925&page=15">15</a>
-&nbsp;&nbsp;<a href="index.php?action=Biking&date=20040925&page=15" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Biking&date=20040925&page=15" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Biking&date=20040925&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040925&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040925&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Biking&date=20040922&page=15" title="Adirondack State Park">Prev Bike</a> |
-<a href="index.php?action=Stats&stat=Biking&date=20041006&page=17" title="Acadia National Park Cruise">Next Bike</a>
+<a href="index.php?action=Stats&stat=Biking&date=20040922&page=15" title="Adirondack State Park">Prev Bike: Adirondack State Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Biking&date=20041006&page=17" title="Acadia National Park Cruise">Next Bike: Acadia National Park Cruise</a>
 </center>
