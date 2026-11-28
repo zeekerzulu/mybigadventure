@@ -35,12 +35,13 @@ After driving North a moderate distance along Route 2, I turn Northeast, trading
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040725&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040725&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040725&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040725&page=2" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040724&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040726&page=1" title="Gold Hill North">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040724&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040726&page=1" title="Gold Hill North">Next Day: Gold Hill North</a></span>
 <p>
 </center>

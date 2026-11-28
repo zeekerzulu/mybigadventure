@@ -15,15 +15,16 @@ I've almost reached Boston.  It's getting dark now, for the pictures are now suf
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041019&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041019&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041019&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041019&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041019&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041019&page=4">4</a>
 <b>5</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041018&page=1" title="Another Day at the Coast">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041020&page=1" title="A Whirlwind Day in Boston">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041018&page=1" title="Another Day at the Coast">Prev Day: Another Day at the Coast</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041020&page=1" title="A Whirlwind Day in Boston">Next Day: A Whirlwind Day in Boston</a></span>
 </center>

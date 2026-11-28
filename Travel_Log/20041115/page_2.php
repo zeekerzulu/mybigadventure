@@ -45,14 +45,16 @@ Most of my drive today will be on Interstate 10, ho hum.
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041115&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041115&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041115&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20041115&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041115&page=3" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041115&page=3" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041114&page=1" title="Space Center Houston Tour">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041116&page=1" title="Visiting Carlsbad Caverns">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041114&page=1" title="Space Center Houston Tour">Prev Day: Space Center Houston Tour</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041116&page=1" title="Visiting Carlsbad Caverns">Next Day: Visiting Carlsbad Caverns</a></span>
 <p>
 </center>

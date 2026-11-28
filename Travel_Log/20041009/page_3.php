@@ -33,14 +33,15 @@ Hey, I'm ready for some hiking adventure!  How about you?!?
 We're at the trailhead now, so come on!  Accompany us up Mount Chocorua, I promise it'll be a fun experience!
 <p>
 <center>
-<a href="index.php?action=DailyEvents&date=20041009&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041009&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041009&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041009&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=DailyEvents&date=20041009&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041009&page=4" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041009&page=4" title="Next Page">>>></a></span>
 <p>
-<a href="index.php?action=DailyEvents&date=20041008&page=1" title="Acadia National Park - Day #4">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041010&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041008&page=1" title="Acadia National Park - Day #4">Prev Day: Acadia National Park - Day #4</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041010&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 </center>

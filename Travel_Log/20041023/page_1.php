@@ -40,13 +40,15 @@ To help me with my sightseeing agenda, I visit the Plymouth's Visitor Center.  O
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041023&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041023&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041023&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041023&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041023&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041022&page=1" title="Chillin' in Chilly Falmouth, MA">Prev Day</a>  |
-<a href="index.php?action=DailyEvents&date=20041024&page=1" title="A Day of Driving">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041022&page=1" title="Chillin' in Chilly Falmouth, MA">Prev Day: Chillin' in Chilly Falmouth, MA</a></span>  |
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041024&page=1" title="A Day of Driving">Next Day: A Day of Driving</a></span>
 </center>

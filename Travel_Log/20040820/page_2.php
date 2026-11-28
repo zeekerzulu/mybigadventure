@@ -30,13 +30,14 @@ I really don't have anything against the police, they're just doing their job.  
 After the police leave and the drama subsides, I pull into the car wash to clean up the van.  The van is pretty filthy, bikes included.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040820&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040820&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040820&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040820&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040820&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040820&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040819&page=1" title="Travel Writing Day">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040821&page=1" title="Mt Rushmore & Jewel Cave">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040819&page=1" title="Travel Writing Day">Prev Day: Travel Writing Day</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040821&page=1" title="Mt Rushmore & Jewel Cave">Next Day: Mt Rushmore & Jewel Cave</a></span>
 </center>

@@ -12,12 +12,13 @@ I suppose I could have stayed one more night in Cody but I want some solitude.  
 I download then proofed my pictures for the day, eat dinner, then call it a night.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040816&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040816&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040816&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040816&page=2">2</a>
+</span>
 <b>3</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040815&page=1" title="The Grand Tetons">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040817&page=1" title="Road Trip to Devils Tower">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040815&page=1" title="The Grand Tetons">Prev Day: The Grand Tetons</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040817&page=1" title="Road Trip to Devils Tower">Next Day: Road Trip to Devils Tower</a></span>
 </center>

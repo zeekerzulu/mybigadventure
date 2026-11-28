@@ -35,6 +35,7 @@ After breakfast I say my goodbyes to the very happy chipmunk and hit the road.  
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040806&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040806&page=3">3</a>
@@ -43,8 +44,9 @@ After breakfast I say my goodbyes to the very happy chipmunk and hit the road.  
 <a href="index.php?action=DailyEvents&date=20040806&page=6">6</a>
 <a href="index.php?action=DailyEvents&date=20040806&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20040806&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040806&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040806&page=2" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040805&page=1" title="Yellowstone - Day #1">Prev Day</a>  |
-<a href="index.php?action=DailyEvents&date=20040807&page=1" title="Yellowstone - Day #3">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040805&page=1" title="Yellowstone - Day #1">Prev Day: Yellowstone - Day #1</a></span>  |
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040807&page=1" title="Yellowstone - Day #3">Next Day: Yellowstone - Day #3</a></span>
 </center>

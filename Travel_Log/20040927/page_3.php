@@ -38,12 +38,13 @@ After arrival I find the evening is upon me so with little left to do I pen a fe
 I must say, I really enjoyed my time in the Adirondacks.  My 6 days there went by really fast.  I was very fortunate to have wonderful weather and to be in the park during the color peak for foliage.  I hope someday I have the opportunity to go back and visit again.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040927&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040927&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040927&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040927&page=2">2</a>
+</span>
 <b>3</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040926&page=1" title="The Adirondacks - Day #5">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040928&page=1" title="Lake Champlain Excursion">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040926&page=1" title="The Adirondacks - Day #5">Prev Day: The Adirondacks - Day #5</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040928&page=1" title="Lake Champlain Excursion">Next Day: Lake Champlain Excursion</a></span>
 </center>

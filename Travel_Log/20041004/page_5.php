@@ -37,8 +37,9 @@ I scream, you scream, we all scream for ice cream!!  Now there's a little ditty 
 Click <a href="index.php?action=Stats&stat=Sites&date=20041004&page=17">here</a> for more detail (and pictures) of my tour of the Ben & Jerry's Ice Cream Factory.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20041004&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041004&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041004&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=3">3</a>
@@ -49,9 +50,9 @@ Click <a href="index.php?action=Stats&stat=Sites&date=20041004&page=17">here</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=9">9</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=10">10</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041004&page=6" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041004&page=6" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041003&page=1" title="Day of Travel Writing">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041005&page=1" title="Acadia National Park - Day #1">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041003&page=1" title="Day of Travel Writing">Prev Day: Day of Travel Writing</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041005&page=1" title="Acadia National Park - Day #1">Next Day: Acadia National Park - Day #1</a></span>
 <p>
 </center>

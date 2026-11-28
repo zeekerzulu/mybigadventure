@@ -39,8 +39,9 @@ That's a negative Houston!
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041008&page=9" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041008&page=9" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041008&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041008&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041008&page=3">3</a>
@@ -51,9 +52,9 @@ That's a negative Houston!
 <a href="index.php?action=DailyEvents&date=20041008&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20041008&page=9">9</a>
 <b>10</b>
+</span>
 <a href="index.php?action=DailyEvents&date=20041008&page=11">11</a>&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041008&page=11" title="Next Page">>>></a>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041007&page=1" title="Acadia National Park - Day #3">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041009&page=1" title="Hiking Mount Chocoura">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041007&page=1" title="Acadia National Park - Day #3">Prev Day: Acadia National Park - Day #3</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041009&page=1" title="Hiking Mount Chocoura">Next Day: Hiking Mount Chocoura</a></span>
 </center>

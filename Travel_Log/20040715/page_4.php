@@ -22,13 +22,14 @@ The sky quickly draws its dark shroud over all of Vancouver as I enter into warp
 Tomorrow I'll tour Vancouver Waterfront, BC.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040715&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040715&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040715&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040715&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040715&page=3">3</a>
+</span>
 <b>4</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040714&page=1" title="San Juan Island">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040716&page=1" title="Vancouver Waterfront">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040714&page=1" title="San Juan Island">Prev Day: San Juan Island</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040716&page=1" title="Vancouver Waterfront">Next Day: Vancouver Waterfront</a></span>
 </center>

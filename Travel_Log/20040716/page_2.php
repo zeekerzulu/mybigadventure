@@ -16,11 +16,12 @@ After my tarot card reading I realize it has grown late in the evening so I head
 Soon enough I arrive back to the van and settle in for the night.  Tomorrow will be a big day, I'll be touring Chinatown and the Chinese Gardens.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040716&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040716&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040716&page=1">1</a>
+</span>
 <b>2</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040715&page=1" title="Road Trip to Vancouver, BC">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040717&page=1" title="Vancouver Chinatown">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040715&page=1" title="Road Trip to Vancouver, BC">Prev Day: Road Trip to Vancouver, BC</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040717&page=1" title="Vancouver Chinatown">Next Day: Vancouver Chinatown</a></span>
 </center>

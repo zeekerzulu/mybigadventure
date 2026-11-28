@@ -35,14 +35,15 @@ After leaving Wall Drug, I take a closer look at the main drag in Wall, SD.  It'
 I hit the road and head to the Badlands.  Wall Drug is appreciative of its visitors and makes sure to let them know, via billboards of course.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040822&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040822&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040822&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040822&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040822&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040822&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040822&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040821&page=1" title="Mt Rushmore & Jewel Cave">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040823&page=1" title="The Badlands - Day #2">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040821&page=1" title="Mt Rushmore & Jewel Cave">Prev Day: Mt Rushmore & Jewel Cave</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040823&page=1" title="The Badlands - Day #2">Next Day: The Badlands - Day #2</a></span>
 </center>

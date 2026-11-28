@@ -38,17 +38,19 @@ Center Square.
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041016&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041016&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041016&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041016&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041016&page=3">3</a>
 <b>4</b>
 <a href="index.php?action=DailyEvents&date=20041016&page=5">5</a>
 <a href="index.php?action=DailyEvents&date=20041016&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041016&page=5" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041016&page=5" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041015&page=1" title="Day of Rest">Prev Day</a>  |
-<a href="index.php?action=DailyEvents&date=20041017&page=1" title="Hiking Pleasant Mountain">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041015&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span>  |
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041017&page=1" title="Hiking Pleasant Mountain">Next Day: Hiking Pleasant Mountain</a></span>
 </center>

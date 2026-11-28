@@ -33,15 +33,16 @@ So I backtrack to a small town I had passed through earlier and encounter dirt s
 This time I take care to just park on the outskirts of the city.  After parking I just sit in the van waiting for the police to show up, not a pleasant feeling (this night proved to be my most paranoid overnight of the trip). Fortunately, the police never materialize, and I manage to get some shut-eye in before the morning light.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040821&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040821&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040821&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040821&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040821&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040821&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20040821&page=5">5</a>
+</span>
 <b>6</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040820&page=1" title="Travel Writing Day">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040822&page=1" title="The Badlands - Day #1">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040820&page=1" title="Travel Writing Day">Prev Day: Travel Writing Day</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040822&page=1" title="The Badlands - Day #1">Next Day: The Badlands - Day #1</a></span>
 </center>

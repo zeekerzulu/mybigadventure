@@ -39,7 +39,6 @@ After returning from the bike ride, I decide to stay put and stay another night 
 <b>Page 1</b>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040708&page=1" title="The First Day">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040710&page=1" title="Road Trip to Fifes Ridge">Next Day</a></center>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040708&page=1" title="The First Day">Prev Day: The First Day</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040710&page=1" title="Road Trip to Fifes Ridge">Next Day: Road Trip to Fifes Ridge</a></span></center>
 <p>
 </center>

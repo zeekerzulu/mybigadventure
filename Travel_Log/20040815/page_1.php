@@ -32,10 +32,11 @@ I arrive to Canyon Village and encounter throngs of people in the cafeteria, all
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040815&page=2">2</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040815&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040815&page=2" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040814&page=1" title="Back in the Saddle Again !!!">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040816&page=1" title="Wild West Rodeo">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040814&page=1" title="Back in the Saddle Again !!!">Prev Day: Back in the Saddle Again !!!</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040816&page=1" title="Wild West Rodeo">Next Day: Wild West Rodeo</a></span>
 </center>

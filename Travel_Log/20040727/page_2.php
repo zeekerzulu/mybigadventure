@@ -26,13 +26,14 @@ Yay!  I've arrived.
 I see many cows, even a purple, green and yellow one...ahhh, just kidding.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040727&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040727&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040727&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040727&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040727&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040727&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040726&page=1" title="Gold Hill North">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040728&page=1" title="Glacier National Park">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040726&page=1" title="Gold Hill North">Prev Day: Gold Hill North</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040728&page=1" title="Glacier National Park">Next Day: Glacier National Park</a></span>
 </center>

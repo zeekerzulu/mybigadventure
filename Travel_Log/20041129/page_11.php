@@ -17,8 +17,9 @@ A long hot bath, so long it leaves me tired and weak instead of better, and a cu
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041129&page=10" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041129&page=10" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041129&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041129&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041129&page=3">3</a>
@@ -30,8 +31,9 @@ A long hot bath, so long it leaves me tired and weak instead of better, and a cu
 <a href="index.php?action=DailyEvents&date=20041129&page=9">9</a>
 <a href="index.php?action=DailyEvents&date=20041129&page=10">10</a>
 <b>11</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041128&page=1" title="Four Runs on Vail Mountain">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041130&page=1" title="Snowshoeing the Rim of Black Canyon">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041128&page=1" title="Four Runs on Vail Mountain">Prev Day: Four Runs on Vail Mountain</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041130&page=1" title="Snowshoeing the Rim of Black Canyon">Next Day: Snowshoeing the Rim of Black Canyon</a></span>
 <p>
 </center>

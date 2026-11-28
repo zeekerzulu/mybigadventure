@@ -14,17 +14,18 @@ Tomorrow promises to be a big day for me, I'm going to Mammoth Caves.  I visited
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041105&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041105&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041105&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041105&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041105&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041105&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20041105&page=5">5</a>
 <b>6</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041104&page=1" title="Road Trip to Kentucky">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041106&page=1" title="Touring Mammoth Cave">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041104&page=1" title="Road Trip to Kentucky">Prev Day: Road Trip to Kentucky</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041106&page=1" title="Touring Mammoth Cave">Next Day: Touring Mammoth Cave</a></span>
 <p>
 </center>

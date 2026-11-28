@@ -36,8 +36,9 @@ Okay, time to pick up where I left off two days ago.  Today the plan is to compl
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041027&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041027&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041027&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20041027&page=3">3</a>
@@ -48,10 +49,10 @@ Okay, time to pick up where I left off two days ago.  Today the plan is to compl
 <a href="index.php?action=DailyEvents&date=20041027&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20041027&page=9">9</a>
 <a href="index.php?action=DailyEvents&date=20041027&page=10">10</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041027&page=3" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041027&page=3" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041026&page=1" title="A Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041028&page=1" title="Washington, D.C. - Day #3">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041026&page=1" title="A Day of Rest">Prev Day: A Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041028&page=1" title="Washington, D.C. - Day #3">Next Day: Washington, D.C. - Day #3</a></span>
 <p>
 </center>

@@ -11,16 +11,18 @@ After giving Joe a short ride, I take leave of him and head to the local Walmart
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041116&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041116&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041116&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041116&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041116&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041116&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20041116&page=5">5</a>
 <b>6</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041115&page=1" title="Remember the Alamo">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041117&page=1" title="Alien Encounters">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041115&page=1" title="Remember the Alamo">Prev Day: Remember the Alamo</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041117&page=1" title="Alien Encounters">Next Day: Alien Encounters</a></span>
 <p>
 </center>

@@ -47,8 +47,9 @@ A diorama of life in the dwellings, more pottery than I can shoot, and the hallw
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041124&page=9" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041124&page=9" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041124&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041124&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041124&page=3">3</a>
@@ -60,9 +61,10 @@ A diorama of life in the dwellings, more pottery than I can shoot, and the hallw
 <a href="index.php?action=DailyEvents&date=20041124&page=9">9</a>
 <b>10</b>
 <a href="index.php?action=DailyEvents&date=20041124&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041124&page=11" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041124&page=11" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041123&page=1" title="Paper Trail">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041125&page=1" title="Thanksgiving in the Mile High City">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041123&page=1" title="Paper Trail">Prev Day: Paper Trail</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041125&page=1" title="Thanksgiving in the Mile High City">Next Day: Thanksgiving in the Mile High City</a></span>
 <p>
 </center>

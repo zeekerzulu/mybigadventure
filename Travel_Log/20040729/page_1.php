@@ -21,6 +21,7 @@ Time to head to Helena. As I pull onto the roadway a biker passes me by with all
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040729&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040729&page=3">3</a>
@@ -30,8 +31,8 @@ Time to head to Helena. As I pull onto the roadway a biker passes me by with all
 <a href="index.php?action=DailyEvents&date=20040729&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20040729&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20040729&page=9">9</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040729&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040729&page=2" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040728&page=1" title="Glacier National Park">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040730&page=1" title="Emerald Lake">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040728&page=1" title="Glacier National Park">Prev Day: Glacier National Park</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040730&page=1" title="Emerald Lake">Next Day: Emerald Lake</a></span>
 </center>

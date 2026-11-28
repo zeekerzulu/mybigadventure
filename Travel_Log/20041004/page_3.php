@@ -25,8 +25,9 @@ My trip to Waterbury, VT will be on the road less traveled.  I could take the In
 For a while on the drive I get stuck behind a slow log truck.  The one tree on the left side, second from the top, is pretty big.  Being in the Northeast, I'd think there wouldn't be any big trees left, figuring all of the old growth was harvested many years ago when the country was in its infancy.  It's good to see there's still some old growth left to cut.  Waaaait a minute, I think I should be upset.  That may well be the LAST old growth tree in Vermont!
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20041004&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041004&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041004&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=2">2</a>
 <b>3</b>
@@ -37,9 +38,9 @@ For a while on the drive I get stuck behind a slow log truck.  The one tree on t
 <a href="index.php?action=DailyEvents&date=20041004&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=9">9</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=10">10</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041004&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041004&page=4" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041003&page=1" title="Day of Travel Writing">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041005&page=1" title="Acadia National Park - Day #1">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041003&page=1" title="Day of Travel Writing">Prev Day: Day of Travel Writing</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041005&page=1" title="Acadia National Park - Day #1">Next Day: Acadia National Park - Day #1</a></span>
 <p>
 </center>

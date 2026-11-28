@@ -33,15 +33,16 @@ Okay folks, it's time for a road trip!  Bill and I have plans to do some hiking 
 We jump into Bill's pickup truck and head northwest into New Hampshire.  The leaves here are coming into peak color.
 <p>
 <center>
-<a href="index.php?action=DailyEvents&date=20041009&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041009&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041009&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20041009&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041009&page=4">4</a>
+</span>
 
 &nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041009&page=3" title="Next Page">>>></a>
 <p>
-<a href="index.php?action=DailyEvents&date=20041008&page=1" title="Acadia National Park - Day #4">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041010&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041008&page=1" title="Acadia National Park - Day #4">Prev Day: Acadia National Park - Day #4</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041010&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 </center>

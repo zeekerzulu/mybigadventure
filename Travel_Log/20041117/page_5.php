@@ -39,8 +39,9 @@ Need that UFO caffeine fix?  Step into this not-of-this-world coffee shop.
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041117&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041117&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041117&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041117&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041117&page=3">3</a>
@@ -49,9 +50,10 @@ Need that UFO caffeine fix?  Step into this not-of-this-world coffee shop.
 <a href="index.php?action=DailyEvents&date=20041117&page=6">6</a>
 <a href="index.php?action=DailyEvents&date=20041117&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20041117&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041117&page=6" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041117&page=6" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041116&page=1" title="Visiting Carlsbad Caverns">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041118&page=1" title="Romping Abound Northern New Mexico">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041116&page=1" title="Visiting Carlsbad Caverns">Prev Day: Visiting Carlsbad Caverns</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041118&page=1" title="Romping Abound Northern New Mexico">Next Day: Romping Abound Northern New Mexico</a></span>
 <p>
 </center>

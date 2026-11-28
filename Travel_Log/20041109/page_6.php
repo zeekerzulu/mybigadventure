@@ -49,16 +49,18 @@ As we all know, the sun has a mind of its own.  Currently, it's about to retire 
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041109&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041109&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041109&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041109&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041109&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041109&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20041109&page=5">5</a>
 <b>6</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041108&page=1" title="Roosting in Pigeon Forge, TN">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041110&page=1" title="Meeting the King">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041108&page=1" title="Roosting in Pigeon Forge, TN">Prev Day: Roosting in Pigeon Forge, TN</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041110&page=1" title="Meeting the King">Next Day: Meeting the King</a></span>
 <p>
 </center>

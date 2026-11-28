@@ -22,8 +22,9 @@ Off in the distance, from left to right, I could see Mt Holmes, Three Rivers Pea
 I pass Bunsen Peak, a future hiking destination.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040805&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040805&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040805&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040805&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040805&page=3">3</a>
@@ -33,8 +34,8 @@ I pass Bunsen Peak, a future hiking destination.
 <a href="index.php?action=DailyEvents&date=20040805&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20040805&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20040805&page=9">9</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040805&page=6" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040805&page=6" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040804&page=1" title="Road Trip to Yellowstone">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040806&page=1" title="Yellowstone - Day #2">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040804&page=1" title="Road Trip to Yellowstone">Prev Day: Road Trip to Yellowstone</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040806&page=1" title="Yellowstone - Day #2">Next Day: Yellowstone - Day #2</a></span>
 </center>

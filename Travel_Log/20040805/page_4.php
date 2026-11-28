@@ -31,8 +31,9 @@ After finishing the trail at Mammoth Hot Springs and going back to the van, I en
 I now have to find another campsite, one further south and closer to my remaining points of interest.  The drive south of Mammoth is met with steep ascents and twisting turns.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040805&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040805&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040805&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040805&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040805&page=3">3</a>
@@ -42,8 +43,8 @@ I now have to find another campsite, one further south and closer to my remainin
 <a href="index.php?action=DailyEvents&date=20040805&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20040805&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20040805&page=9">9</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040805&page=5" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040805&page=5" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040804&page=1" title="Road Trip to Yellowstone">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040806&page=1" title="Yellowstone - Day #2">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040804&page=1" title="Road Trip to Yellowstone">Prev Day: Road Trip to Yellowstone</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040806&page=1" title="Yellowstone - Day #2">Next Day: Yellowstone - Day #2</a></span>
 </center>

@@ -41,14 +41,16 @@ Click <a href="index.php?action=Stats&stat=Sites&date=20041110.1&page=35">here</
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041110&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041110&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041110&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20041110&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041110&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041110&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041109&page=1" title="Tennessee Tour">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041111&page=1" title="Road Trip to New Orleans">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041109&page=1" title="Tennessee Tour">Prev Day: Tennessee Tour</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041111&page=1" title="Road Trip to New Orleans">Next Day: Road Trip to New Orleans</a></span>
 <p>
 </center>

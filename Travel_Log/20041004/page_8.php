@@ -43,8 +43,9 @@ Sometimes when driving I'll snap back-to-back pictures using my digital camera's
 After I download such shots, I review all pictures and separate the desirable wheat from the undesireable chaff.  Here's the bounty gained from my picture harvest.  However, the bounty is somewhat blurry.  I'm driving at 60 mph and the forest isn't terrible far away.  The farther away the subject, the less blurry the snapshot.  At least this gives you a sense of how colorful the forest is, albeit fuzzy.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20041004&page=7" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041004&page=7" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041004&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=3">3</a>
@@ -55,9 +56,9 @@ After I download such shots, I review all pictures and separate the desirable wh
 <b>8</b>
 <a href="index.php?action=DailyEvents&date=20041004&page=9">9</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=10">10</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041004&page=9" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041004&page=9" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041003&page=1" title="Day of Travel Writing">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041005&page=1" title="Acadia National Park - Day #1">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041003&page=1" title="Day of Travel Writing">Prev Day: Day of Travel Writing</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041005&page=1" title="Acadia National Park - Day #1">Next Day: Acadia National Park - Day #1</a></span>
 <p>
 </center>

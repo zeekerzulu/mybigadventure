@@ -24,8 +24,9 @@ I wonder if there are hidden meanings in the various designs.  If I ever had to 
 About 10 miles into my dirt road adventure I encounter two horses that look rather friendly.  I decide to pull over and see if they'll eat some raw carrots I have in my cooler.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040804&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040804&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040804&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040804&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040804&page=3">3</a>
@@ -40,8 +41,8 @@ About 10 miles into my dirt road adventure I encounter two horses that look rath
 <a href="index.php?action=DailyEvents&date=20040804&page=12">12</a>
 <a href="index.php?action=DailyEvents&date=20040804&page=13">13</a>
 <a href="index.php?action=DailyEvents&date=20040804&page=14">14</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040804&page=6" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040804&page=6" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040803&page=1" title="Official Website Launch">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040805&page=1" title="Yellowstone - Day #1">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040803&page=1" title="Official Website Launch">Prev Day: Official Website Launch</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040805&page=1" title="Yellowstone - Day #1">Next Day: Yellowstone - Day #1</a></span>
 </center>

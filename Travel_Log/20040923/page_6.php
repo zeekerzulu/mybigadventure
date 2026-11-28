@@ -19,15 +19,16 @@ After completing the 15 mile hike I find myself very much wiped out.  Between th
 After editing my new batch of pictures I go to bed and fall immediately to sleep.  There's nothing like a good hike to usher in the Sandman.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040923&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040923&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040923&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040923&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040923&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040923&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20040923&page=5">5</a>
+</span>
 <b>6</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040922&page=1" title="The Adirondacks - Day #1">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040924&page=1" title="The Adirondacks - Day #3">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040922&page=1" title="The Adirondacks - Day #1">Prev Day: The Adirondacks - Day #1</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040924&page=1" title="The Adirondacks - Day #3">Next Day: The Adirondacks - Day #3</a></span>
 </center>

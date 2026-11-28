@@ -27,16 +27,17 @@ Fortunately, the scenery starts to spice up once I exit I-5 and head East on SR-
 As I drive I start to encounter large meadows surrounded by foothills.  Farming, both cattle and produce, appears to be the predominate industry in these parts.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040719&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040719&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040719&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040719&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=DailyEvents&date=20040719&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20040719&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040719&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040719&page=4" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040718&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040720&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040718&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040720&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 <p>
 </center>

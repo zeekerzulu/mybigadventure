@@ -40,12 +40,14 @@ The drive starts out on boring Interstate 40.  It really starts to rain about an
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041104&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041104&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041104&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041104&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041103&page=1" title="Day of Rest">Prev Day</a>  |
-<a href="index.php?action=DailyEvents&date=20041105&page=1" title="Chillin in Glasgow, KY">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041103&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span>  |
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041105&page=1" title="Chillin in Glasgow, KY">Next Day: Chillin in Glasgow, KY</a></span>
 </center>

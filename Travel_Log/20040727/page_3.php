@@ -27,12 +27,13 @@ I finally make it to Kalispell around 10:30pm.  I drive around a little looking 
 Tomorrow will be a biking day.  Not sure where I'll be going.  Something scenic would be good.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040727&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040727&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040727&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040727&page=2">2</a>
+</span>
 <b>3</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040726&page=1" title="Gold Hill North">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040728&page=1" title="Glacier National Park">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040726&page=1" title="Gold Hill North">Prev Day: Gold Hill North</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040728&page=1" title="Glacier National Park">Next Day: Glacier National Park</a></span>
 </center>

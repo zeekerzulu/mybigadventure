@@ -27,14 +27,15 @@ And at this point I have a 4-day stubble on my face and head, certainly that isn
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040719&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040719&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040719&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20040719&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040719&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040719&page=2" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040718&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040720&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040718&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040720&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 <p>
 </center>

@@ -37,16 +37,17 @@ This must be one of the police cars used in the series.
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041107&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041107&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041107&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20041107&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041107&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041107&page=3" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041107&page=3" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041106&page=1" title="Touring Mammoth Cave">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041108&page=1" title="Roosting in Pigeon Forge, TN">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041106&page=1" title="Touring Mammoth Cave">Prev Day: Touring Mammoth Cave</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041108&page=1" title="Roosting in Pigeon Forge, TN">Next Day: Roosting in Pigeon Forge, TN</a></span>
 <p>
 </center>

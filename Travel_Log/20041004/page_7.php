@@ -32,8 +32,9 @@ Along the way I run across this 411 acre pond as made perfectly clear by the sig
 This scene catches my eye.  So much so, I stop to snap a few shots.  I love all the color.  There are two other cars that have stopped as well, both having the same photographic intentions as myself.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20041004&page=6" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041004&page=6" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041004&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=3">3</a>
@@ -44,9 +45,9 @@ This scene catches my eye.  So much so, I stop to snap a few shots.  I love all 
 <a href="index.php?action=DailyEvents&date=20041004&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=9">9</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=10">10</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041004&page=8" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041004&page=8" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041003&page=1" title="Day of Travel Writing">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041005&page=1" title="Acadia National Park - Day #1">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041003&page=1" title="Day of Travel Writing">Prev Day: Day of Travel Writing</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041005&page=1" title="Acadia National Park - Day #1">Next Day: Acadia National Park - Day #1</a></span>
 <p>
 </center>

@@ -32,12 +32,13 @@ While walking around, I spy both new and old watercraft puttering around in Fren
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041007&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041007&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041007&page=1">1</a>
 <b>2</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041006&page=1" title="Acadia National Park - Day #2">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041008&page=1" title="Adacia National Park - Day #4">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041006&page=1" title="Acadia National Park - Day #2">Prev Day: Acadia National Park - Day #2</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041008&page=1" title="Adacia National Park - Day #4">Next Day: Adacia National Park - Day #4</a></span>
 </center>

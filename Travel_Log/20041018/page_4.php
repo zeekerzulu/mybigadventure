@@ -15,14 +15,16 @@ Soon enough, I drop Monica off at the airport, then I drive to the local Walmart
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041018&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041018&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041018&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041018&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041018&page=3">3</a>
 <b>4</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041017&page=1" title="Hiking Pleasant Mountain">Prev Day</a>  |
-<a href="index.php?action=DailyEvents&date=20041019&page=1" title="I've Finally Hit the Wall">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041017&page=1" title="Hiking Pleasant Mountain">Prev Day: Hiking Pleasant Mountain</a></span>  |
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041019&page=1" title="I've Finally Hit the Wall">Next Day: I've Finally Hit the Wall</a></span>
 </center>

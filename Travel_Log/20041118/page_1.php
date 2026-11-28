@@ -42,15 +42,17 @@ Here's a cemetery.  Again, I've encountered another odd, unfamiliar sight.  When
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041118&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041118&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041118&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20041118&page=5">5</a>
 <a href="index.php?action=DailyEvents&date=20041118&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041118&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041118&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041117&page=1" title="Alien Encounters">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041119&page=1" title="Birthday in Taos">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041117&page=1" title="Alien Encounters">Prev Day: Alien Encounters</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041119&page=1" title="Birthday in Taos">Next Day: Birthday in Taos</a></span>
 <p>
 </center>

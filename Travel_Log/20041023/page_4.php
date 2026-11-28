@@ -24,15 +24,16 @@ With new plans in hand and some relief in sight, I grab some grub then hit the r
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041023&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041023&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041023&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041023&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041023&page=3">3</a>
 <b>4</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041022&page=1" title="Chillin' in Chilly Falmouth, MA">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041024&page=1" title="A Day of Driving">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041022&page=1" title="Chillin' in Chilly Falmouth, MA">Prev Day: Chillin' in Chilly Falmouth, MA</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041024&page=1" title="A Day of Driving">Next Day: A Day of Driving</a></span>
 <p>
 </center>

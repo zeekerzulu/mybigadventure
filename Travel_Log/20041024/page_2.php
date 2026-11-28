@@ -42,13 +42,14 @@ I'm excited, tomorrow will be my first day in Washington, DC.  I've been there o
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041024&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041024&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041024&page=1">1</a>
 <b>2</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041023&page=1" title="Sightseeing in Historical Plymouth">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041025&page=1" title="Washington, D.C. - Day #1">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041023&page=1" title="Sightseeing in Historical Plymouth">Prev Day: Sightseeing in Historical Plymouth</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041025&page=1" title="Washington, D.C. - Day #1">Next Day: Washington, D.C. - Day #1</a></span>
 <p>
 </center>

@@ -28,15 +28,16 @@ Let's see.  You mix the bright colors, the whites, and the darks all together, r
 And just like in college, all the dryers were busy when the time arrives for me to dry my clothes.  Some things never change.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040801&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040801&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040801&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040801&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=DailyEvents&date=20040801&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20040801&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040801&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040801&page=4" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040731&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040802&page=1" title="Website Catch-Up">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040731&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040802&page=1" title="Website Catch-Up">Next Day: Website Catch-Up</a></span>
 </center>

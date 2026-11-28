@@ -34,8 +34,9 @@ The dam is pretty damn big!  Built in 1953 to generate electricity for the masse
 On the far side I see this gigantic 125-ton crane designed to moved atop the dam on two steel rails.  There seems to be a bunch of junk leaning up against it, preventing it from moving down the rails.  That seems a little odd to me.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040728&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040728&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040728&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040728&page=2">2</a>
 <b>3</b>
@@ -43,8 +44,8 @@ On the far side I see this gigantic 125-ton crane designed to moved atop the dam
 <a href="index.php?action=DailyEvents&date=20040728&page=5">5</a>
 <a href="index.php?action=DailyEvents&date=20040728&page=6">6</a>
 <a href="index.php?action=DailyEvents&date=20040728&page=7">7</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040728&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040728&page=4" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040727&page=1" title="Road Trip to Kalispell, MT">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040729&page=1" title="Road Trip to Helena, MT">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040727&page=1" title="Road Trip to Kalispell, MT">Prev Day: Road Trip to Kalispell, MT</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040729&page=1" title="Road Trip to Helena, MT">Next Day: Road Trip to Helena, MT</a></span>
 </center>

@@ -27,8 +27,9 @@ I finally break free of all the traffic and it's clear sailing.
 I notice only hints of color but nothing more.  Would the leaves be the same in the Adirondacks?  The elevation of these trees near Lake Ontario is close to sea level and the Adirondacks top out at 5,300 feet.  The higher you go, the colder the nights. I'm probably wrong but I think it's the cold that causes the goodies in the leaves to dive downward onto a tree's root system, revealing the leave's colorful pigments that stay behind.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040921&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040921&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040921&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040921&page=2">2</a>
 <b>3</b>
@@ -40,8 +41,8 @@ I notice only hints of color but nothing more.  Would the leaves be the same in 
 <a href="index.php?action=DailyEvents&date=20040921&page=9">9</a>
 <a href="index.php?action=DailyEvents&date=20040921&page=10">10</a>
 <a href="index.php?action=DailyEvents&date=20040921&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040921&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040921&page=4" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040920&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040922&page=1" title="The Adirondacks - Day #1">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040920&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040922&page=1" title="The Adirondacks - Day #1">Next Day: The Adirondacks - Day #1</a></span>
 </center>

@@ -21,16 +21,17 @@ Click <a href="index.php?action=Stats&stat=Biking&date=20040728&page=9">here</a>
 I return from the bike ride just as the sun is setting, its diminished rays are casting beautiful red hues upon the surrounding mountain tops.  I'm feeling both exhilarated and wiped-out from the ride.  Having completed the ride without incident, I thank God for watching over me and keeping me out of harm's way.  Not being in the mood for anything but some shut-eye, I eat a quick dinner and go to bed.  Tomorrow will be another road trip day, maybe going as far as Bozeman, MT, my next biking venue.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040728&page=6" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040728&page=6" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040728&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040728&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040728&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040728&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20040728&page=5">5</a>
 <a href="index.php?action=DailyEvents&date=20040728&page=6">6</a>
+</span>
 <b>7</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040727&page=1" title="Road Trip to Kalispell, MT">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040729&page=1" title="Road Trip to Helena, MT">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040727&page=1" title="Road Trip to Kalispell, MT">Prev Day: Road Trip to Kalispell, MT</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040729&page=1" title="Road Trip to Helena, MT">Next Day: Road Trip to Helena, MT</a></span>
 </center>

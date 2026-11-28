@@ -21,13 +21,14 @@ At Bill's place we meet up with his girlfriend, Louise, who swung by to say hi. 
 The three of us spend the evening hanging out and catching-up.
 <p>
 <center>
-<a href="index.php?action=DailyEvents&date=20041009&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041009&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041009&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041009&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041009&page=3">3</a>
 <b>4</b>
+</span>
 <p>
-<a href="index.php?action=DailyEvents&date=20041008&page=1" title="Acadia National Park - Day #4">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041010&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041008&page=1" title="Acadia National Park - Day #4">Prev Day: Acadia National Park - Day #4</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041010&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 </center>

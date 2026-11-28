@@ -30,8 +30,9 @@ I spot some funny rocks on the beach.  I like the Canadian invasion one the best
 Okay, back to the van for some goodies.  Yummy, pizza nuggets, thanks to <a href="index.php?action=Stats&stat=Friends&date=20040920&page=12">Ma Mead</a>, my high school French teacher.  She gave a whole bucket full of these little beauties when I visited her and her husband Jim yesterday.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040921&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040921&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040921&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040921&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040921&page=3">3</a>
@@ -43,8 +44,8 @@ Okay, back to the van for some goodies.  Yummy, pizza nuggets, thanks to <a href
 <a href="index.php?action=DailyEvents&date=20040921&page=9">9</a>
 <a href="index.php?action=DailyEvents&date=20040921&page=10">10</a>
 <a href="index.php?action=DailyEvents&date=20040921&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040921&page=6" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040921&page=6" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040920&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040922&page=1" title="The Adirondacks - Day #1">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040920&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040922&page=1" title="The Adirondacks - Day #1">Next Day: The Adirondacks - Day #1</a></span>
 </center>

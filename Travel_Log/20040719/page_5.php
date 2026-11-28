@@ -32,14 +32,15 @@ Well, after more than 8 hours of driving and 401 miles later, I find myself in S
 Tomorrow I'll take the day off from touring and play catch up with my good friend and ex-boss Gil.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040719&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040719&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040719&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040719&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040719&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040719&page=4">4</a>
+</span>
 <b>5</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040718&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040720&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040718&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040720&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 </center>

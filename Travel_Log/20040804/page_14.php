@@ -21,8 +21,9 @@ Just downriver of where the Boiling River flows into the Gardiner River, some wi
 When I get back to the campsite I work on the website for a while then go to bed.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040804&page=13" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040804&page=13" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040804&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040804&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040804&page=3">3</a>
@@ -36,8 +37,8 @@ When I get back to the campsite I work on the website for a while then go to bed
 <a href="index.php?action=DailyEvents&date=20040804&page=11">11</a>
 <a href="index.php?action=DailyEvents&date=20040804&page=12">12</a>
 <a href="index.php?action=DailyEvents&date=20040804&page=13">13</a>
+</span>
 <b>14</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040803&page=1" title="Official Website Launch">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040805&page=1" title="Yellowstone - Day #1">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040803&page=1" title="Official Website Launch">Prev Day: Official Website Launch</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040805&page=1" title="Yellowstone - Day #1">Next Day: Yellowstone - Day #1</a></span>
 </center>

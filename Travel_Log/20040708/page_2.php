@@ -29,14 +29,16 @@ Next stop is Yale Park which lies adjacent to Yale Lake.  Hmmm, basically this p
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20040708&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040708&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040708&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040708&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040708&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040708&page=3" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040708&page=3" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040709&page=1" title="Lewis River Trail">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040709&page=1" title="Lewis River Trail">Next Day: Lewis River Trail</a></span>
 </center>

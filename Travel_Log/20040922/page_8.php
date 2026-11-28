@@ -31,8 +31,9 @@ I arrive at the resort.
 Whiteface Mountain is pretty impressive.  All the clearings represent ski runs.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040922&page=7" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040922&page=7" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040922&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040922&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040922&page=3">3</a>
@@ -43,8 +44,8 @@ Whiteface Mountain is pretty impressive.  All the clearings represent ski runs.
 <b>8</b>
 <a href="index.php?action=DailyEvents&date=20040922&page=9">9</a>
 <a href="index.php?action=DailyEvents&date=20040922&page=10">10</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040922&page=9" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040922&page=9" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040921&page=1" title="Road Trip to the Adirondacks">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040923&page=1" title="The Adirondacks - Day # 2">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040921&page=1" title="Road Trip to the Adirondacks">Prev Day: Road Trip to the Adirondacks</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040923&page=1" title="The Adirondacks - Day # 2">Next Day: The Adirondacks - Day # 2</a></span>
 </center>

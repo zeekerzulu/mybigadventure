@@ -23,8 +23,9 @@ I strap the spray around my waist for easy access.  There's a plastic "safety" c
 Thinking a little more about all this, if the spray can blind a bear then I assume it can blind me too. So I need to be careful. Great, not only do I have to worry about being eaten, I also have to worry about being blinded. Well I guess I'd rather be blind when eaten so that's always an option, assuming I have enough spray left in the can before it takes too many bites.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040807&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040807&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040807&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040807&page=3">3</a>
@@ -33,8 +34,8 @@ Thinking a little more about all this, if the spray can blind a bear then I assu
 <a href="index.php?action=DailyEvents&date=20040807&page=6">6</a>
 <a href="index.php?action=DailyEvents&date=20040807&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20040807&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040807&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040807&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040806&page=1" title="Yellowstone - Day #2">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040808&page=1" title="Jackson, WY">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040806&page=1" title="Yellowstone - Day #2">Prev Day: Yellowstone - Day #2</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040808&page=1" title="Jackson, WY">Next Day: Jackson, WY</a></span>
 </center>

@@ -32,8 +32,9 @@ Instead of opting for formal dining at such places as Houston's, I go for <a hre
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041020&page=7" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041020&page=7" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041020&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041020&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041020&page=3">3</a>
@@ -44,10 +45,10 @@ Instead of opting for formal dining at such places as Houston's, I go for <a hre
 <b>8</b>
 <a href="index.php?action=DailyEvents&date=20041020&page=9">9</a>
 <a href="index.php?action=DailyEvents&date=20041020&page=10">10</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041020&page=9" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041020&page=9" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041019&page=1" title="I've Finally Hit the Wall">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041021&page=1" title="Touring Cape Cod">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041019&page=1" title="I've Finally Hit the Wall">Prev Day: I've Finally Hit the Wall</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041021&page=1" title="Touring Cape Cod">Next Day: Touring Cape Cod</a></span>
 <p>
 </center>

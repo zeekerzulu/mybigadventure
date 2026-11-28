@@ -46,15 +46,17 @@ Hmmm, maybe if I just stopped feeding them, perhaps they'd go away?  You think?
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041018&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041018&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041018&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041018&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=DailyEvents&date=20041018&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041018&page=4" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041018&page=4" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041017&page=1" title="Hiking Pleasant Mountain">Prev Day</a>  |
-<a href="index.php?action=DailyEvents&date=20041019&page=1" title="I've Finally Hit the Wall">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041017&page=1" title="Hiking Pleasant Mountain">Prev Day: Hiking Pleasant Mountain</a></span>  |
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041019&page=1" title="I've Finally Hit the Wall">Next Day: I've Finally Hit the Wall</a></span>
 </center>

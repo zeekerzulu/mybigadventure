@@ -22,13 +22,14 @@ I only bother to capture in pictures my drive out of Houston.  This is what driv
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041114&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041114&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041114&page=1">1</a>
 <b>2</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041113&page=1" title="Road Trip to Houston, Texas">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041115&page=1" title="Remember the Alamo">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041113&page=1" title="Road Trip to Houston, Texas">Prev Day: Road Trip to Houston, Texas</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041115&page=1" title="Remember the Alamo">Next Day: Remember the Alamo</a></span>
 <p>
 </center>

@@ -10,12 +10,14 @@ When midnight finally rolls around I complete my tour of the French Quarter.  Ti
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041112&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041112&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041112&page=1">1</a>
 <b>2</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041111&page=1" title="Road Trip to New Orleans">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041113&page=1" title="Road Trip to Houston, TX">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041111&page=1" title="Road Trip to New Orleans">Prev Day: Road Trip to New Orleans</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041113&page=1" title="Road Trip to Houston, TX">Next Day: Road Trip to Houston, TX</a></span>
 <p>
 </center>

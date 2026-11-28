@@ -41,9 +41,10 @@ After our hike we drive back to Kennebunk, ME.  Nothing terribly exciting is enc
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041016&page=1" title="A Day at the Coast">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041018&page=1" title="Another Day at the Coast">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041016&page=1" title="A Day at the Coast">Prev Day: A Day at the Coast</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041018&page=1" title="Another Day at the Coast">Next Day: Another Day at the Coast</a></span>
 </center>

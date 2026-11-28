@@ -29,13 +29,14 @@ Click <a href="index.php?action=Stats&stat=Sites&date=20040816&page=6">here</a> 
 After the rodeo I entertain thoughts of staying another day to visit the Buffalo Bill Historic Center but decide against it.  I just want to continue down the road, making the push to Devils Tower National Monument my first priority.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040816&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040816&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040816&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040816&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040816&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040816&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040815&page=1" title="The Grand Tetons">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040817&page=1" title="Road Trip to Devils Tower">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040815&page=1" title="The Grand Tetons">Prev Day: The Grand Tetons</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040817&page=1" title="Road Trip to Devils Tower">Next Day: Road Trip to Devils Tower</a></span>
 </center>

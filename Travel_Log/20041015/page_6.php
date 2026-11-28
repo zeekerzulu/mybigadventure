@@ -21,16 +21,17 @@ We drive back to the cabin in Kennebunk and hang out for a while and catch-up on
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041015&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041015&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041015&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041015&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041015&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041015&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20041015&page=5">5</a>
 <b>6</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041014&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041016&page=1" title="A Day at the Coast">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041014&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041016&page=1" title="A Day at the Coast">Next Day: A Day at the Coast</a></span>
 </center>

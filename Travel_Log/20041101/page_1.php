@@ -12,9 +12,11 @@ I wake at 7:30am and eat breakfast w/Uncle Don before he heads off to work.  Aft
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041031&page=1" title="Day of Rest">Prev Day</a>  |
-<a href="index.php?action=DailyEvents&date=20041102&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041031&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span>  |
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041102&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 </center>

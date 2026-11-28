@@ -34,14 +34,15 @@ Before leaving, I take a few parting shots, I've really grown to like the monume
 And I get to thinking.  Maybe I should just take it with me.  So I wrap my hand around the tower and tug.  It doesn't move.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040818&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040818&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040818&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040818&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040818&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040818&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040818&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040817&page=1" title="Road Trip to Devils Tower">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040819&page=1" title="Travel Writing Day">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040817&page=1" title="Road Trip to Devils Tower">Prev Day: Road Trip to Devils Tower</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040819&page=1" title="Travel Writing Day">Next Day: Travel Writing Day</a></span>
 </center>

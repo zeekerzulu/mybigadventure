@@ -37,8 +37,9 @@ As you can see, the trees are leaning towards the water, effectively extending t
 At this point the drive turns into the repeating pattern you see in the Flintstone Cartoons when Fred is driving his car cross-country.  The stone age background scenery just repeats over and over again.  It's as if the cartoon's director thinks kids are too stupid to notice.  Well in my case, the repeating pattern is Vermont countryside interspersed with small Vermont towns.  And as mentioned earlier, that means speeding up and slowing down the van over and over again.  Yes, it's hard to believe but true.  Long distance driving, however scenic, can get somewhat visually repetitious.  It's like eating too much ice cream.  Just how many alternating spoonfuls of Ben & Jerry's Cherry Garcia and Cookie Dough Ice Cream can one eat before one grows tired of it?
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20041004&page=8" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041004&page=8" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041004&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=3">3</a>
@@ -49,9 +50,9 @@ At this point the drive turns into the repeating pattern you see in the Flintsto
 <a href="index.php?action=DailyEvents&date=20041004&page=8">8</a>
 <b>9</b>
 <a href="index.php?action=DailyEvents&date=20041004&page=10">10</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041004&page=10" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041004&page=10" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041003&page=1" title="Day of Travel Writing">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041005&page=1" title="Acadia National Park - Day #1">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041003&page=1" title="Day of Travel Writing">Prev Day: Day of Travel Writing</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041005&page=1" title="Acadia National Park - Day #1">Next Day: Acadia National Park - Day #1</a></span>
 <p>
 </center>

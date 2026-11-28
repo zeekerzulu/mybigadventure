@@ -14,13 +14,14 @@ Tomorrow promises to be a big day for me, it'll hold court to my trip's first ro
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20040713&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040713&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040713&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040713&page=2">2</a>
 <b>3</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040712&page=1" title="Downtown Seattle">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040714&page=1" title="Bike Tour of San Juan Island">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040712&page=1" title="Downtown Seattle">Prev Day: Downtown Seattle</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040714&page=1" title="Bike Tour of San Juan Island">Next Day: Bike Tour of San Juan Island</a></span>
 </center>

@@ -42,8 +42,9 @@ After completing my laundry, I drive back to the Walmart in Laurel, MD and settl
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041025&page=19" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041025&page=19" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041025&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041025&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041025&page=3">3</a>
@@ -64,9 +65,9 @@ After completing my laundry, I drive back to the Walmart in Laurel, MD and settl
 <a href="index.php?action=DailyEvents&date=20041025&page=18">18</a>
 <a href="index.php?action=DailyEvents&date=20041025&page=19">19</a>
 <b>20</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041024&page=1" title="A Day of Driving">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041026&page=1" title="A Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041024&page=1" title="A Day of Driving">Prev Day: A Day of Driving</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041026&page=1" title="A Day of Rest">Next Day: A Day of Rest</a></span>
 <p>
 </center>

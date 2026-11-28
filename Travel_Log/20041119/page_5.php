@@ -41,15 +41,17 @@ I while away the evening and continue talking w/Paul until the wee hours of the 
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041119&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041119&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041119&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041119&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041119&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041119&page=4">4</a>
 <b>5</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041118&page=1" title="PrevDayName">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041120&page=1" title="NextDayName">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041118&page=1" title="PrevDayName">Prev Day</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041120&page=1" title="NextDayName">Next Day</a></span>
 <p>
 </center>

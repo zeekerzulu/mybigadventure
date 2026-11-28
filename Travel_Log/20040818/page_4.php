@@ -28,13 +28,14 @@ After dinner I settle in for the evening, work on the website for a bit then ret
 At least that's my goal now, to travel for 4 days then have a day of downtime.  I think if I can keep on top of the site's mechanics during the 4 days of travel, the 5th day can be strictly devoted to writing.  Well, at least that's the plan.  Yeah, and I had a plan to do push-ups every day but that only lasted 3 days!  I guess we'll see how this new plan goes.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040818&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040818&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040818&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040818&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040818&page=3">3</a>
+</span>
 <b>4</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040817&page=1" title="Road Trip to Devils Tower">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040819&page=1" title="Travel Writing Day">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040817&page=1" title="Road Trip to Devils Tower">Prev Day: Road Trip to Devils Tower</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040819&page=1" title="Travel Writing Day">Next Day: Travel Writing Day</a></span>
 </center>

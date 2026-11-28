@@ -38,17 +38,18 @@ The only thing that catches my eye on the way to Kennebunk is this pond scene.  
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041015&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041015&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041015&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041015&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=DailyEvents&date=20041015&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20041015&page=5">5</a>
 <a href="index.php?action=DailyEvents&date=20041015&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041015&page=4" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041015&page=4" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041014&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041016&page=1" title="A Day at the Coast">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041014&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041016&page=1" title="A Day at the Coast">Next Day: A Day at the Coast</a></span>
 </center>

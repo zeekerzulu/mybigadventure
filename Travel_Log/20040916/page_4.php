@@ -21,13 +21,14 @@ In summary the day was a good one, I visited my old hometown again.  Nothing lik
 After the sunset I eat dinner then visit with Uncle Bob and Aunt Chris for a while.  I then retire for the night.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040916&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040916&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040916&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040916&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040916&page=3">3</a>
+</span>
 <b>4</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040915&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040917&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040915&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040917&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 </center>

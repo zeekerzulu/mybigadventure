@@ -23,13 +23,14 @@ I've been trying to get some upper-body workout in lately, I've been missing my 
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040814&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040814&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040814&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20040814&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040814&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040814&page=2" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040813&page=1" title="Travel Writing Day">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040815&page=1" title="The Grand Tetons">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040813&page=1" title="Travel Writing Day">Prev Day: Travel Writing Day</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040815&page=1" title="The Grand Tetons">Next Day: The Grand Tetons</a></span>
 </center>

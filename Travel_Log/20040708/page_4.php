@@ -17,13 +17,15 @@ Tomorrow will be my first bike ride of the trip.  The ride will run along Lewis 
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20040708&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040708&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040708&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040708&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040708&page=3">3</a>
 <b>4</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040709&page=1" title="Lewis River Trail">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040709&page=1" title="Lewis River Trail">Next Day: Lewis River Trail</a></span>
 </center>

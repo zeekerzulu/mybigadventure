@@ -43,8 +43,9 @@ I arrive at the trail head.  The hike of Bunsen Peak will be a 4.2 mile up and b
 Click <a href="index.php?action=Stats&stat=Hiking&date=20040807&page=2">here</a> for more detail (and pictures) on my hike of Bunsen Peak.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040807&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040807&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040807&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040807&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040807&page=3">3</a>
@@ -53,8 +54,8 @@ Click <a href="index.php?action=Stats&stat=Hiking&date=20040807&page=2">here</a>
 <a href="index.php?action=DailyEvents&date=20040807&page=6">6</a>
 <a href="index.php?action=DailyEvents&date=20040807&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20040807&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040807&page=6" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040807&page=6" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040806&page=1" title="Yellowstone - Day #2">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040808&page=1" title="Jackson, WY">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040806&page=1" title="Yellowstone - Day #2">Prev Day: Yellowstone - Day #2</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040808&page=1" title="Jackson, WY">Next Day: Jackson, WY</a></span>
 </center>

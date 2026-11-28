@@ -35,9 +35,10 @@ I stay for 2 hours then head back to the van to crash.  The ride was draining, I
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040713&page=1" title="Road Trip to San Juan Island">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040715&page=1" title="Road Trip to Vancouver, BC">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040713&page=1" title="Road Trip to San Juan Island">Prev Day: Road Trip to San Juan Island</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040715&page=1" title="Road Trip to Vancouver, BC">Next Day: Road Trip to Vancouver, BC</a></span>
 </center>

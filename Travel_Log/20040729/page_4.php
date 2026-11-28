@@ -35,8 +35,9 @@ The rock in this area of the park is curiously red.
 Glimpses of Saint Mary Lake.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040729&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040729&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040729&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040729&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040729&page=3">3</a>
@@ -46,8 +47,8 @@ Glimpses of Saint Mary Lake.
 <a href="index.php?action=DailyEvents&date=20040729&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20040729&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20040729&page=9">9</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040729&page=5" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040729&page=5" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040728&page=1" title="Glacier National Park">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040730&page=1" title="Emerald Lake">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040728&page=1" title="Glacier National Park">Prev Day: Glacier National Park</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040730&page=1" title="Emerald Lake">Next Day: Emerald Lake</a></span>
 </center>

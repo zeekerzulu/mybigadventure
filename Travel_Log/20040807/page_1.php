@@ -25,6 +25,7 @@ After a few more hours of sleep I wake then plan in detail the day's activities.
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040807&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040807&page=3">3</a>
@@ -33,8 +34,8 @@ After a few more hours of sleep I wake then plan in detail the day's activities.
 <a href="index.php?action=DailyEvents&date=20040807&page=6">6</a>
 <a href="index.php?action=DailyEvents&date=20040807&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20040807&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040807&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040807&page=2" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040806&page=1" title="Yellowstone - Day #2">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040808&page=1" title="Jackson, WY">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040806&page=1" title="Yellowstone - Day #2">Prev Day: Yellowstone - Day #2</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040808&page=1" title="Jackson, WY">Next Day: Jackson, WY</a></span>
 </center>

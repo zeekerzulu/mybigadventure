@@ -11,8 +11,9 @@ I complete my ride just in time. Soon it will be dark and I had forgotten to bri
 After stowing the bike and changing out of my biking clothes, I head back through Lake Placid then due north again, to Wilmington North Public Campground.  It turns out to be a nice little campground run by NY State.  I shower and eat dinner.  Afterwhich I download all my pictures for the day onto my laptop then do a little travel writing before retiring for the evening.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040922&page=9" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040922&page=9" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040922&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040922&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040922&page=3">3</a>
@@ -22,8 +23,8 @@ After stowing the bike and changing out of my biking clothes, I head back throug
 <a href="index.php?action=DailyEvents&date=20040922&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20040922&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20040922&page=9">9</a>
+</span>
 <b>10</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040921&page=1" title="Road Trip to the Adirondacks">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040923&page=1" title="The Adirondacks - Day # 2">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040921&page=1" title="Road Trip to the Adirondacks">Prev Day: Road Trip to the Adirondacks</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040923&page=1" title="The Adirondacks - Day # 2">Next Day: The Adirondacks - Day # 2</a></span>
 </center>

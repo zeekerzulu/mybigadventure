@@ -27,13 +27,14 @@ But this morning something goes haywire.  My head balloons to the size of a larg
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040801&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040801&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040801&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20040801&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040801&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040801&page=2" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040731&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040802&page=1" title="Website Catch-Up">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040731&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040802&page=1" title="Website Catch-Up">Next Day: Website Catch-Up</a></span>
 </center>

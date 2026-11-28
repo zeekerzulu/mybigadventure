@@ -44,15 +44,16 @@ To speed things up, I take the quickest route to Houston.  The lion's share of m
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041113&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041113&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041113&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041113&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041113&page=2" title="Next Page">>>></a></span>
 <hr>
 
 <p>
-<a href="index.php?action=DailyEvents&date=20041112&page=1" title="A Fun Day in New Orleans">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041114&page=1" title="Space Center Houston Tour">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041112&page=1" title="A Fun Day in New Orleans">Prev Day: A Fun Day in New Orleans</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041114&page=1" title="Space Center Houston Tour">Next Day: Space Center Houston Tour</a></span>
 <p>
 </center>

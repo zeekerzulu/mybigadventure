@@ -24,13 +24,14 @@ After dinner I head back to the Walmart.  There is a movie theater within walkin
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041022&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041022&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041022&page=1">1</a>
 <b>2</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041021&page=1" title="Touring Cape Cod">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041023&page=1" title="Sightseeing in Historical Plymouth">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041021&page=1" title="Touring Cape Cod">Prev Day: Touring Cape Cod</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041023&page=1" title="Sightseeing in Historical Plymouth">Next Day: Sightseeing in Historical Plymouth</a></span>
 <p>
 </center>

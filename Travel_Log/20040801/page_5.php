@@ -39,14 +39,15 @@ The bar closes at 11pm so I leave and drive to a nearby dead-end street that is 
 Tomorrow will be dedicated to getting the website all caught up.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040801&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040801&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040801&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040801&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040801&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040801&page=4">4</a>
+</span>
 <b>5</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040731&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040802&page=1" title="Website Catch-Up">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040731&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040802&page=1" title="Website Catch-Up">Next Day: Website Catch-Up</a></span>
 </center>

@@ -16,11 +16,12 @@ Fortunately, the drive is uneventful.  During the drive there was a bit of up-an
 After arriving in Cody, WY around 1:30am in the morning, I take a washcloth bath then jump into bed.  The day proves to be a very long one but it was a good day, filled with a great bike ride, a nice dinner, and safe passage to Cody, WY.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040815&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040815&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040815&page=1">1</a>
+</span>
 <b>2</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040814&page=1" title="Back in the Saddle Again !!!">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040816&page=1" title="Wild West Rodeo">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040814&page=1" title="Back in the Saddle Again !!!">Prev Day: Back in the Saddle Again !!!</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040816&page=1" title="Wild West Rodeo">Next Day: Wild West Rodeo</a></span>
 </center>

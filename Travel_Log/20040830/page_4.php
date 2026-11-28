@@ -37,15 +37,16 @@ Click <a href="index.php?action=Stats&stat=Mishaps&date=20040830&page=9">here</a
 After a bit of flashlight-in-the-face interrogation, the police finally release me (one of them wishes me a safe trip which is nice of him), and I find myself in need of another place to overnight.  I drive out of their patrol area, figuring it'd be about 10 miles elsewhere.  After some driving around I find another spot in a different neighborhood.  At this point I'm rather paranoid now, so after parking the van I just sit in the driver's seat, waiting for the police to arrive.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040830&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040830&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040830&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040830&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040830&page=3">3</a>
 <b>4</b>
 <a href="index.php?action=DailyEvents&date=20040830&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040830&page=5" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040830&page=5" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040829&page=1" title="Road Trip to Mauston, WI">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040831&page=1" title="Chicago Blues">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040829&page=1" title="Road Trip to Mauston, WI">Prev Day: Road Trip to Mauston, WI</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040831&page=1" title="Chicago Blues">Next Day: Chicago Blues</a></span>
 </center>

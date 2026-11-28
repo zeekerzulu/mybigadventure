@@ -40,16 +40,17 @@ I enter the museum and quickly find out cameras are not allowed. Boooo! Hisss! W
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041023&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041023&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041023&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20041023&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041023&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041023&page=3" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041023&page=3" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041022&page=1" title="Chillin' in Chilly Falmouth, MA">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041024&page=1" title="A Day of Driving">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041022&page=1" title="Chillin' in Chilly Falmouth, MA">Prev Day: Chillin' in Chilly Falmouth, MA</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041024&page=1" title="A Day of Driving">Next Day: A Day of Driving</a></span>
 <p>
 </center>

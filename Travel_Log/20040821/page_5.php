@@ -38,16 +38,17 @@ Click <a href="index.php?action=Stats&stat=Monuments&date=20040821&page=3">here<
 After wrapping up the cave tour, I hit the road with plans to find a place to park somewhere in the Badlands.  At least that was the plan.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040821&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040821&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040821&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040821&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040821&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040821&page=4">4</a>
 <b>5</b>
 <a href="index.php?action=DailyEvents&date=20040821&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040821&page=6" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040821&page=6" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040820&page=1" title="Travel Writing Day">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040822&page=1" title="The Badlands - Day #1">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040820&page=1" title="Travel Writing Day">Prev Day: Travel Writing Day</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040822&page=1" title="The Badlands - Day #1">Next Day: The Badlands - Day #1</a></span>
 </center>

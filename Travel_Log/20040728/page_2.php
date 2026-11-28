@@ -28,8 +28,9 @@ So my trip begans.  I first drive through the heart of downtown Kalispell, MT.  
 As I drive to Glaciar Park, to the East, tall mountains loom in the distance.  I estimate they're about 4,000 feet tall.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040728&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040728&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040728&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040728&page=3">3</a>
@@ -37,8 +38,8 @@ As I drive to Glaciar Park, to the East, tall mountains loom in the distance.  I
 <a href="index.php?action=DailyEvents&date=20040728&page=5">5</a>
 <a href="index.php?action=DailyEvents&date=20040728&page=6">6</a>
 <a href="index.php?action=DailyEvents&date=20040728&page=7">7</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040728&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040728&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040727&page=1" title="Road Trip to Kalispell, MT">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040729&page=1" title="Road Trip to Helena, MT">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040727&page=1" title="Road Trip to Kalispell, MT">Prev Day: Road Trip to Kalispell, MT</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040729&page=1" title="Road Trip to Helena, MT">Next Day: Road Trip to Helena, MT</a></span>
 </center>

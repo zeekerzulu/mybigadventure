@@ -29,8 +29,9 @@ Open plain and a straight road gives way to...
 ... hills, twists, and turns.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040806&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040806&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040806&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040806&page=3">3</a>
@@ -39,8 +40,9 @@ Open plain and a straight road gives way to...
 <a href="index.php?action=DailyEvents&date=20040806&page=6">6</a>
 <a href="index.php?action=DailyEvents&date=20040806&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20040806&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040806&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040806&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040805&page=1" title="Yellowstone - Day #1">Prev Day</a>  |
-<a href="index.php?action=DailyEvents&date=20040807&page=1" title="Yellowstone - Day #3">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040805&page=1" title="Yellowstone - Day #1">Prev Day: Yellowstone - Day #1</a></span>  |
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040807&page=1" title="Yellowstone - Day #3">Next Day: Yellowstone - Day #3</a></span>
 </center>

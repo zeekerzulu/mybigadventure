@@ -29,8 +29,9 @@ Montrose, 10 o'clock, and I do the thing I said I'd do: a hotel.  Comfort Inn, $
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041129&page=9" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041129&page=9" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041129&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041129&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041129&page=3">3</a>
@@ -42,9 +43,10 @@ Montrose, 10 o'clock, and I do the thing I said I'd do: a hotel.  Comfort Inn, $
 <a href="index.php?action=DailyEvents&date=20041129&page=9">9</a>
 <b>10</b>
 <a href="index.php?action=DailyEvents&date=20041129&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041129&page=11" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041129&page=11" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041128&page=1" title="Four Runs on Vail Mountain">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041130&page=1" title="Snowshoeing the Rim of Black Canyon">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041128&page=1" title="Four Runs on Vail Mountain">Prev Day: Four Runs on Vail Mountain</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041130&page=1" title="Snowshoeing the Rim of Black Canyon">Next Day: Snowshoeing the Rim of Black Canyon</a></span>
 <p>
 </center>

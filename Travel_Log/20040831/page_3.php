@@ -30,12 +30,13 @@ After a short drive I pull into the campground.  Turns out the area is really in
 I settle in for the evening at a plain Jane campsite (D1) and do a little travel writing.  It's nice to be parked someplace where I'm guaranteed not to be hassled.  Life is good once again!
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040831&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040831&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040831&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040831&page=2">2</a>
+</span>
 <b>3</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040830&page=1" title="Carr Valley Cheese & House on the Rock">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040901&page=1" title="Indiana Dunes National Park">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040830&page=1" title="Carr Valley Cheese & House on the Rock">Prev Day: Carr Valley Cheese & House on the Rock</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040901&page=1" title="Indiana Dunes National Park">Next Day: Indiana Dunes National Park</a></span>
 </center>

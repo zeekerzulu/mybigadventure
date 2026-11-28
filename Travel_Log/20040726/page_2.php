@@ -25,13 +25,14 @@ I then start to wonder what is under the hood?  Maybe 8 hamsters and a very larg
 The time has arrived to feed my inner geek, so I go to the back of the van and pull out my inkjet printer. I need to print out the trail map and route instructions.  I hate getting lost so whenever possible I always have a hardcopy map and instructions in hand (or pocket).
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040726&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040726&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040726&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040726&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040726&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040726&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040725&page=1" title="Road Trip to Sandpoint, ID">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040727&page=1" title="Road Trip to Kalispell, MT">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040725&page=1" title="Road Trip to Sandpoint, ID">Prev Day: Road Trip to Sandpoint, ID</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040727&page=1" title="Road Trip to Kalispell, MT">Next Day: Road Trip to Kalispell, MT</a></span>
 </center>

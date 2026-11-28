@@ -25,11 +25,12 @@ This ledge is a spot where native Indians used to herd buffalo, only to drive th
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040823&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040823&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040823&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040823&page=2" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040822&page=1" title="The Badlands - Day #1">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040824&page=1" title="The Badlands - Day #3">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040822&page=1" title="The Badlands - Day #1">Prev Day: The Badlands - Day #1</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040824&page=1" title="The Badlands - Day #3">Next Day: The Badlands - Day #3</a></span>
 </center>

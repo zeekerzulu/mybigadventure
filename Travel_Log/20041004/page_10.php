@@ -30,8 +30,9 @@ I overnight near Acadia National Park, at Ellsworth, ME.  I want to stay at anot
 So after parking I settle in for the night.  Tomorrow I look forward to seeing what Acadia National Park has to offer, having heard so many great things about it from a number of my friends.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20041004&page=9" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041004&page=9" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041004&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=3">3</a>
@@ -41,9 +42,9 @@ So after parking I settle in for the night.  Tomorrow I look forward to seeing w
 <a href="index.php?action=DailyEvents&date=20041004&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20041004&page=9">9</a>
+</span>
 <b>10</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041003&page=1" title="Day of Travel Writing">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041005&page=1" title="Acadia National Park - Day #1">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041003&page=1" title="Day of Travel Writing">Prev Day: Day of Travel Writing</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041005&page=1" title="Acadia National Park - Day #1">Next Day: Acadia National Park - Day #1</a></span>
 <p>
 </center>

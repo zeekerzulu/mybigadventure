@@ -29,12 +29,13 @@ Off in the distance I spy a pile of white something-or-other.  Upon closer inspe
 Back in the van, I stay for a while travel writing.  When it grows dark I drive back to Walmart, cook dinner, write a little more, then retire for the evening.  Ahhhh yes, the extremely exciting life of a travel writer.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040928&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040928&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040928&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040928&page=2">2</a>
+</span>
 <b>3</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040927&page=1" title="The Adirondacks - Day #6">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040929&page=1" title="Day of Travel Writing">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040927&page=1" title="The Adirondacks - Day #6">Prev Day: The Adirondacks - Day #6</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040929&page=1" title="Day of Travel Writing">Next Day: Day of Travel Writing</a></span>
 </center>

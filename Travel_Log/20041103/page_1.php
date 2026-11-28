@@ -51,9 +51,11 @@ The evening is uneventful.  I work on the website for a bit then retire late in 
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041102&page=1" title="Day of Rest">Prev Day</a>  |
-<a href="index.php?action=DailyEvents&date=20041104&page=1" title="Road Trip to Kentucky">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041102&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span>  |
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041104&page=1" title="Road Trip to Kentucky">Next Day: Road Trip to Kentucky</a></span>
 </center>

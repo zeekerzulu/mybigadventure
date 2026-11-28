@@ -36,8 +36,9 @@ After departing the exhibit, I backtrack to my missed exit (Trail Creek Road) an
 The dirt road is about 20 miles long and in fairly good shape.  On most sections I drive 35 mph or so but a few sections have to drive 15 mph due to periodic onslaughts of washboarding caused by water erosion.  I can certainly drive faster on the rough sections but doing so will really shake my homemade camper and I don't wish to breaking anything.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040804&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040804&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040804&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040804&page=2">2</a>
 <b>3</b>
@@ -52,8 +53,8 @@ The dirt road is about 20 miles long and in fairly good shape.  On most sections
 <a href="index.php?action=DailyEvents&date=20040804&page=12">12</a>
 <a href="index.php?action=DailyEvents&date=20040804&page=13">13</a>
 <a href="index.php?action=DailyEvents&date=20040804&page=14">14</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040804&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040804&page=4" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040803&page=1" title="Official Website Launch">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040805&page=1" title="Yellowstone - Day #1">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040803&page=1" title="Official Website Launch">Prev Day: Official Website Launch</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040805&page=1" title="Yellowstone - Day #1">Next Day: Yellowstone - Day #1</a></span>
 </center>

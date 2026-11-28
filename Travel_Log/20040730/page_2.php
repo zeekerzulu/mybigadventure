@@ -32,14 +32,15 @@ The road to Emerald Lake, that's Hyalite Creek.
 I cross Middle Creek Dam, an earthen dam that appears to not generate electricity.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040730&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040730&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040730&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040730&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040730&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040730&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040730&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040729&page=1" title="Road Trip to Helena, MT">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040731&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040729&page=1" title="Road Trip to Helena, MT">Prev Day: Road Trip to Helena, MT</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040731&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 </center>

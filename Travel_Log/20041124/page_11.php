@@ -36,8 +36,9 @@ I stay till sunset, and by the time I'm back on I-25 it's dark and the moon is u
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041124&page=10" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041124&page=10" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041124&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041124&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041124&page=3">3</a>
@@ -49,8 +50,9 @@ I stay till sunset, and by the time I'm back on I-25 it's dark and the moon is u
 <a href="index.php?action=DailyEvents&date=20041124&page=9">9</a>
 <a href="index.php?action=DailyEvents&date=20041124&page=10">10</a>
 <b>11</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041123&page=1" title="Paper Trail">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041125&page=1" title="Thanksgiving in the Mile High City">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041123&page=1" title="Paper Trail">Prev Day: Paper Trail</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041125&page=1" title="Thanksgiving in the Mile High City">Next Day: Thanksgiving in the Mile High City</a></span>
 <p>
 </center>

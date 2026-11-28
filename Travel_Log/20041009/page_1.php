@@ -35,12 +35,13 @@ On the edge where the cemetery plot lies, I discover the rear portion of Bill's 
 <p>
 <center>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041009&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041009&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041009&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041009&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041009&page=2" title="Next Page">>>></a></span>
 <p>
-<a href="index.php?action=DailyEvents&date=20041008&page=1" title="Acadia National Park - Day #4">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041010&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041008&page=1" title="Acadia National Park - Day #4">Prev Day: Acadia National Park - Day #4</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041010&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 </center>

@@ -44,13 +44,14 @@ The rest of the day/evening is spent with us getting some dinner and talking mor
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041030&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041030&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041031&page=1">1</a>
 <b>2</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041030&page=1" title="Road Trip to North Carolina">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041101&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041030&page=1" title="Road Trip to North Carolina">Prev Day: Road Trip to North Carolina</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041101&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 <p>
 </center>

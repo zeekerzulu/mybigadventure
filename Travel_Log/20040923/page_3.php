@@ -26,16 +26,17 @@ A single lane bridge.  Moments earlier a large camper was flying down the road i
 After crossing the bridge and driving a short distance I come to this dirt road that'll take me to the trailhead.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040923&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040923&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040923&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040923&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=DailyEvents&date=20040923&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20040923&page=5">5</a>
 <a href="index.php?action=DailyEvents&date=20040923&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040923&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040923&page=4" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040922&page=1" title="The Adirondacks - Day #1">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040924&page=1" title="The Adirondacks - Day #3">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040922&page=1" title="The Adirondacks - Day #1">Prev Day: The Adirondacks - Day #1</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040924&page=1" title="The Adirondacks - Day #3">Next Day: The Adirondacks - Day #3</a></span>
 </center>

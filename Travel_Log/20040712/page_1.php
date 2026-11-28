@@ -35,9 +35,10 @@ After leaving Hopvine Pub I retire to the van and immediately fall into a semi-d
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040711&page=1" title="Fifes Ridge">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040713&page=1" title="Road Trip to the San Juan Island">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040711&page=1" title="Fifes Ridge">Prev Day: Fifes Ridge</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040713&page=1" title="Road Trip to the San Juan Island">Next Day: Road Trip to the San Juan Island</a></span>
 </center>

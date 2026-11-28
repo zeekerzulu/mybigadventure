@@ -45,16 +45,17 @@ Click <a href="index.php?action=Stats&stat=Sites&date=20041029.2&page=31">here</
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041029&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041029&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041029&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041029&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=DailyEvents&date=20041029&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041029&page=4" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041029&page=4" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041028&page=1" title="Washington, D.C. - Day #3">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041030&page=1" title="Road Trip to North Carolina">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041028&page=1" title="Washington, D.C. - Day #3">Prev Day: Washington, D.C. - Day #3</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041030&page=1" title="Road Trip to North Carolina">Next Day: Road Trip to North Carolina</a></span>
 <p>
 </center>

@@ -29,8 +29,9 @@ Christmas trees lit up along the road, a snowy crawl back down I-70, and the McD
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041128&page=7" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041128&page=7" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041128&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041128&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041128&page=3">3</a>
@@ -39,8 +40,9 @@ Christmas trees lit up along the road, a snowy crawl back down I-70, and the McD
 <a href="index.php?action=DailyEvents&date=20041128&page=6">6</a>
 <a href="index.php?action=DailyEvents&date=20041128&page=7">7</a>
 <b>8</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041127&page=1" title="A Very Cold Tour of Vail">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041129&page=1" title="Leadville, a Mining Museum, and a Hotel Room">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041127&page=1" title="A Very Cold Tour of Vail">Prev Day: A Very Cold Tour of Vail</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041129&page=1" title="Leadville, a Mining Museum, and a Hotel Room">Next Day: Leadville, a Mining Museum, and a Hotel Room</a></span>
 <p>
 </center>

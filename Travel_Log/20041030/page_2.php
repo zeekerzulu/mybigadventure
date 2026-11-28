@@ -49,13 +49,14 @@ After an awful lot of driving, numerous spells of almost nodding off to sleep at
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041030&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041030&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041030&page=1">1</a>
 <b>2</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041029&page=1" title="Washington, D.C. - Day #4">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041031&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041029&page=1" title="Washington, D.C. - Day #4">Prev Day: Washington, D.C. - Day #4</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041031&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 <p>
 </center>

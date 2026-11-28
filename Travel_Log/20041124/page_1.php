@@ -34,6 +34,7 @@ And there's the point of the whole day, already in view.  I'm 50 miles out and t
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041124&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041124&page=3">3</a>
@@ -45,9 +46,10 @@ And there's the point of the whole day, already in view.  I'm 50 miles out and t
 <a href="index.php?action=DailyEvents&date=20041124&page=9">9</a>
 <a href="index.php?action=DailyEvents&date=20041124&page=10">10</a>
 <a href="index.php?action=DailyEvents&date=20041124&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041124&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041124&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041123&page=1" title="Paper Trail">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041125&page=1" title="Thanksgiving in the Mile High City">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041123&page=1" title="Paper Trail">Prev Day: Paper Trail</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041125&page=1" title="Thanksgiving in the Mile High City">Next Day: Thanksgiving in the Mile High City</a></span>
 <p>
 </center>

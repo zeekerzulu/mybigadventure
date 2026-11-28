@@ -34,15 +34,16 @@ Click <a href="index.php?action=Stats&stat=Sites&date=20040830&page=9">here</a> 
 After my tour I jump in the van and head for the House on the Rock.  On the way I see farm after farm after farm.  Too many dairy farms to count.  I swear, every other residence is a dairy farm, it's pretty amazing just how dense the concentration of farms are here.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040830&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040830&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040830&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040830&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040830&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20040830&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040830&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040830&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040829&page=1" title="Road Trip to Mauston, WI">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040831&page=1" title="Chicago Blues">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040829&page=1" title="Road Trip to Mauston, WI">Prev Day: Road Trip to Mauston, WI</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040831&page=1" title="Chicago Blues">Next Day: Chicago Blues</a></span>
 </center>

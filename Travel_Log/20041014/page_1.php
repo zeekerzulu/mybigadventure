@@ -42,11 +42,12 @@ Back in the cabin again, I take some shots of Bill's beautiful home.  I wish I o
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041014&page=2">2</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041014&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041014&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041013&page=1" title="New England Charm">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041015&page=1" title="Farewell my Friend">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041013&page=1" title="New England Charm">Prev Day: New England Charm</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041015&page=1" title="Farewell my Friend">Next Day: Farewell my Friend</a></span>
 </center>

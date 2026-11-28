@@ -30,8 +30,9 @@ In Montana it's legal to ride a motorcycle without a helmet, here's some folks r
 I'm not going to show repeat pictures of going up the pass again, especially not from my van's lousy vantage point.  These shots are just on the other side of the pass.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040729&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040729&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040729&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040729&page=3">3</a>
@@ -41,8 +42,8 @@ I'm not going to show repeat pictures of going up the pass again, especially not
 <a href="index.php?action=DailyEvents&date=20040729&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20040729&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20040729&page=9">9</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040729&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040729&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040728&page=1" title="Glacier National Park">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040730&page=1" title="Emerald Lake">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040728&page=1" title="Glacier National Park">Prev Day: Glacier National Park</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040730&page=1" title="Emerald Lake">Next Day: Emerald Lake</a></span>
 </center>

@@ -35,8 +35,9 @@ Back at Paul's we talk for a bit, I look into ad bannering for the website, and 
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041125&page=8" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041125&page=8" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041125&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041125&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041125&page=3">3</a>
@@ -46,8 +47,9 @@ Back at Paul's we talk for a bit, I look into ad bannering for the website, and 
 <a href="index.php?action=DailyEvents&date=20041125&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20041125&page=8">8</a>
 <b>9</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041124&page=1" title="Pikes Peak and the Cliff Dwellings">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041126&page=1" title="Striking Gold in Idaho Springs">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041124&page=1" title="Pikes Peak and the Cliff Dwellings">Prev Day: Pikes Peak and the Cliff Dwellings</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041126&page=1" title="Striking Gold in Idaho Springs">Next Day: Striking Gold in Idaho Springs</a></span>
 <p>
 </center>

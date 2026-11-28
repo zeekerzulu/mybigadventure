@@ -40,18 +40,19 @@ Turning my attention to the front of the bike, I need to replace the front brake
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041105&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041105&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041105&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041105&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=DailyEvents&date=20041105&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20041105&page=5">5</a>
 <a href="index.php?action=DailyEvents&date=20041105&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041105&page=4" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041105&page=4" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041104&page=1" title="Road Trip to Kentucky">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041106&page=1" title="Touring Mammoth Cave">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041104&page=1" title="Road Trip to Kentucky">Prev Day: Road Trip to Kentucky</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041106&page=1" title="Touring Mammoth Cave">Next Day: Touring Mammoth Cave</a></span>
 <p>
 </center>

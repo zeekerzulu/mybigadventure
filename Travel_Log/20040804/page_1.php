@@ -29,6 +29,7 @@ Jumping onto I-90 I am immediately surprised by the passing scenery, it wasn't h
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040804&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040804&page=3">3</a>
@@ -43,8 +44,8 @@ Jumping onto I-90 I am immediately surprised by the passing scenery, it wasn't h
 <a href="index.php?action=DailyEvents&date=20040804&page=12">12</a>
 <a href="index.php?action=DailyEvents&date=20040804&page=13">13</a>
 <a href="index.php?action=DailyEvents&date=20040804&page=14">14</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040804&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040804&page=2" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040803&page=1" title="Official Website Launch">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040805&page=1" title="Yellowstone - Day #1">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040803&page=1" title="Official Website Launch">Prev Day: Official Website Launch</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040805&page=1" title="Yellowstone - Day #1">Next Day: Yellowstone - Day #1</a></span>
 </center>

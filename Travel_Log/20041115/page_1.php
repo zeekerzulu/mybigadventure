@@ -44,12 +44,14 @@ Wow!  It's getting foggier, I can't see the top of the taller buildings.  After 
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041115&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041115&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041115&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041115&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041114&page=1" title="Space Center Houston Tour">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041116&page=1" title="Visiting Carlsbad Caverns">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041114&page=1" title="Space Center Houston Tour">Prev Day: Space Center Houston Tour</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041116&page=1" title="Visiting Carlsbad Caverns">Next Day: Visiting Carlsbad Caverns</a></span>
 <p>
 </center>

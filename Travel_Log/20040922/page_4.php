@@ -32,8 +32,9 @@ Just outside of Tupper Lake I notice this large mental institution.
 The road between Tupper Lake and Saranac Lake.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040922&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040922&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040922&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040922&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040922&page=3">3</a>
@@ -44,8 +45,8 @@ The road between Tupper Lake and Saranac Lake.
 <a href="index.php?action=DailyEvents&date=20040922&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20040922&page=9">9</a>
 <a href="index.php?action=DailyEvents&date=20040922&page=10">10</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040922&page=5" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040922&page=5" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040921&page=1" title="Road Trip to the Adirondacks">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040923&page=1" title="The Adirondacks - Day # 2">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040921&page=1" title="Road Trip to the Adirondacks">Prev Day: Road Trip to the Adirondacks</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040923&page=1" title="The Adirondacks - Day # 2">Next Day: The Adirondacks - Day # 2</a></span>
 </center>

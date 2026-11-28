@@ -27,13 +27,14 @@ My drive out of Chicago is during rush hour so it takes me at least an hour to g
 Sears Tower.  It used to be the tallest building in the world.  I've been to Chicago before and visited its observation floor, it's pretty amazing how far one can see.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040831&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040831&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040831&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040831&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040831&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040831&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040830&page=1" title="Carr Valley Cheese & House on the Rock">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040901&page=1" title="Indiana Dunes National Park">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040830&page=1" title="Carr Valley Cheese & House on the Rock">Prev Day: Carr Valley Cheese & House on the Rock</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040901&page=1" title="Indiana Dunes National Park">Next Day: Indiana Dunes National Park</a></span>
 </center>

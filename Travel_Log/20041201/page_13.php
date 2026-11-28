@@ -29,8 +29,9 @@ Dusk, fins and towers, the last light on the rock.  I'm going to like it here.
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041201&page=12" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041201&page=12" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041201&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041201&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041201&page=3">3</a>
@@ -46,9 +47,10 @@ Dusk, fins and towers, the last light on the rock.  I'm going to like it here.
 <b>13</b>
 <a href="index.php?action=DailyEvents&date=20041201&page=14">14</a>
 <a href="index.php?action=DailyEvents&date=20041201&page=15">15</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041201&page=14" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041201&page=14" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041130&page=1" title="Snowshoeing the Rim of Black Canyon">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041202&page=1" title="[Dec 2 heading]">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041130&page=1" title="Snowshoeing the Rim of Black Canyon">Prev Day: Snowshoeing the Rim of Black Canyon</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041202&page=1" title="[Dec 2 heading]">Next Day</a></span>
 <p>
 </center>

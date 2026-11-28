@@ -29,12 +29,13 @@ This is the first night of my trip that I have to deal with bugs.  Somehow a mil
 Tomorrow is going to be a fun bike riding day.  I'm slated to ride a really nasty mountain bike trail.  I'll probably be pushing my bike up a lot of hills tomorrow but as they say, no pain, no gain.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040725&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040725&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040725&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040725&page=2">2</a>
+</span>
 <b>3</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040724&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040726&page=1" title="Gold Hill North">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040724&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040726&page=1" title="Gold Hill North">Next Day: Gold Hill North</a></span>
 </center>

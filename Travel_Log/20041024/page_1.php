@@ -36,11 +36,13 @@ Under way again after paying my toll, in the distance I spy an enormous bridge.
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041024&page=2">2</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041024&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041024&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041023&page=1" title="Sightseeing in Historical Plymouth">Prev Day</a>  |
-<a href="index.php?action=DailyEvents&date=20041025&page=1" title="Washington, D.C. - Day #1">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041023&page=1" title="Sightseeing in Historical Plymouth">Prev Day: Sightseeing in Historical Plymouth</a></span>  |
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041025&page=1" title="Washington, D.C. - Day #1">Next Day: Washington, D.C. - Day #1</a></span>
 </center>

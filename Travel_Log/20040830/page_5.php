@@ -10,14 +10,15 @@ So I remain in the driver's seat and wait.  After a while, nothing bad happens, 
 After more driving around I finally settle for parking out in the open in the back of a supermarket.  Feeling rather exposed, I don't sleep very well but at least I don't have to worry about a concerned resident ratting me out.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040830&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040830&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040830&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040830&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040830&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040830&page=4">4</a>
+</span>
 <b>5</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040829&page=1" title="Road Trip to Mauston, WI">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040831&page=1" title="Chicago Blues">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040829&page=1" title="Road Trip to Mauston, WI">Prev Day: Road Trip to Mauston, WI</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040831&page=1" title="Chicago Blues">Next Day: Chicago Blues</a></span>
 </center>

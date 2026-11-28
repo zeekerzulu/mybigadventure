@@ -25,11 +25,12 @@ Dinner time has arrived so I get a large ham sub and eat it whilst driving.  I'm
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040727&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040727&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040727&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040727&page=2" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040726&page=1" title="Gold Hill North">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040728&page=1" title="Glacier National Park">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040726&page=1" title="Gold Hill North">Prev Day: Gold Hill North</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040728&page=1" title="Glacier National Park">Next Day: Glacier National Park</a></span>
 </center>

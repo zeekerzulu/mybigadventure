@@ -33,13 +33,14 @@ After a night of uneventful driving, I arrive just outside of Pigeon Forge a lit
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041106&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041106&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041106&page=1">1</a>
 <b>2</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041105&page=1" title="Chillin in Glasgow, KY">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041107&page=1" title="Adventure in the Smokies">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041105&page=1" title="Chillin in Glasgow, KY">Prev Day: Chillin in Glasgow, KY</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041107&page=1" title="Adventure in the Smokies">Next Day: Adventure in the Smokies</a></span>
 <p>
 </center>

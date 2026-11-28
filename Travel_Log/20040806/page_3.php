@@ -25,8 +25,9 @@ Female elk on Gibbon River.  They're running away from a number of photo crazies
 Distant geyser?  Or is it a someone's car radiator overheating.  On hot days you probably can't tell the difference when viewed from a distance.  However, it turns out to be the real deal.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040806&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040806&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040806&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040806&page=2">2</a>
 <b>3</b>
@@ -35,8 +36,9 @@ Distant geyser?  Or is it a someone's car radiator overheating.  On hot days you
 <a href="index.php?action=DailyEvents&date=20040806&page=6">6</a>
 <a href="index.php?action=DailyEvents&date=20040806&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20040806&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040806&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040806&page=4" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040805&page=1" title="Yellowstone - Day #1">Prev Day</a>  |
-<a href="index.php?action=DailyEvents&date=20040807&page=1" title="Yellowstone - Day #3">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040805&page=1" title="Yellowstone - Day #1">Prev Day: Yellowstone - Day #1</a></span>  |
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040807&page=1" title="Yellowstone - Day #3">Next Day: Yellowstone - Day #3</a></span>
 </center>

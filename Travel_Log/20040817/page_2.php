@@ -48,14 +48,15 @@ Passing through Sheridan, WY.  I drive around sniffing for an Internet connectio
 After a little driving I pull over and eat my dinner with a view.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040817&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040817&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040817&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040817&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040817&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040817&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040817&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040816&page=1" title="Wild West Rodeo">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040818&page=1" title="Devils Tower">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040816&page=1" title="Wild West Rodeo">Prev Day: Wild West Rodeo</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040818&page=1" title="Devils Tower">Next Day: Devils Tower</a></span>
 </center>

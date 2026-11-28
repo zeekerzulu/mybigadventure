@@ -24,14 +24,15 @@ For the next few days I'll be visiting <a href="javascript:myPopup2('http://www.
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041005&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041005&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041005&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20041005&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041005&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041005&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041004&page=1" title="Ben & Jerry's Ice Cream Adventure">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041006&page=1" title="Adacia National Park - Day #2">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041004&page=1" title="Ben & Jerry's Ice Cream Adventure">Prev Day: Ben & Jerry's Ice Cream Adventure</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041006&page=1" title="Adacia National Park - Day #2">Next Day: Adacia National Park - Day #2</a></span>
 </center>

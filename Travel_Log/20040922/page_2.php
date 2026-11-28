@@ -24,8 +24,9 @@ I leave the campground and headed towards Lake Placid.  Cranberry Lake Campgroun
 Soon into my drive and much to my surprise, I get hit by a ton of colored bricks.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040922&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040922&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040922&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040922&page=3">3</a>
@@ -36,9 +37,9 @@ Soon into my drive and much to my surprise, I get hit by a ton of colored bricks
 <a href="index.php?action=DailyEvents&date=20040922&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20040922&page=9">9</a>
 <a href="index.php?action=DailyEvents&date=20040922&page=10">10</a>
+</span>
 
 &nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040922&page=3" title="Next Page">>>></a><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040921&page=1" title="Road Trip to the Adirondacks">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040923&page=1" title="The Adirondacks - Day # 2">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040921&page=1" title="Road Trip to the Adirondacks">Prev Day: Road Trip to the Adirondacks</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040923&page=1" title="The Adirondacks - Day # 2">Next Day: The Adirondacks - Day # 2</a></span>
 </center>

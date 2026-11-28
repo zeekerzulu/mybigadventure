@@ -32,12 +32,13 @@ Absent-mindedly I snap some shots of the reflection.  I typically operate on the
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041013&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041013&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041013&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041013&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041012&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041014&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041012&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041014&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 </center>

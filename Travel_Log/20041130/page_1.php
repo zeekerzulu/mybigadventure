@@ -36,6 +36,7 @@ Highway 50 east out of Montrose, flat farm country with snow on it, and the moun
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041130&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041130&page=3">3</a>
@@ -50,9 +51,10 @@ Highway 50 east out of Montrose, flat farm country with snow on it, and the moun
 <a href="index.php?action=DailyEvents&date=20041130&page=12">12</a>
 <a href="index.php?action=DailyEvents&date=20041130&page=13">13</a>
 <a href="index.php?action=DailyEvents&date=20041130&page=14">14</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041130&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041130&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041129&page=1" title="Leadville, a Mining Museum, and a Hotel Room">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041201&page=1" title="The Long Way Around to Moab">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041129&page=1" title="Leadville, a Mining Museum, and a Hotel Room">Prev Day: Leadville, a Mining Museum, and a Hotel Room</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041201&page=1" title="The Long Way Around to Moab">Next Day: The Long Way Around to Moab</a></span>
 <p>
 </center>

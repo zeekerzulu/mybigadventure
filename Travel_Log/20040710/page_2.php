@@ -32,15 +32,16 @@ Here are two nice views from atop the dog-leg road, just prior to descending to 
 <p>
 <hr>
 <center>
-<a href="index.php?action=DailyEvents&date=20040710&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040710&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040710&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040710&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040710&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040710&page=3" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040710&page=3" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040709&page=1" title="Lewis River Trail">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040711&page=1" title="Fifes Ridge">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040709&page=1" title="Lewis River Trail">Prev Day: Lewis River Trail</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040711&page=1" title="Fifes Ridge">Next Day: Fifes Ridge</a></span>
 </center>

@@ -36,11 +36,13 @@ Okay, back to my digital photo, time to print it out.  After a little tomfoolery
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041031&page=2">2</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041031&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041031&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041030&page=1" title="Road Trip to North Carolina">Prev Day</a>  |
-<a href="index.php?action=DailyEvents&date=20041101&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041030&page=1" title="Road Trip to North Carolina">Prev Day: Road Trip to North Carolina</a></span>  |
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041101&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 </center>

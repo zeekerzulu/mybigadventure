@@ -25,12 +25,13 @@ Cool, I just crossed the Missouri River, the same river Lewis & Clark explored m
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040730&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040730&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040730&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040730&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040730&page=2" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040729&page=1" title="Road Trip to Helena, MT">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040731&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040729&page=1" title="Road Trip to Helena, MT">Prev Day: Road Trip to Helena, MT</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040731&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 </center>

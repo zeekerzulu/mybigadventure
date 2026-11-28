@@ -41,12 +41,13 @@ Hey, I've lost Bill again.  Oh, there he is, slaving away in the home office!  H
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041014&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041014&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041014&page=1">1</a>
 <b>2</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041013&page=1" title="New England Charm">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041015&page=1" title="Farewell my Friend">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041013&page=1" title="New England Charm">Prev Day: New England Charm</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041015&page=1" title="Farewell my Friend">Next Day: Farewell my Friend</a></span>
 </center>

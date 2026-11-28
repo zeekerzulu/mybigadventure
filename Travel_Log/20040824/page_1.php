@@ -22,10 +22,11 @@ Here's another geological feature we encounter on the tour.  These interesting r
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040824&page=2">2</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040824&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040824&page=2" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040823&page=1" title="The Badlands - Day #2">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040825&page=1" title="Road Trip to Minneapolis, MN">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040823&page=1" title="The Badlands - Day #2">Prev Day: The Badlands - Day #2</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040825&page=1" title="Road Trip to Minneapolis, MN">Next Day: Road Trip to Minneapolis, MN</a></span>
 </center>

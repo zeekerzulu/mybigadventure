@@ -19,11 +19,12 @@ After I get my Internet fix, I find a suitable spot to park the van for my overn
 <hr>
 <a href="index.php?action=DailyEvents&date=20040711&page=1" title="Next Page"><<<</a>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040711&page=1">1</a>
 <b>2</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040710&page=1" title="Road Trip to Fifes Ridge">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040712&page=1" title="Downtown Seattle">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040710&page=1" title="Road Trip to Fifes Ridge">Prev Day: Road Trip to Fifes Ridge</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040712&page=1" title="Downtown Seattle">Next Day: Downtown Seattle</a></span>
 <p>
 </center>

@@ -18,13 +18,14 @@ After the sun goes down I find myself in decision making mode, where to bed down
 Tomorrow I have plans to tour Devils Tower National Monument then head into South Dakota.  I plan to spend a little time in Rapid City, SD to catch-up on my travel writing and to find an Internet connection to reconnect with the world-at-large.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040817&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040817&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040817&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040817&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040817&page=3">3</a>
+</span>
 <b>4</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040816&page=1" title="Wild West Rodeo">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040818&page=1" title="Devils Tower">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040816&page=1" title="Wild West Rodeo">Prev Day: Wild West Rodeo</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040818&page=1" title="Devils Tower">Next Day: Devils Tower</a></span>
 </center>

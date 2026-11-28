@@ -28,15 +28,16 @@ Upon closer inspection and some preliminary sneaker excavating I determine that 
 After removing the lid the leader of the worms inspects my find and whole-heartedly agrees with my selection, the dirt pile is a perfect fit.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20041001&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041001&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041001&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041001&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041001&page=3">3</a>
 <b>4</b>
 <a href="index.php?action=DailyEvents&date=20041001&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041001&page=5" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041001&page=5" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040930&page=1" title="Day of Travel Writing">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041002&page=1" title="Day of Travel Writing">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040930&page=1" title="Day of Travel Writing">Prev Day: Day of Travel Writing</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041002&page=1" title="Day of Travel Writing">Next Day: Day of Travel Writing</a></span>
 </center>

@@ -25,14 +25,16 @@ Somewhere around 7,400 feet, and the sun says go.  Down the mountain in the dark
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041122&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041122&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041122&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041122&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041122&page=3">3</a>
 <b>4</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041121&page=1" title="A Day of Rest">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041123&page=1" title="Paper Trail">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041121&page=1" title="A Day of Rest">Prev Day: A Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041123&page=1" title="Paper Trail">Next Day: Paper Trail</a></span>
 <p>
 </center>

@@ -22,16 +22,17 @@ I turn left and proceed down the dirt road to Marcy Dam.
 I drive until I reach this area where folks have parked on the side of the dirt road.  It seems to be a dead-end.  However, the GPS software tells me there's more road I can drive on.  This is strange.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040923&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040923&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040923&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040923&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040923&page=3">3</a>
 <b>4</b>
 <a href="index.php?action=DailyEvents&date=20040923&page=5">5</a>
 <a href="index.php?action=DailyEvents&date=20040923&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040923&page=5" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040923&page=5" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040922&page=1" title="The Adirondacks - Day #1">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040924&page=1" title="The Adirondacks - Day #3">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040922&page=1" title="The Adirondacks - Day #1">Prev Day: The Adirondacks - Day #1</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040924&page=1" title="The Adirondacks - Day #3">Next Day: The Adirondacks - Day #3</a></span>
 </center>

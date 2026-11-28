@@ -27,8 +27,9 @@ Isn't it just lovely?
 An adult duck and her mostly grown ducklings pass by on their evening forage.  I'm surprised at just how close they approach me.  I think they're used to people and are probably hoping I'll throw them a scrap or two of bread.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040921&page=9" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040921&page=9" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040921&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040921&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040921&page=3">3</a>
@@ -40,8 +41,8 @@ An adult duck and her mostly grown ducklings pass by on their evening forage.  I
 <a href="index.php?action=DailyEvents&date=20040921&page=9">9</a>
 <b>10</b>
 <a href="index.php?action=DailyEvents&date=20040921&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040921&page=11" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040921&page=11" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040920&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040922&page=1" title="The Adirondacks - Day #1">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040920&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040922&page=1" title="The Adirondacks - Day #1">Next Day: The Adirondacks - Day #1</a></span>
 </center>

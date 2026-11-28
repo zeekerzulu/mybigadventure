@@ -33,14 +33,15 @@ And to my great pleasure, all the pictures I have ever seem of the Badlands fina
 I park the van then make preparations for my bike ride.  While preparing, from out of nowhere, a park ranger pulls up in her truck, gets out, then tells me I can only ride on the dirt road.  "Hey!" I think, "Nice to meet you too!"  Cripes.  I tell her that's my intention but for some reason she thinks I'm not telling the truth.  She then tells me she's warning me first because she doesn't want to write me a ticket.  Geeze, she must be having a bad day?  Hopefully her next mission isn't to find some poor, innocent prairie dog to kick around.  Perhaps she is upset because she's on her way to manditory public etiquette training as punishment for not being nice to the park's visitors?
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040822&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040822&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040822&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040822&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=DailyEvents&date=20040822&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040822&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040822&page=4" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040821&page=1" title="Mt Rushmore & Jewel Cave">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040823&page=1" title="The Badlands - Day #2">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040821&page=1" title="Mt Rushmore & Jewel Cave">Prev Day: Mt Rushmore & Jewel Cave</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040823&page=1" title="The Badlands - Day #2">Next Day: The Badlands - Day #2</a></span>
 </center>

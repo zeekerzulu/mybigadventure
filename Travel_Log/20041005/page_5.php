@@ -39,15 +39,16 @@ Tomorrow is a biking day.  I think I'll take my road bike for a big spin around 
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041005&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041005&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041005&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041005&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041005&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041005&page=4">4</a>
 <b>5</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041004&page=1" title="Ben & Jerry's Ice Cream Adventure">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041006&page=1" title="Adacia National Park - Day #2">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041004&page=1" title="Ben & Jerry's Ice Cream Adventure">Prev Day: Ben & Jerry's Ice Cream Adventure</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041006&page=1" title="Adacia National Park - Day #2">Next Day: Adacia National Park - Day #2</a></span>
 </center>

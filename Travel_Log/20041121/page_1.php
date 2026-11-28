@@ -49,9 +49,11 @@ After saying goodbye to Paul's folks, the day slowly winds down.  We have dinner
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041120&page=1" title="Hanging With Paul">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041122&page=1" title="Touring Beer Country">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041120&page=1" title="Hanging With Paul">Prev Day: Hanging With Paul</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041122&page=1" title="Touring Beer Country">Next Day: Touring Beer Country</a></span>
 <p>
 </center>

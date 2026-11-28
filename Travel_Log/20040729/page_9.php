@@ -24,8 +24,9 @@ Yay I've arrived.  This is the capital building (I think).  I drive around a lit
 Tomorrow will be a day of driving and mountain bike riding.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040729&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040729&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040729&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040729&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040729&page=3">3</a>
@@ -34,8 +35,8 @@ Tomorrow will be a day of driving and mountain bike riding.
 <a href="index.php?action=DailyEvents&date=20040729&page=6">6</a>
 <a href="index.php?action=DailyEvents&date=20040729&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20040729&page=8">8</a>
+</span>
 <b>9</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040728&page=1" title="Glacier National Park">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040730&page=1" title="Emerald Lake">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040728&page=1" title="Glacier National Park">Prev Day: Glacier National Park</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040730&page=1" title="Emerald Lake">Next Day: Emerald Lake</a></span>
 </center>

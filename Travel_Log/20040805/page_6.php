@@ -26,8 +26,9 @@ I really hope the Forest Service has learned something from this catastrophic fi
 A forest is like a steam kettle.  It's naturally designed to let off steam when pressure builds up to a certain point.  If you forego the kettle's pressure relief valve, pressure is going to build to the point where the kettle is going to blow.  And when it blows the kettle is destroyed.  Fortunately this analogy isn't 100% accurate.  The forest has the capacity to heal itself, it is always looking for entropy, its natural balance.  Man need not mess with it.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040805&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040805&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040805&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040805&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040805&page=3">3</a>
@@ -37,8 +38,8 @@ A forest is like a steam kettle.  It's naturally designed to let off steam when 
 <a href="index.php?action=DailyEvents&date=20040805&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20040805&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20040805&page=9">9</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040805&page=7" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040805&page=7" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040804&page=1" title="Road Trip to Yellowstone">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040806&page=1" title="Yellowstone - Day #2">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040804&page=1" title="Road Trip to Yellowstone">Prev Day: Road Trip to Yellowstone</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040806&page=1" title="Yellowstone - Day #2">Next Day: Yellowstone - Day #2</a></span>
 </center>

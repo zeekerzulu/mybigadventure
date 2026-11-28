@@ -34,8 +34,9 @@ The menu is appealing, especially the pictures.  I may first eat the pictures, I
 I decide to go with the turkey dinner.  I'm shocked by the amount of food they load onto my plate.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040807&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040807&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040807&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040807&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040807&page=3">3</a>
@@ -44,8 +45,8 @@ I decide to go with the turkey dinner.  I'm shocked by the amount of food they l
 <b>6</b>
 <a href="index.php?action=DailyEvents&date=20040807&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20040807&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040807&page=7" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040807&page=7" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040806&page=1" title="Yellowstone - Day #2">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040808&page=1" title="Jackson, WY">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040806&page=1" title="Yellowstone - Day #2">Prev Day: Yellowstone - Day #2</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040808&page=1" title="Jackson, WY">Next Day: Jackson, WY</a></span>
 </center>

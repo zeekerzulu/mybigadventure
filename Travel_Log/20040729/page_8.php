@@ -33,8 +33,9 @@ A field of straw tater tots.  They grow their tater tots real big in Montana.
 As I get closer to Choteau, MT, signs start popping up announcing the Old Trail Museum, which to my pleasure happens to be a dinosaur museum.  I've always been fascinated by dinosaurs so I feel obliged to swing in and take a looksee.  Upon arrival I'm pleased to see they have plastic replicas lurking around outside, adding to its already heightened appeal. But when I try to enter the building I get spanked, they closed at 6pm and I'm late.  Too bad, I'm kinda bummed.  Looking at my travel book I learn that Bozeman, MT has its own dinosaur museum, so maybe when I pass through there I'll check it out.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040729&page=7" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040729&page=7" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040729&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040729&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040729&page=3">3</a>
@@ -44,8 +45,8 @@ As I get closer to Choteau, MT, signs start popping up announcing the Old Trail 
 <a href="index.php?action=DailyEvents&date=20040729&page=7">7</a>
 <b>8</b>
 <a href="index.php?action=DailyEvents&date=20040729&page=9">9</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040729&page=9" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040729&page=9" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040728&page=1" title="Glacier National Park">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040730&page=1" title="Emerald Lake">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040728&page=1" title="Glacier National Park">Prev Day: Glacier National Park</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040730&page=1" title="Emerald Lake">Next Day: Emerald Lake</a></span>
 </center>

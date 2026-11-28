@@ -27,8 +27,9 @@ Click <a href="index.php?action=Stats&stat=Mishaps&date=20040922&page=11">here</
 After helping the butterfly then hopping back into the van with high hopes for its recovery, I continue my drive to Lake Placid.  I pass through some road construction along the way.  The highway I'm driving is really well maintained.  I notice NY State is really generous with the width of the shoulder which makes me wonder if the road is a worthwhile biking option during my stay in the park.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040922&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040922&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040922&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040922&page=2">2</a>
 <b>3</b>
@@ -39,8 +40,8 @@ After helping the butterfly then hopping back into the van with high hopes for i
 <a href="index.php?action=DailyEvents&date=20040922&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20040922&page=9">9</a>
 <a href="index.php?action=DailyEvents&date=20040922&page=10">10</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040922&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040922&page=4" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040921&page=1" title="Road Trip to the Adirondacks">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040923&page=1" title="The Adirondacks - Day # 2">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040921&page=1" title="Road Trip to the Adirondacks">Prev Day: Road Trip to the Adirondacks</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040923&page=1" title="The Adirondacks - Day # 2">Next Day: The Adirondacks - Day # 2</a></span>
 </center>

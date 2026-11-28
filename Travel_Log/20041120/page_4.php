@@ -47,17 +47,19 @@ Den and kitchen, both feel cramped.
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041120&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041120&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041120&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041120&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041120&page=3">3</a>
 <b>4</b>
 <a href="index.php?action=DailyEvents&date=20041120&page=5">5</a>
 <a href="index.php?action=DailyEvents&date=20041120&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041120&page=5" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041120&page=5" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041119&page=1" title="Birthday in Taos">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041121&page=1" title="A Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041119&page=1" title="Birthday in Taos">Prev Day: Birthday in Taos</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041121&page=1" title="A Day of Rest">Next Day: A Day of Rest</a></span>
 <p>
 </center>

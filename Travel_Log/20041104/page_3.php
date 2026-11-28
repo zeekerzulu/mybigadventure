@@ -37,14 +37,15 @@ Wearily I finally arrive in Glasgow, KY where I quickly spy a Walmart on the mai
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041104&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041104&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041104&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041104&page=2">2</a>
 <b>3</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041103&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041105&page=1" title="Chillin in Glasgow, KY">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041103&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041105&page=1" title="Chillin in Glasgow, KY">Next Day: Chillin in Glasgow, KY</a></span>
 <p>
 </center>

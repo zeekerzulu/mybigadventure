@@ -21,12 +21,13 @@ I fire up the camping stove and cook up a big ole batch of oatmeal.  I just love
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040924&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040924&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040924&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040924&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040924&page=2" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040923&page=1" title="The Adirondacks - Day #2">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040925&page=1" title="The Adirondacks - Day #4">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040923&page=1" title="The Adirondacks - Day #2">Prev Day: The Adirondacks - Day #2</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040925&page=1" title="The Adirondacks - Day #4">Next Day: The Adirondacks - Day #4</a></span>
 </center>

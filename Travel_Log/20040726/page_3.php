@@ -32,12 +32,13 @@ It is a nice, balmy evening so after my great meal I walk around the main drag f
 A road trip is on my docket for tomorrow, going to Montana, gonna get me some Big Sky!
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040726&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040726&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040726&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040726&page=2">2</a>
+</span>
 <b>3</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040725&page=1" title="Road Trip to Sandpoint, ID">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040727&page=1" title="Road Trip to Kalispell, MT">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040725&page=1" title="Road Trip to Sandpoint, ID">Prev Day: Road Trip to Sandpoint, ID</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040727&page=1" title="Road Trip to Kalispell, MT">Next Day: Road Trip to Kalispell, MT</a></span>
 </center>

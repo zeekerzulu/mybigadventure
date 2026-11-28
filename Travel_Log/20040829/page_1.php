@@ -25,10 +25,11 @@ After I finish touring the mall I hop in the van and head due east to Wisconsin.
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040829&page=2">2</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040829&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040829&page=2" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040828&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040830&page=1" title="Carr Valley Cheese & House on the Rock">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040828&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040830&page=1" title="Carr Valley Cheese & House on the Rock">Next Day: Carr Valley Cheese & House on the Rock</a></span>
 </center>

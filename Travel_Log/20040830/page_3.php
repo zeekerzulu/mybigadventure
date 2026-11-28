@@ -32,15 +32,16 @@ A couple of local residents enjoying a little swing action in their front yard. 
 Farmland is all around me as I pass through the area.  Some of the corn fields are planted in curious patterns.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040830&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040830&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040830&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040830&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=DailyEvents&date=20040830&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20040830&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040830&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040830&page=4" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040829&page=1" title="Road Trip to Mauston, WI">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040831&page=1" title="Chicago Blues">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040829&page=1" title="Road Trip to Mauston, WI">Prev Day: Road Trip to Mauston, WI</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040831&page=1" title="Chicago Blues">Next Day: Chicago Blues</a></span>
 </center>

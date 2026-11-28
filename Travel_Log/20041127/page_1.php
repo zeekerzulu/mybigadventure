@@ -30,6 +30,7 @@ Hey, I know what'll fix this: shopping.  Yes, me.  Goggles, a face mask, new boo
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041127&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041127&page=3">3</a>
@@ -39,9 +40,10 @@ Hey, I know what'll fix this: shopping.  Yes, me.  Goggles, a face mask, new boo
 <a href="index.php?action=DailyEvents&date=20041127&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20041127&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20041127&page=9">9</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041127&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041127&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041126&page=1" title="Striking Gold in Idaho Springs">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041128&page=1" title="Four Runs on Vail Mountain">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041126&page=1" title="Striking Gold in Idaho Springs">Prev Day: Striking Gold in Idaho Springs</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041128&page=1" title="Four Runs on Vail Mountain">Next Day: Four Runs on Vail Mountain</a></span>
 <p>
 </center>

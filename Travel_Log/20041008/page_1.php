@@ -49,6 +49,7 @@ Today I find myself all hopped up for a bit of driving.  The drive today will ta
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041008&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041008&page=3">3</a>
@@ -60,9 +61,9 @@ Today I find myself all hopped up for a bit of driving.  The drive today will ta
 <a href="index.php?action=DailyEvents&date=20041008&page=9">9</a>
 <a href="index.php?action=DailyEvents&date=20041008&page=10">10</a>
 <a href="index.php?action=DailyEvents&date=20041008&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041008&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041008&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041007&page=1" title="Acadia National Park - Day #3">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041009&page=1" title="Hiking Mount Chocoura">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041007&page=1" title="Acadia National Park - Day #3">Prev Day: Acadia National Park - Day #3</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041009&page=1" title="Hiking Mount Chocoura">Next Day: Hiking Mount Chocoura</a></span>
 </center>

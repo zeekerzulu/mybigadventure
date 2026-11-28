@@ -27,15 +27,16 @@ And to my delight I encounter a herd of buffalo that are grazing and pretty much
 I pass her and all the cars to a front row position for some really good picture taking.  I just open the driver side door and stand in the doorway.  If they come after me all I have to do was duck back inside the van.  After taking a few shots, the biker comes up along side my van and we start chatting.  Yes, she is indeed very weary of the buffalo, smart woman me thinks.  She's on her way to the same bike ride I'm going to.  I offer her a ride and after determining I not a crazy, she agrees.  I put her bike in the van and off to the biking trail we go.  She tells me her name is <a href="index.php?action=Stats&stat=People&date=20040814&page=12">Lindsay</a>.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040814&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040814&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040814&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040814&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040814&page=3">3</a>
 <b>4</b>
 <a href="index.php?action=DailyEvents&date=20040814&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040814&page=5" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040814&page=5" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040813&page=1" title="Travel Writing Day">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040815&page=1" title="The Grand Tetons">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040813&page=1" title="Travel Writing Day">Prev Day: Travel Writing Day</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040815&page=1" title="The Grand Tetons">Next Day: The Grand Tetons</a></span>
 </center>

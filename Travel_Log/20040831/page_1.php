@@ -31,11 +31,12 @@ All three tracks are really busy with train traffic.  A train goes by every 20 m
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040831&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040831&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040831&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040831&page=2" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040830&page=1" title="Carr Valley Cheese & House on the Rock">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040901&page=1" title="Indiana Dunes National Park">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040830&page=1" title="Carr Valley Cheese & House on the Rock">Prev Day: Carr Valley Cheese & House on the Rock</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040901&page=1" title="Indiana Dunes National Park">Next Day: Indiana Dunes National Park</a></span>
 </center>

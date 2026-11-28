@@ -29,15 +29,16 @@ After dinner I do a little travel writing before turning into bed.  Tomorrow I t
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041107&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041107&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041107&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041107&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041107&page=3">3</a>
 <b>4</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041106&page=1" title="Touring Mammoth Cave">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041108&page=1" title="Roosting in Pigeon Forge, TN">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041106&page=1" title="Touring Mammoth Cave">Prev Day: Touring Mammoth Cave</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041108&page=1" title="Roosting in Pigeon Forge, TN">Next Day: Roosting in Pigeon Forge, TN</a></span>
 <p>
 </center>

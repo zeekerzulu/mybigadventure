@@ -38,12 +38,13 @@ Click <a href="index.php?action=Stats&stat=Parks&date=20040711&page=1">here</a> 
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040711&page=2">2</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040711&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040711&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040710&page=1" title="Road Trip to Fifes Ridge">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040712&page=1" title="Downtown Seattle">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040710&page=1" title="Road Trip to Fifes Ridge">Prev Day: Road Trip to Fifes Ridge</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040712&page=1" title="Downtown Seattle">Next Day: Downtown Seattle</a></span>
 <p>
 </center>

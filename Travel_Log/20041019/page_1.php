@@ -26,14 +26,15 @@ So, I take my sister's advice to heart, I'll give my trip another week.  The fun
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041019&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041019&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041019&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20041019&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041019&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041019&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041018&page=1" title="Another Day at the Coast">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041020&page=1" title="A Whirlwind Day in Boston">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041018&page=1" title="Another Day at the Coast">Prev Day: Another Day at the Coast</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041020&page=1" title="A Whirlwind Day in Boston">Next Day: A Whirlwind Day in Boston</a></span>
 </center>

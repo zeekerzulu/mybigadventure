@@ -27,8 +27,9 @@ The sign for Norris Campground soon comes into view
 The campground doesn't have a host, it is a first-come-first-served campground.  I talk with a park ranger stationed there.  She tells me of the 3 available loops, loop A is the best.  Unfortunately it has filled.  She says the remaining open sites are going fast so I need hurry if I want one.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040805&page=7" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040805&page=7" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040805&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040805&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040805&page=3">3</a>
@@ -38,8 +39,8 @@ The campground doesn't have a host, it is a first-come-first-served campground. 
 <a href="index.php?action=DailyEvents&date=20040805&page=7">7</a>
 <b>8</b>
 <a href="index.php?action=DailyEvents&date=20040805&page=9">9</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040805&page=9" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040805&page=9" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040804&page=1" title="Road Trip to Yellowstone">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040806&page=1" title="Yellowstone - Day #2">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040804&page=1" title="Road Trip to Yellowstone">Prev Day: Road Trip to Yellowstone</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040806&page=1" title="Yellowstone - Day #2">Next Day: Yellowstone - Day #2</a></span>
 </center>

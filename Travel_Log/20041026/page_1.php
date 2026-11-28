@@ -18,9 +18,11 @@ After spending an enjoyable dinner with Rebecca, we part company, and I make my 
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041025&page=1" title="Washington, D.C. - Day #1">Prev Day</a>  |
-<a href="index.php?action=DailyEvents&date=20041027&page=1" title="Washington, D.C. - Day #2">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041025&page=1" title="Washington, D.C. - Day #1">Prev Day: Washington, D.C. - Day #1</a></span>  |
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041027&page=1" title="Washington, D.C. - Day #2">Next Day: Washington, D.C. - Day #2</a></span>
 </center>

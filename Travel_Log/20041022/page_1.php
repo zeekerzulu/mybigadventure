@@ -33,11 +33,12 @@ Evening arrives and it's time to cook my dinner.  Oh boy!  I set up my little ki
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041022&page=2">2</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041022&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041022&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041021&page=1" title="Touring Cape Cod">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041023&page=1" title="Sightseeing in Historical Plymouth">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041021&page=1" title="Touring Cape Cod">Prev Day: Touring Cape Cod</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041023&page=1" title="Sightseeing in Historical Plymouth">Next Day: Sightseeing in Historical Plymouth</a></span>
 </center>

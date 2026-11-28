@@ -38,15 +38,17 @@ The waterfront homes here are really quite nice, some of which reach into the re
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041016&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041016&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041016&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20041016&page=5">5</a>
 <a href="index.php?action=DailyEvents&date=20041016&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041016&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041016&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041015&page=1" title="Day of Rest">Prev Day</a>  |
-<a href="index.php?action=DailyEvents&date=20041017&page=1" title="Hiking Pleasant Mountain">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041015&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span>  |
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041017&page=1" title="Hiking Pleasant Mountain">Next Day: Hiking Pleasant Mountain</a></span>
 </center>

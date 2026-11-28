@@ -37,13 +37,14 @@ Believe it or not, when Congress designated the Badlands as a National Park ther
 Off in the distance I spy the tallest formation of the day.  Upon closer inspection it proves to be quite interesting.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040823&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040823&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040823&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040823&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040823&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040823&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040822&page=1" title="The Badlands - Day #1">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040824&page=1" title="The Badlands - Day #3">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040822&page=1" title="The Badlands - Day #1">Prev Day: The Badlands - Day #1</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040824&page=1" title="The Badlands - Day #3">Next Day: The Badlands - Day #3</a></span>
 </center>

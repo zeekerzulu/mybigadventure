@@ -30,9 +30,10 @@ I tackle the twin crustaceans with two sturdy forks.  The seafood treat serves a
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041005&page=1" title="Acadia National Park - Day #1">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041007&page=1" title="Adacia National Park - Day #3">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041005&page=1" title="Acadia National Park - Day #1">Prev Day: Acadia National Park - Day #1</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041007&page=1" title="Adacia National Park - Day #3">Next Day: Adacia National Park - Day #3</a></span>
 </center>

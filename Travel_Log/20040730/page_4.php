@@ -18,13 +18,14 @@ The sun is setting as I make my way out of the park.  I soon arrive back to Boze
 Tomorrow is going to be a day of rest, to kick back and relax, maybe explore Bozeman a bit.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040730&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040730&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040730&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040730&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040730&page=3">3</a>
+</span>
 <b>4</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040729&page=1" title="Road Trip to Helena, MT">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040731&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040729&page=1" title="Road Trip to Helena, MT">Prev Day: Road Trip to Helena, MT</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040731&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 </center>

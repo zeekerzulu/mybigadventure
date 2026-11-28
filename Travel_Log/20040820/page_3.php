@@ -24,12 +24,13 @@ After all the cleaning and scrubbing, my ride sheds all its dirt and comes out c
 My next and last task for the evening is to find a "safe" neighborhood to park in.  One far away from the neighborhood I've been banned from by the police.  I'm 1/2 tempted to overnight in the banned neighborhood because doing so is legal.  I don't like being told I cannot do something that's perfectly legal.  The road is for public use and last time I checked I'm classified as the public.  But after thinking about the Patriot Act and how my rights can now be whisked away pretty much on a whim, I decide not to play with fire and find a nice little place to park my van, far, far away from the little troll and his fancy neighborhood.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040820&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040820&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040820&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040820&page=2">2</a>
+</span>
 <b>3</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040819&page=1" title="Travel Writing Day">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040821&page=1" title="Mt Rushmore & Jewel Cave">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040819&page=1" title="Travel Writing Day">Prev Day: Travel Writing Day</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040821&page=1" title="Mt Rushmore & Jewel Cave">Next Day: Mt Rushmore & Jewel Cave</a></span>
 </center>

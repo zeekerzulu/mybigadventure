@@ -52,17 +52,19 @@ Surprisingly, I was a little hard pressed finding noteworthy scenery.  Most of t
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041109&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041109&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041109&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041109&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041109&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041109&page=4">4</a>
 <b>5</b>
 <a href="index.php?action=DailyEvents&date=20041109&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041109&page=6" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041109&page=6" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041108&page=1" title="Roosting in Pigeon Forge, TN">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041110&page=1" title="Meeting the King">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041108&page=1" title="Roosting in Pigeon Forge, TN">Prev Day: Roosting in Pigeon Forge, TN</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041110&page=1" title="Meeting the King">Next Day: Meeting the King</a></span>
 <p>
 </center>

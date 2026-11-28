@@ -30,13 +30,14 @@ Tomorrow I'll have to return to Wall, SD to buy two 35mm disposable cameras so I
 So the broken camera turns out to be a good thing. A newer camera should produce better photos, but little did I know what the 35mm photos would deliver.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040822&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040822&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040822&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040822&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040822&page=3">3</a>
+</span>
 <b>4</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040821&page=1" title="Mt Rushmore & Jewel Cave">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040823&page=1" title="The Badlands - Day #2">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040821&page=1" title="Mt Rushmore & Jewel Cave">Prev Day: Mt Rushmore & Jewel Cave</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040823&page=1" title="The Badlands - Day #2">Next Day: The Badlands - Day #2</a></span>
 </center>

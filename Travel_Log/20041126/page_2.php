@@ -35,17 +35,19 @@ Idaho Springs, a mining town that still looks like one, mountains close on both 
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041126&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041126&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041126&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20041126&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041126&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20041126&page=5">5</a>
 <a href="index.php?action=DailyEvents&date=20041126&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041126&page=3" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041126&page=3" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041125&page=1" title="Thanksgiving in the Mile High City">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041127&page=1" title="A Very Cold Tour of Vail">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041125&page=1" title="Thanksgiving in the Mile High City">Prev Day: Thanksgiving in the Mile High City</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041127&page=1" title="A Very Cold Tour of Vail">Next Day: A Very Cold Tour of Vail</a></span>
 <p>
 </center>

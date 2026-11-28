@@ -12,13 +12,14 @@ After dinner I walk to Lake Placid Pub and Brewery for another beer.  I bring al
 When 11pm rolls around I leave the bar and head back to my campsite.  I notice my knee is feeling much better now, maybe it was the beer?  I go to bed hoping I can bike Whiteface Mountain in the morning, assuming my knee feels up to task.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040924&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040924&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040924&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040924&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040924&page=3">3</a>
+</span>
 <b>4</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040923&page=1" title="The Adirondacks - Day #2">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040925&page=1" title="The Adirondacks - Day #4">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040923&page=1" title="The Adirondacks - Day #2">Prev Day: The Adirondacks - Day #2</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040925&page=1" title="The Adirondacks - Day #4">Next Day: The Adirondacks - Day #4</a></span>
 </center>

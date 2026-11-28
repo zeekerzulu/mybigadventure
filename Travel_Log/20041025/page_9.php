@@ -37,8 +37,9 @@ Here I am going in for the kill on the pointy head look.
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041025&page=8" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041025&page=8" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041025&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041025&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041025&page=3">3</a>
@@ -59,10 +60,10 @@ Here I am going in for the kill on the pointy head look.
 <a href="index.php?action=DailyEvents&date=20041025&page=18">18</a>
 <a href="index.php?action=DailyEvents&date=20041025&page=19">19</a>
 <a href="index.php?action=DailyEvents&date=20041025&page=20">20</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041025&page=10" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041025&page=10" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041024&page=1" title="A Day of Driving">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041026&page=1" title="A Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041024&page=1" title="A Day of Driving">Prev Day: A Day of Driving</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041026&page=1" title="A Day of Rest">Next Day: A Day of Rest</a></span>
 <p>
 </center>

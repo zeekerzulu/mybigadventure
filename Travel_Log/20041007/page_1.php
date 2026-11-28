@@ -34,11 +34,12 @@ This reminds me of a juggling skit I saw as a kid.  There was this juggler who w
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041007&page=2">2</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041007&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041007&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041006&page=1" title="Acadia National Park - Day #2">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041008&page=1" title="Adacia National Park - Day #4">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041006&page=1" title="Acadia National Park - Day #2">Prev Day: Acadia National Park - Day #2</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041008&page=1" title="Adacia National Park - Day #4">Next Day: Adacia National Park - Day #4</a></span>
 </center>

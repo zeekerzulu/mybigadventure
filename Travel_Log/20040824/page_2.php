@@ -37,11 +37,12 @@ As I drive along I suddenly realize this is the first time in a long, long while
 I make it to Watertown, SD before settling in for the night.  I'm looking forward to tomorrow, I haven't seen my friend Greg in years.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040824&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040824&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040824&page=1">1</a>
+</span>
 <b>2</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040823&page=1" title="The Badlands - Day #2">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040825&page=1" title="Road Trip to Minneapolis, MN">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040823&page=1" title="The Badlands - Day #2">Prev Day: The Badlands - Day #2</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040825&page=1" title="Road Trip to Minneapolis, MN">Next Day: Road Trip to Minneapolis, MN</a></span>
 </center>

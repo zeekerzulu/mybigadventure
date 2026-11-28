@@ -22,13 +22,14 @@ I take many shots of the tree's leaves on a gravestone background.  You know wha
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041013&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041013&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041013&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041013&page=2">2</a>
 <b>3</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041012&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041014&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041012&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041014&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 </center>

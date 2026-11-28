@@ -41,16 +41,17 @@ I think this guy got into a little too much liquor?
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041019&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041019&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041019&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041019&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041019&page=3">3</a>
 <b>4</b>
 <a href="index.php?action=DailyEvents&date=20041019&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041019&page=5" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041019&page=5" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041018&page=1" title="Another Day at the Coast">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041020&page=1" title="A Whirlwind Day in Boston">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041018&page=1" title="Another Day at the Coast">Prev Day: Another Day at the Coast</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041020&page=1" title="A Whirlwind Day in Boston">Next Day: A Whirlwind Day in Boston</a></span>
 </center>

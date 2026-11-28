@@ -34,11 +34,12 @@ Click <a href="index.php?action=Stats&stat=Sites&date=20040927&page=14">here</a>
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040927&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040927&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040927&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040927&page=2" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040926&page=1" title="The Adirondacks - Day #5">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040928&page=1" title="Lake Champlain Excursion">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040926&page=1" title="The Adirondacks - Day #5">Prev Day: The Adirondacks - Day #5</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040928&page=1" title="Lake Champlain Excursion">Next Day: Lake Champlain Excursion</a></span>
 </center>

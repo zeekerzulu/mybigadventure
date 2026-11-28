@@ -29,8 +29,9 @@ I decide to conclude my touring for the day after finishing my tour of Arlington
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041027&page=9" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041027&page=9" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041027&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041027&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041027&page=3">3</a>
@@ -41,9 +42,9 @@ I decide to conclude my touring for the day after finishing my tour of Arlington
 <a href="index.php?action=DailyEvents&date=20041027&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20041027&page=9">9</a>
 <b>10</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041026&page=1" title="A Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041028&page=1" title="Washington, D.C. - Day #3">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041026&page=1" title="A Day of Rest">Prev Day: A Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041028&page=1" title="Washington, D.C. - Day #3">Next Day: Washington, D.C. - Day #3</a></span>
 <p>
 </center>

@@ -48,15 +48,16 @@ After I drop off Lindsay, I take the train back to the van in College Park, MD, 
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041029&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041029&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041029&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041029&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041029&page=3">3</a>
 <b>4</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041028&page=1" title="Washington, D.C. - Day #3">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041030&page=1" title="Road Trip to North Carolina">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041028&page=1" title="Washington, D.C. - Day #3">Prev Day: Washington, D.C. - Day #3</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041030&page=1" title="Road Trip to North Carolina">Next Day: Road Trip to North Carolina</a></span>
 <p>
 </center>

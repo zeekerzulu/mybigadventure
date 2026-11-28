@@ -39,11 +39,13 @@ Click <a href="index.php?action=Stats&stat=Communities&date=20041112&page=12">he
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041112&page=2">2</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041112&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041112&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041111&page=1" title="Road Trip to New Orleans">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041113&page=1" title="Road Trip to Houston, TX">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041111&page=1" title="Road Trip to New Orleans">Prev Day: Road Trip to New Orleans</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041113&page=1" title="Road Trip to Houston, TX">Next Day: Road Trip to Houston, TX</a></span>
 <p>
 </center>

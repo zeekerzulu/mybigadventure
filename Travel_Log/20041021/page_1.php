@@ -43,9 +43,10 @@ Just before going to bed, I hear a pickup truck racing around in the parking lot
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041020&page=1" title="A Whirlwind Day in Boston">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041022&page=1" title="Chillin' in Chilly Falmouth, MA">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041020&page=1" title="A Whirlwind Day in Boston">Prev Day: A Whirlwind Day in Boston</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041022&page=1" title="Chillin' in Chilly Falmouth, MA">Next Day: Chillin' in Chilly Falmouth, MA</a></span>
 </center>

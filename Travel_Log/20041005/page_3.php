@@ -37,16 +37,17 @@ After a bit of driving I arrive at <a href="javascript:myPopup2('http://www.nps.
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041005&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041005&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041005&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041005&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=DailyEvents&date=20041005&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20041005&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041005&page=4" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041005&page=4" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041004&page=1" title="Ben & Jerry's Ice Cream Adventure">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041006&page=1" title="Adacia National Park - Day #2">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041004&page=1" title="Ben & Jerry's Ice Cream Adventure">Prev Day: Ben & Jerry's Ice Cream Adventure</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041006&page=1" title="Adacia National Park - Day #2">Next Day: Adacia National Park - Day #2</a></span>
 </center>

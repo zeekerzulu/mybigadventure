@@ -37,15 +37,17 @@ Focusing first on my mountain bike, as you can see, it needs a new rear tire.  I
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041105&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041105&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041105&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20041105&page=5">5</a>
 <a href="index.php?action=DailyEvents&date=20041105&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041105&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041105&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041104&page=1" title="Road Trip to Kentucky">Prev Day</a>  |
-<a href="index.php?action=DailyEvents&date=20041106&page=1" title="Touring Mammoth Cave">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041104&page=1" title="Road Trip to Kentucky">Prev Day: Road Trip to Kentucky</a></span>  |
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041106&page=1" title="Touring Mammoth Cave">Next Day: Touring Mammoth Cave</a></span>
 </center>

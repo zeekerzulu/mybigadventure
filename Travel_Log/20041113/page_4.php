@@ -56,16 +56,17 @@ I reach Houston, TX by nightfall.  After getting a little lost (it's a big city,
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041113&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041113&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041113&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041113&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041113&page=3">3</a>
 <b>4</b>
+</span>
 <hr>
 
 <p>
-<a href="index.php?action=DailyEvents&date=20041112&page=1" title="A Fun Day in New Orleans">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041114&page=1" title="Space Center Houston Tour">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041112&page=1" title="A Fun Day in New Orleans">Prev Day: A Fun Day in New Orleans</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041114&page=1" title="Space Center Houston Tour">Next Day: Space Center Houston Tour</a></span>
 <p>
 </center>

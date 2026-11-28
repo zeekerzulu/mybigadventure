@@ -29,11 +29,12 @@ The daylight finally surrenders, providing some really nice colors.
 I drive as far as Mauston, WI and settle in for the night.  Tomorrow will take me to the dairy heartland of Wisconsin, Carr Valley, for a tour of Carr Valley Cheese.  Greg told me about the cheese curds they have there, the best anywhere according to him.  After the cheese factory I plan on visiting the House on the Rock, a very odd place that has a huge collection of oddities and other interesting things.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040829&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040829&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040829&page=1">1</a>
+</span>
 <b>2</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040828&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040830&page=1" title="Carr Valley Cheese & House on the Rock">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040828&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040830&page=1" title="Carr Valley Cheese & House on the Rock">Next Day: Carr Valley Cheese & House on the Rock</a></span>
 </center>

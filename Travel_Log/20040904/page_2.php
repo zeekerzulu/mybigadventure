@@ -35,13 +35,14 @@ Click <a href="index.php?action=Stats&stat=Sites&date=20040904&page=11">here</a>
 After a full day in the park, the time has finally arrived for me to leave Cedar Point.  It was a great day, filled full of fun rides and attractions.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040904&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040904&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040904&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040904&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040904&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040904&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040903&page=1" title="Travel Writing Day">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040905&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040903&page=1" title="Travel Writing Day">Prev Day: Travel Writing Day</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040905&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 </center>

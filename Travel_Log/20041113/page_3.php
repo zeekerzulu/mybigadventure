@@ -50,17 +50,18 @@ Not surprisingly, there's lots of swampland in these parts.  You know, there mus
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041113&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041113&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041113&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041113&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=DailyEvents&date=20041113&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041113&page=4" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041113&page=4" title="Next Page">>>></a></span>
 <hr>
 
 <p>
-<a href="index.php?action=DailyEvents&date=20041112&page=1" title="A Fun Day in New Orleans">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041114&page=1" title="Space Center Houston Tour">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041112&page=1" title="A Fun Day in New Orleans">Prev Day: A Fun Day in New Orleans</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041114&page=1" title="Space Center Houston Tour">Next Day: Space Center Houston Tour</a></span>
 <p>
 </center>

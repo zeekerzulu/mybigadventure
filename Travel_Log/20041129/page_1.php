@@ -36,6 +36,7 @@ Avon to Montrose, 219 miles: up over Tennessee Pass to Leadville, then south and
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041129&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041129&page=3">3</a>
@@ -47,9 +48,10 @@ Avon to Montrose, 219 miles: up over Tennessee Pass to Leadville, then south and
 <a href="index.php?action=DailyEvents&date=20041129&page=9">9</a>
 <a href="index.php?action=DailyEvents&date=20041129&page=10">10</a>
 <a href="index.php?action=DailyEvents&date=20041129&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041129&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041129&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041128&page=1" title="Four Runs on Vail Mountain">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041130&page=1" title="Snowshoeing the Rim of Black Canyon">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041128&page=1" title="Four Runs on Vail Mountain">Prev Day: Four Runs on Vail Mountain</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041130&page=1" title="Snowshoeing the Rim of Black Canyon">Next Day: Snowshoeing the Rim of Black Canyon</a></span>
 <p>
 </center>

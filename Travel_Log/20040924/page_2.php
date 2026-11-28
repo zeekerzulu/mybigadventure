@@ -36,14 +36,15 @@ I've arrived.  Today's tour of Lake Placid will cover only the village, my tour 
 Click <a href="index.php?action=Stats&stat=Communities&date=20040924&page=6">here</a> for more detail (and pictures) of my tour of the village of Lake Placid.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040924&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040924&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040924&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040924&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040924&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040924&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040924&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040923&page=1" title="The Adirondacks - Day #2">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040925&page=1" title="The Adirondacks - Day #4">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040923&page=1" title="The Adirondacks - Day #2">Prev Day: The Adirondacks - Day #2</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040925&page=1" title="The Adirondacks - Day #4">Next Day: The Adirondacks - Day #4</a></span>
 </center>

@@ -26,15 +26,16 @@ Taking apart my homemade camper would be a really bad thing.  Sure, they would a
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20040715&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040715&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040715&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040715&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040715&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040715&page=3" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040715&page=3" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040714&page=1" title="San Juan Island">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040716&page=1" title="Vancouver Waterfront">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040714&page=1" title="San Juan Island">Prev Day: San Juan Island</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040716&page=1" title="Vancouver Waterfront">Next Day: Vancouver Waterfront</a></span>
 </center>

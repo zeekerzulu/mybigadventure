@@ -51,14 +51,15 @@ Lindsay is staying at a nearby estate, a friend of a friend's.  She's from Washi
 After dinner we talk a while then I crash in the driveway-parked van.  During our conversation Lindsay suggests an interesting road bike ride she went on the day before, an out-and-back to Signal Mountain.  The ride took her past the front doorstep of the Grand Tetons.  Intrigued about her riding experience, I decide to do the same ride tomorrow.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040814&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040814&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040814&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040814&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040814&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040814&page=4">4</a>
+</span>
 <b>5</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040813&page=1" title="Travel Writing Day">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040815&page=1" title="The Grand Tetons">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040813&page=1" title="Travel Writing Day">Prev Day: Travel Writing Day</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040815&page=1" title="The Grand Tetons">Next Day: The Grand Tetons</a></span>
 </center>

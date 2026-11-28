@@ -20,15 +20,17 @@ I finally find an Internet connection, catch-up on my email, then call around fo
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041111&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041111&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041111&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041111&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041111&page=3">3</a>
 <b>4</b>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041111&page=5" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041111&page=5" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041110&page=1" title="Meeting the King">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041112&page=1" title="A Fun Day in New Orleans">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041110&page=1" title="Meeting the King">Prev Day: Meeting the King</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041112&page=1" title="A Fun Day in New Orleans">Next Day: A Fun Day in New Orleans</a></span>
 <p>
 </center>

@@ -31,9 +31,11 @@ Several hours later the cabbage is a zip-lock bag, flat, sorted and dated.  Fina
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
+</span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041122&page=1" title="Touring Beer Country">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041124&page=1" title="Pikes Peak and the Cliff Dwellings">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041122&page=1" title="Touring Beer Country">Prev Day: Touring Beer Country</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041124&page=1" title="Pikes Peak and the Cliff Dwellings">Next Day: Pikes Peak and the Cliff Dwellings</a></span>
 <p>
 </center>

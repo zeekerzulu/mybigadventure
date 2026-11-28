@@ -28,12 +28,14 @@ Now, for my first set of pictures!  Just outside of Woodland WA, going East, the
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040708&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20040708&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040708&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040708&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040708&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040709&page=1" title="Lewis River Trail">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040709&page=1" title="Lewis River Trail">Next Day: Lewis River Trail</a></span>
 </center>

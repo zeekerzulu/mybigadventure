@@ -39,11 +39,13 @@ A boatload of driving is in store for me this evening.  My drive will take me th
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041030&page=2">2</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041030&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041030&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041029&page=1" title="Washington, D.C. - Day #4">Prev Day</a>  |
-<a href="index.php?action=DailyEvents&date=20041031&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041029&page=1" title="Washington, D.C. - Day #4">Prev Day: Washington, D.C. - Day #4</a></span>  |
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041031&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 </center>

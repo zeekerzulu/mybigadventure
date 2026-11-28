@@ -22,12 +22,13 @@ The Park Service currently provides tours of the missile sight but you can't act
 After the presentation I return to the van and retire for the evening.  Tomorrow would be a day of hiking in the Badlands.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040823&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040823&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040823&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040823&page=2">2</a>
+</span>
 <b>3</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040822&page=1" title="The Badlands - Day #1">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040824&page=1" title="The Badlands - Day #3">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040822&page=1" title="The Badlands - Day #1">Prev Day: The Badlands - Day #1</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040824&page=1" title="The Badlands - Day #3">Next Day: The Badlands - Day #3</a></span>
 </center>

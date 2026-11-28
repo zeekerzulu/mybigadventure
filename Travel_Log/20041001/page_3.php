@@ -24,15 +24,16 @@ I then scan the horizon and notice off in the distance I see a possible candidat
 Turns out it's pile upon pile of landfill.  The sign doesn't say anything about having to call before digging when relocating worms so I proceed to search for a new home for my 12 newfound friends.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20041001&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041001&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041001&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041001&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=DailyEvents&date=20041001&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20041001&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041001&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041001&page=4" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040930&page=1" title="Day of Travel Writing">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041002&page=1" title="Day of Travel Writing">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040930&page=1" title="Day of Travel Writing">Prev Day: Day of Travel Writing</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041002&page=1" title="Day of Travel Writing">Next Day: Day of Travel Writing</a></span>
 </center>

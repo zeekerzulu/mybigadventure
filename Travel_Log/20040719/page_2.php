@@ -36,16 +36,17 @@ So guess what?  I get to have my van searched courtesy of US Customs.
 So I park it and head inside.  All in all the experience is just as good as my experience with Canadian Customs.  The folks are really nice and professional.  I worked with Agent Sim (short for Simon?) and he is great.  He takes only 10 minutes to do whatever he does in searching the van and is back with a good report.  Before leaving the office I ask him about how much stuff they find at this border crossing and he says lots.  He says the crime in Vancouver is pretty bad, the prostitution, the rapes, the thefts.  He sees 10 or more cars a day cross into the US with broken windows, mostly broken by thieves looking for expensive electronics like computers or cameras.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040719&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040719&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040719&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040719&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040719&page=4">4</a>
 <a href="index.php?action=DailyEvents&date=20040719&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040719&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040719&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040718&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040720&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040718&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040720&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 <p>
 </center>

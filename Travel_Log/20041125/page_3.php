@@ -29,8 +29,9 @@ Under the tents it's more than dinner: tables of donated coats and shoes, and pe
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20041125&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041125&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041125&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041125&page=2">2</a>
 <b>3</b>
@@ -40,9 +41,10 @@ Under the tents it's more than dinner: tables of donated coats and shoes, and pe
 <a href="index.php?action=DailyEvents&date=20041125&page=7">7</a>
 <a href="index.php?action=DailyEvents&date=20041125&page=8">8</a>
 <a href="index.php?action=DailyEvents&date=20041125&page=9">9</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041125&page=4" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041125&page=4" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041124&page=1" title="Pikes Peak and the Cliff Dwellings">Prev Day</a> | <a href="index.php?action=DailyEvents&date=20041126&page=1" title="Striking Gold in Idaho Springs">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041124&page=1" title="Pikes Peak and the Cliff Dwellings">Prev Day: Pikes Peak and the Cliff Dwellings</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041126&page=1" title="Striking Gold in Idaho Springs">Next Day: Striking Gold in Idaho Springs</a></span>
 <p>
 </center>

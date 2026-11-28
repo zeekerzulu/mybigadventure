@@ -38,14 +38,15 @@ After arriving in Oakfield, I decide to take a grand tour of the town.
 Click <a href="index.php?action=Stats&stat=Communities&date=20040916&page=5">here</a> for more detail (and pictures) of my tour of my old hometown, Oakfield, NY.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040916&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040916&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040916&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20040916&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=DailyEvents&date=20040916&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040916&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040916&page=4" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040915&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040917&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040915&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040917&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 </center>

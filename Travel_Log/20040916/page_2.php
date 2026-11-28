@@ -24,14 +24,15 @@ At the back of the property is a small pond amongst the trees that was always co
 Then there is the place in the back of the yard where Grandma and Grandpa would burn their trash.  My Aunt and Uncle still burn some of their trash (although they also put trash and recyclables out to the curb).  Out in the country you can legally burn trash which seems strange to me now that I'm a city dweller.
 <p>
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20040916&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040916&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040916&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040916&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20040916&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040916&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040916&page=3" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040915&page=1" title="Day of Rest">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040917&page=1" title="Day of Rest">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040915&page=1" title="Day of Rest">Prev Day: Day of Rest</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040917&page=1" title="Day of Rest">Next Day: Day of Rest</a></span>
 </center>

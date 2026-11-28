@@ -47,14 +47,15 @@ The trip to San Juam Island takes about 60 minutes.  All along the way I'm track
 <p>
 <center>
 <hr>
-<a href="index.php?action=DailyEvents&date=20040713&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20040713&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20040713&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=DailyEvents&date=20040713&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040713&page=3" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040713&page=3" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040712&page=1" title="Downtown Seattle">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040714&page=1" title="Bike Tour of San Juan Island">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040712&page=1" title="Downtown Seattle">Prev Day: Downtown Seattle</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040714&page=1" title="Bike Tour of San Juan Island">Next Day: Bike Tour of San Juan Island</a></span>
 </center>

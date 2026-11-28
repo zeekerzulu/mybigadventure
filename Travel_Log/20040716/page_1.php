@@ -34,10 +34,11 @@ After the sun passes well under the horizon, I high-tail it on foot up Denman St
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20040716&page=2">2</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20040716&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20040716&page=2" title="Next Page">>>></a></span><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040715&page=1" title="Road Trip to Vancouver, BC">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20040717&page=1" title="Vancouver Chinatown">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040715&page=1" title="Road Trip to Vancouver, BC">Prev Day: Road Trip to Vancouver, BC</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20040717&page=1" title="Vancouver Chinatown">Next Day: Vancouver Chinatown</a></span>
 </center>

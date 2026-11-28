@@ -42,13 +42,15 @@ After waking I decide to cut my hair.  Not wanting to get any hair in the van, I
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=DailyEvents&date=20041029&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041029&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041029&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=DailyEvents&date=20041029&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=DailyEvents&date=20041029&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20041028&page=1" title="Washington, D.C. - Day #3">Prev Day</a>  |
-<a href="index.php?action=DailyEvents&date=20041030&page=1" title="Road Trip to North Carolina">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041028&page=1" title="Washington, D.C. - Day #3">Prev Day: Washington, D.C. - Day #3</a></span>  |
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20041030&page=1" title="Road Trip to North Carolina">Next Day: Road Trip to North Carolina</a></span>
 </center>

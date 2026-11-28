@@ -31,14 +31,15 @@ Well the time has arrived, it is time for me to push on.  After exchanging our g
 <p>
 The evening winds down and I continue on into the night with my travel writing.
 <center><hr>
-<a href="index.php?action=DailyEvents&date=20041001&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=DailyEvents&date=20041001&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=DailyEvents&date=20041001&page=1">1</a>
 <a href="index.php?action=DailyEvents&date=20041001&page=2">2</a>
 <a href="index.php?action=DailyEvents&date=20041001&page=3">3</a>
 <a href="index.php?action=DailyEvents&date=20041001&page=4">4</a>
+</span>
 <b>5</b><hr>
 <p>
-<a href="index.php?action=DailyEvents&date=20040930&page=1" title="Day of Travel Writing">Prev Day</a> |
-<a href="index.php?action=DailyEvents&date=20041002&page=1" title="Day of Travel Writing">Next Day</a>
+<span class='PgDay'><a href="index.php?action=DailyEvents&date=20040930&page=1" title="Day of Travel Writing">Prev Day: Day of Travel Writing</a></span><span class='PgSep'> | </span><span class='PgDay'><a href="index.php?action=DailyEvents&date=20041002&page=1" title="Day of Travel Writing">Next Day: Day of Travel Writing</a></span>
 </center>
