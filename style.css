@@ -1016,13 +1016,12 @@ body {
   }
   .PgNums {
     display: block;
-    max-width: 310px;
-    margin: 6px auto;
-    line-height: 44px;
+    margin: 4px 0;
+    line-height: 36px;
   }
   .PgNums a, .PgNums b {
     display: inline-block;
-    min-width: 44px;
+    min-width: 36px;
     text-align: center;
   }
   .PgDay {
