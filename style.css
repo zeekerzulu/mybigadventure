@@ -1015,6 +1015,12 @@ body {
     margin: 0;
     line-height: 1.3;
   }
+  .PgPrev {
+    margin-top: 8px;
+  }
+  .PgNext {
+    margin-bottom: 8px;
+  }
   .PgNums {
     display: block;
     float: left;
