@@ -26,17 +26,19 @@ I rate my experience viewing the sunrise atop Cadillac Mountain a resounding 5 t
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20041008.1&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20041008.1&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041008.1&page=1">1</a>
 <a href="index.php?action=Sites&date=20041008.1&page=2">2</a>
 <b>3</b>
+</span>
 <hr>
 <p>
 <a href="index.php?action=Sites&date=20041008.1&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041008&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041008&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041004&page=17" title="Ben & Jerry's Ice Cream Factory">Prev Sight</a>  |
-<a href="index.php?action=Stats&stat=Sites&date=20041008.2&page=19" title="Bass Harbor Lighthouse">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041004&page=17" title="Ben & Jerry's Ice Cream Factory">Prev Sight: Ben & Jerry's Ice Cream Factory</a>  |
+<a href="index.php?action=Stats&stat=Sites&date=20041008.2&page=19" title="Bass Harbor Lighthouse">Next Sight: Bass Harbor Lighthouse</a>
 </center>

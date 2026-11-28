@@ -34,8 +34,9 @@ Here's the view looking down the 120-meter ski jump.  It's my understanding that
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20040926.2&page=7" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040926.2&page=7" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040926.2&page=1">1</a>
 <a href="index.php?action=Sites&date=20040926.2&page=2">2</a>
 <a href="index.php?action=Sites&date=20040926.2&page=3">3</a>
@@ -46,12 +47,13 @@ Here's the view looking down the 120-meter ski jump.  It's my understanding that
 <b>8</b>
 <a href="index.php?action=Sites&date=20040926.2&page=9">9</a>
 <a href="index.php?action=Sites&date=20040926.2&page=10">10</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040926.2&page=9" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040926.2&page=9" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Sites&date=20040926.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040926&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040926&page=1#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Sites&date=20040926.1&page=1" title="Winter Olympic Sports Complex - Ice Skating & Speed Skating">Prev Sight</a> | <a href="index.php?action=Sites&date=20040926.3&page=1" title="Winter Olympic Sports Complex - Verizon Sports Complex">Next Sight</a>
+<a href="index.php?action=Sites&date=20040926.1&page=1" title="Winter Olympic Sports Complex - Ice Skating & Speed Skating">Prev Sight: Winter Olympic Sports Complex - Ice Skating & Speed Skating</a><span class='PgSep'> | </span><a href="index.php?action=Sites&date=20040926.3&page=1" title="Winter Olympic Sports Complex - Verizon Sports Complex">Next Sight: Winter Olympic Sports Complex - Verizon Sports Complex</a>
 <p>
 </center>

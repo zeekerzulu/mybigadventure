@@ -41,15 +41,16 @@ The ferry finally arrives, upon which myself and a number of other 4-wheeled pas
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Sites&date=20040927.2&page=2">2</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040927.2&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040927.2&page=2" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Sites&date=20040927.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040927&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040927&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040927&page=14" title="Whiteface Mountain">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040928&page=16" title="Lake Champlain">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040927&page=14" title="Whiteface Mountain">Prev Sight: Whiteface Mountain</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040928&page=16" title="Lake Champlain">Next Sight: Lake Champlain</a>
 <p>
 </center>

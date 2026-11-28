@@ -26,8 +26,9 @@ The shelter house's exterior is all stone and mortar.
 Back in the 1930's they had the foresight to install a wheelchair ramp allowing sight access to the handicapped. On second thought, the ramp was probably built to accommodate President Roosevelt who needed access to the site during the dedication ceremony mentioned earlier. I could be wrong about that but I'm too lazy to research it. With that decision am I risking the loss of my photojournalism credentials?
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040927&page=7" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040927&page=7" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040927&page=1">1</a>
 <a href="index.php?action=Sites&date=20040927&page=2">2</a>
 <a href="index.php?action=Sites&date=20040927&page=3">3</a>
@@ -43,13 +44,13 @@ Back in the 1930's they had the foresight to install a wheelchair ramp allowing 
 <a href="index.php?action=Sites&date=20040927&page=13">13</a>
 <a href="index.php?action=Sites&date=20040927&page=14">14</a>
 <a href="index.php?action=Sites&date=20040927&page=15">15</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040927&page=9" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040927&page=9" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Sites&date=20040927&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040927&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040927&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040926&page=13" title="Winter Olympic Sports Complex">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040927&page=15" title="Lake Champlain Ferries">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040926&page=13" title="Winter Olympic Sports Complex">Prev Sight: Winter Olympic Sports Complex</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040927&page=15" title="Lake Champlain Ferries">Next Sight: Lake Champlain Ferries</a>
 <p>
 </center>

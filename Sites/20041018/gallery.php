@@ -19,12 +19,13 @@ include 'renderheading.php';
 <p>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041016&page=1">1</a>
+</span>
 <hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20041016&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041016&page=21" title="Southern Maine Coast">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20041020.1&page=23" title="The Freedom Trail">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041016&page=21" title="Southern Maine Coast">Prev Sight: Southern Maine Coast</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041020.1&page=23" title="The Freedom Trail">Next Sight: The Freedom Trail</a>
 <p>
 </center>

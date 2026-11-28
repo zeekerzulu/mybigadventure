@@ -22,18 +22,19 @@ Well, that wraps up my "outside and at a great distance away from the White Hous
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20041027.1&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20041027.1&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041027.1&page=1">1</a>
 <a href="index.php?action=Sites&date=20041027.1&page=2">2</a>
 <b>3</b>
+</span>
 <hr>
 <p>
 <a href="index.php?action=Sites&date=20041027.1&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041027&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041027&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041023.2&page=27" title="The Mayflower II">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20041027.2&page=29" title="Arlington National Cemetery">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041023.2&page=27" title="The Mayflower II">Prev Sight: The Mayflower II</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041027.2&page=29" title="Arlington National Cemetery">Next Sight: Arlington National Cemetery</a>
 <p>
 </center>

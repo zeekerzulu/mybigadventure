@@ -47,14 +47,15 @@ include 'renderheading.php';
 <a href="index.php?action=Pics&name=Daily/20041008/DSCN0241_1.JPG"><img src="Pics/Daily/20041008/Small/DSCN0241_1.jpg"></a>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041008.2&page=1">1</a>
 <a href="index.php?action=Sites&date=20041008.2&page=2">2</a>
 <a href="index.php?action=Sites&date=20041008.2&page=3">3</a>
+</span>
 <a href="index.php?action=Sites&date=20041008.2&page=4">4</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20041008&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041008&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041008.1&page=18" title="Cadillac Mountain Sunrise">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20041013&page=20" title="Porter-Parsonsfield Historical Bridge">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041008.1&page=18" title="Cadillac Mountain Sunrise">Prev Sight: Cadillac Mountain Sunrise</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041013&page=20" title="Porter-Parsonsfield Historical Bridge">Next Sight: Porter-Parsonsfield Historical Bridge</a>
 <p>
 </center>

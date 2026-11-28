@@ -48,14 +48,15 @@ include 'renderheading.php';
 <a href="index.php?action=Pics&name=Daily/20040804/P1010071.JPG"><img src="Pics/Daily/20040804/Small/P1010071.JPG"></a>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040804&page=1">1</a>
 <a href="index.php?action=Sites&date=20040804&page=2">2</a>
 <a href="index.php?action=Sites&date=20040804&page=3">3</a>
+</span>
 <a href="index.php?action=Sites&date=20040804&page=4">4</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040804&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040804&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040717&page=2" title="Dr. Sun Yat-Sen Classical Chinese Park and Garden">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040809&page=4" title="Wild West Stagecoach Robbery">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040717&page=2" title="Dr. Sun Yat-Sen Classical Chinese Park and Garden">Prev Sight: Dr. Sun Yat-Sen Classical Chinese Park and Garden</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040809&page=4" title="Wild West Stagecoach Robbery">Next Sight: Wild West Stagecoach Robbery</a>
 <p>
 </center>

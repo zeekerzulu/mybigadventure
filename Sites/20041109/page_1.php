@@ -45,15 +45,17 @@ Well, finally, a little flair for the artistic.  Panda bears.
 <hr>
 <center>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Sites&date=20041109&page=2">2</a>
 <a href="index.php?action=Sites&date=20041109&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041109&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20041109&page=2" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Sites&date=20041109&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041109&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041109&page=6#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041107&page=33" title="Great Smoky Mountains Sunset">Prev Sight</a> | <a href="index.php?action=Stats&stat=Sites&date=20041110.1&page=35" title="Graceland - Home of Elvis">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041107&page=33" title="Great Smoky Mountains Sunset">Prev Sight: Great Smoky Mountains Sunset</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041110.1&page=35" title="Graceland - Home of Elvis">Next Sight: Graceland - Home of Elvis</a>
 <p>
 </center>

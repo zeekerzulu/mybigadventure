@@ -127,6 +127,7 @@ include 'renderheading.php';
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040816&page=1">1</a>
 <a href="index.php?action=Sites&date=20040816&page=2">2</a>
 <a href="index.php?action=Sites&date=20040816&page=3">3</a>
@@ -135,12 +136,12 @@ include 'renderheading.php';
 <a href="index.php?action=Sites&date=20040816&page=6">6</a>
 <a href="index.php?action=Sites&date=20040816&page=7">7</a>
 <a href="index.php?action=Sites&date=20040816&page=8">8</a>
+</span>
 <hr>
 <p>
 <a href="index.php?action=Sites&date=20040816&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040816&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040812&page=5" title="Grand Tetons Sunset">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040822&page=7" title="Wall Drug">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040812&page=5" title="Grand Tetons Sunset">Prev Sight: Grand Tetons Sunset</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040822&page=7" title="Wall Drug">Next Sight: Wall Drug</a>
 </center>

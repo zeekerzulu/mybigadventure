@@ -34,14 +34,16 @@ include 'renderheading.php';
 <p>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041020.2&page=1">1</a>
 <a href="index.php?action=Sites&date=20041020.2&page=2">2</a>
 <a href="index.php?action=Sites&date=20041020.2&page=3">3</a>
+</span>
 <hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20041020&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041020&page=10#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041020.1&page=23" title="The Freedom Trail">Prev Sight</a>   |
-<a href="index.php?action=Stats&stat=Sites&date=20041021&page=25" title="Cape Cod">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041020.1&page=23" title="The Freedom Trail">Prev Sight: The Freedom Trail</a>   |
+<a href="index.php?action=Stats&stat=Sites&date=20041021&page=25" title="Cape Cod">Next Sight: Cape Cod</a>
 <p>
 </center>

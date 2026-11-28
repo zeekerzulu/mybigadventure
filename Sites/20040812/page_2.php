@@ -43,18 +43,19 @@ I finally make it.  Now I can clearly see the jagged peaks of the Grand Tetons i
 I stay about 10 minutes, waiting for the colors to become more vibrant.  I shoot a ton of pictures.  All the while the damn mosquitoes are eating me alive, but it's well worth the blood sacrifice.
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040812&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040812&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040812&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Sites&date=20040812&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040812&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040812&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Sites&date=20040812&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040812&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040812&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040809&page=4" title="Wild West Stagecoach Robbery">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040816&page=6" title="Cody Nite Rodeo">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040809&page=4" title="Wild West Stagecoach Robbery">Prev Sight: Wild West Stagecoach Robbery</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040816&page=6" title="Cody Nite Rodeo">Next Sight: Cody Nite Rodeo</a>
 <p>
 </center>

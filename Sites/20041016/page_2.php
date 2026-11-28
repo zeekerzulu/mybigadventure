@@ -44,21 +44,23 @@ The main drag is filled full of various shops and boutiques.  Here's one of the 
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20041016&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20041016&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041016&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Sites&date=20041016&page=3">3</a>
 <a href="index.php?action=Sites&date=20041016&page=4">4</a>
 <a href="index.php?action=Sites&date=20041016&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041016&page=3" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20041016&page=3" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Sites&date=20041016&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041016&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041013&page=20" title="Porter-Parsonsfield Historical Bridge">Prev Sight</a>  |
-<a href="index.php?action=Stats&stat=Sites&date=20041018&page=22" title="Nubble Lighthouse">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041013&page=20" title="Porter-Parsonsfield Historical Bridge">Prev Sight: Porter-Parsonsfield Historical Bridge</a>  |
+<a href="index.php?action=Stats&stat=Sites&date=20041018&page=22" title="Nubble Lighthouse">Next Sight: Nubble Lighthouse</a>
 <p>
 </center>

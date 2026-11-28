@@ -30,8 +30,9 @@ include 'renderheading.php';
 And the finale, Bull Riding, everyone's favorite!  Down in the arena there's a sheepdog dog named "Hank" who's helping the Rodeo Pickup Men during the bull riding.  Supposedly Brahma Bulls are known to attack horses so good ole Hank helps out by distracting the bulls from any fallen riders and assists in corralling them as well.
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040816&page=6" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040816&page=6" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040816&page=1">1</a>
 <a href="index.php?action=Sites&date=20040816&page=2">2</a>
 <a href="index.php?action=Sites&date=20040816&page=3">3</a>
@@ -40,12 +41,12 @@ And the finale, Bull Riding, everyone's favorite!  Down in the arena there's a s
 <a href="index.php?action=Sites&date=20040816&page=6">6</a>
 <b>7</b>
 <a href="index.php?action=Sites&date=20040816&page=8">8</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040816&page=8" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040816&page=8" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Sites&date=20040816&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040816&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040816&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040812&page=5" title="Grand Tetons Sunset">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040822&page=7" title="Wall Drug">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040812&page=5" title="Grand Tetons Sunset">Prev Sight: Grand Tetons Sunset</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040822&page=7" title="Wall Drug">Next Sight: Wall Drug</a>
 </center>

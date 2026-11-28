@@ -41,8 +41,9 @@ The Decline of Spanish Rule - 1794 to 1821
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20041115&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20041115&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041115&page=1">1</a>
 <a href="index.php?action=Sites&date=20041115&page=2">2</a>
 <a href="index.php?action=Sites&date=20041115&page=3">3</a>
@@ -56,6 +57,7 @@ The Decline of Spanish Rule - 1794 to 1821
 <a href="index.php?action=Sites&date=20041115&page=11">11</a>
 <a href="index.php?action=Sites&date=20041115&page=12">12</a>
 <a href="index.php?action=Sites&date=20041115&page=13">13</a>
+</span>
 
 &nbsp;&nbsp;<a href="index.php?action=Sites&date=20041115&page=5" title="Next Page">>>></a>
 <hr>
@@ -63,7 +65,6 @@ The Decline of Spanish Rule - 1794 to 1821
 <p>
 <a href="index.php?action=DailyEvents&date=20041115&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041115&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041114&page=37" title="Space Center Houston">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20041118&page=39" title="San Francisco de Asis Church">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041114&page=37" title="Space Center Houston">Prev Sight: Space Center Houston</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041118&page=39" title="San Francisco de Asis Church">Next Sight: San Francisco de Asis Church</a>
 <p>
 </center>

@@ -39,12 +39,14 @@ include 'renderheading.php';
 <a href="index.php?action=Pics&name=Daily/20040714/80.JPG"><img src="Pics/Daily/20040714/80_sm.JPG"></a>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040714&page=1">1</a>
 <a href="index.php?action=Sites&date=20040714&page=2">2</a>
+</span>
 <a href="index.php?action=Sites&date=20040714&page=3">3</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040714&page=1">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040714&page=1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040717&page=2" title="Dr. Sun Yat-Sen Classical Chinese Park and Garden">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040717&page=2" title="Dr. Sun Yat-Sen Classical Chinese Park and Garden">Next Sight: Dr. Sun Yat-Sen Classical Chinese Park and Garden</a>
 <p>
 </center>

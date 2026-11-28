@@ -20,18 +20,19 @@ I'm really happy I missed my exit and stumbled across this attraction.  They've 
 My experience at Montana Grizzly Encounters gets a solid 4.5 thumbs-up out of a possible 5.
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040804&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040804&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040804&page=1">1</a>
 <a href="index.php?action=Sites&date=20040804&page=2">2</a>
 <a href="index.php?action=Sites&date=20040804&page=3">3</a>
+</span>
 <b>4</b><hr>
 <p>
 <a href="index.php?action=Sites&date=20040804&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040804&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040804&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040717&page=2" title="Dr. Sun Yat-Sen Classical Chinese Park and Garden">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040809&page=4" title="Wild West Stagecoach Robbery">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040717&page=2" title="Dr. Sun Yat-Sen Classical Chinese Park and Garden">Prev Sight: Dr. Sun Yat-Sen Classical Chinese Park and Garden</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040809&page=4" title="Wild West Stagecoach Robbery">Next Sight: Wild West Stagecoach Robbery</a>
 <p>
 </center>

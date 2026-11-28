@@ -35,8 +35,9 @@ The third phase, <a href="javascript:myPopup2('http://en.wikipedia.org/wiki/Proj
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20041114&page=10" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20041114&page=10" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041114&page=1">1</a>
 <a href="index.php?action=Sites&date=20041114&page=2">2</a>
 <a href="index.php?action=Sites&date=20041114&page=3">3</a>
@@ -63,12 +64,13 @@ The third phase, <a href="javascript:myPopup2('http://en.wikipedia.org/wiki/Proj
 <a href="index.php?action=Sites&date=20041114&page=24">24</a>
 <a href="index.php?action=Sites&date=20041114&page=25">25</a>
 <a href="index.php?action=Sites&date=20041114&page=26">26</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041114&page=12" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20041114&page=12" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Sites&date=20041114&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041114&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041114&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041110.2&page=36" title="Beale Street - Memphis Blues Mecca">Prev Sight</a> | <a href="index.php?action=Stats&stat=Sites&date=20041115&page=38" title="The Alamo">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041110.2&page=36" title="Beale Street - Memphis Blues Mecca">Prev Sight: Beale Street - Memphis Blues Mecca</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041115&page=38" title="The Alamo">Next Sight: The Alamo</a>
 <p>
 </center>

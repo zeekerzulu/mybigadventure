@@ -39,8 +39,9 @@ Statuary Hall</a>.  For 50 years this place used to be the meeting hall of the <
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20041029.1&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20041029.1&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041029.1&page=1">1</a>
 <a href="index.php?action=Sites&date=20041029.1&page=2">2</a>
 <b>3</b>
@@ -51,14 +52,14 @@ Statuary Hall</a>.  For 50 years this place used to be the meeting hall of the <
 <a href="index.php?action=Sites&date=20041029.1&page=8">8</a>
 <a href="index.php?action=Sites&date=20041029.1&page=9">9</a>
 <a href="index.php?action=Sites&date=20041029.1&page=10">10</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041029.1&page=4" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20041029.1&page=4" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Sites&date=20041029.1&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041029&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041029&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041027.2&page=29" title="Arlington National Cemetery">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20041029.2&page=31" title="U.S. Botanic Garden">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041027.2&page=29" title="Arlington National Cemetery">Prev Sight: Arlington National Cemetery</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041029.2&page=31" title="U.S. Botanic Garden">Next Sight: U.S. Botanic Garden</a>
 <p>
 </center>

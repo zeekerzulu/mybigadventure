@@ -59,14 +59,15 @@ That concludes my tour of Nubble Lighthouse.  Unfortunately, I don't have access
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
+</span>
 <hr>
 <p>
 <a href="index.php?action=Sites&date=20041018&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041018&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041018&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041016&page=21" title="Southern Maine Coast">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20041020.1&page=23" title="The Freedom Trail">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041016&page=21" title="Southern Maine Coast">Prev Sight: Southern Maine Coast</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041020.1&page=23" title="The Freedom Trail">Next Sight: The Freedom Trail</a>
 <p>
 </center>

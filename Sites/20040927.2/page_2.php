@@ -31,16 +31,17 @@ As the ferry chugs along, Burlington, VT grows in size as we slowly approach Lak
 Well, that concludes my ferry ride, courtesy of Lake Champlain Ferries.  It was a relaxing voyage, and more importantly, no life vests were dispatched and no swimming skills were resurrected.  I give my ride across Lake Champlain 4 thumbs-up out of a possible 5 thumbs.
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040927.2&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040927.2&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040927.2&page=1">1</a>
+</span>
 <b>2</b><hr>
 <p>
 <a href="index.php?action=Sites&date=20040927.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040927&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040927&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040927&page=14" title="Whiteface Mountain">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040928&page=16" title="Lake Champlain">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040927&page=14" title="Whiteface Mountain">Prev Sight: Whiteface Mountain</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040928&page=16" title="Lake Champlain">Next Sight: Lake Champlain</a>
 <p>
 </center>

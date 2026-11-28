@@ -29,20 +29,22 @@ Now for the interesting part of the tour. The brewhouse.  Copper kettles the siz
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20041122&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20041122&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041122&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Sites&date=20041122&page=3">3</a>
 <a href="index.php?action=Sites&date=20041122&page=4">4</a>
 <a href="index.php?action=Sites&date=20041122&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041122&page=3" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20041122&page=3" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Sites&date=20041122&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041122&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041122&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041118&page=39" title="San Francisco de Asis Church">Prev Sight</a><!-- |
-<a href="index.php?action=Stats&stat=Sites&date=20041126&page=41" title="Phoenix Gold Mine">Next Sight</a>-->
+<a href="index.php?action=Stats&stat=Sites&date=20041118&page=39" title="San Francisco de Asis Church">Prev Sight: San Francisco de Asis Church</a><!-- |
+<a href="index.php?action=Stats&stat=Sites&date=20041126&page=41" title="Phoenix Gold Mine">Next Sight: Phoenix Gold Mine</a>-->
 <p>
 </center>

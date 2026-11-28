@@ -44,17 +44,19 @@ The electronic billboard out front is in full swing, announcing the various up-a
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Sites&date=20040926.1&page=2">2</a>
 <a href="index.php?action=Sites&date=20040926.1&page=3">3</a>
 <a href="index.php?action=Sites&date=20040926.1&page=4">4</a>
 <a href="index.php?action=Sites&date=20040926.1&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040926.1&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040926.1&page=2" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Sites&date=20040926.1&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040926&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040926&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040921&page=12" title="Sterling Center Cemetery">Prev Sight</a> | <a href="index.php?action=Sites&date=20040926.2&page=1" title="Winter Olympic Sports Complex - Ski Jumping Complex">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040921&page=12" title="Sterling Center Cemetery">Prev Sight: Sterling Center Cemetery</a><span class='PgSep'> | </span><a href="index.php?action=Sites&date=20040926.2&page=1" title="Winter Olympic Sports Complex - Ski Jumping Complex">Next Sight: Winter Olympic Sports Complex - Ski Jumping Complex</a>
 <p>
 </center>

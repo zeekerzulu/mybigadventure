@@ -31,8 +31,9 @@ These are my stills. I think I should call them my blurs instead.
 <b>VIDEOS:</b> In order to capture the true essence of the carousel, I take 3 videos.  The <a href="index.php?action=Videos&name=Pics/Daily/20040830.2/DSCN0117.MOV">first</a> video (3.27MB) is of the whole carousel, the <a href="index.php?action=Videos&name=Pics/Daily/20040830.2/DSCN0121.MOV">second</a> video (2.16MB) is a close video as the carousel spins towards me, and the <a href="index.php?action=Videos&name=Pics/Daily/20040830.2/DSCN0122.MOV">third</a> video (1.86MB) is a close video as the carousel spins away from me.
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040830.2&page=9" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040830.2&page=9" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040830.2&page=1">1</a>
 <a href="index.php?action=Sites&date=20040830.2&page=2">2</a>
 <a href="index.php?action=Sites&date=20040830.2&page=3">3</a>
@@ -47,13 +48,13 @@ These are my stills. I think I should call them my blurs instead.
 <a href="index.php?action=Sites&date=20040830.2&page=12">12</a>
 <a href="index.php?action=Sites&date=20040830.2&page=13">13</a>
 <a href="index.php?action=Sites&date=20040830.2&page=14">14</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040830.2&page=11" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040830.2&page=11" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Sites&date=20040830.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040830&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040830&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040830&page=9" title="Carr Valley Cheese">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040904&page=11" title="Cedar Point Amusement Park">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040830&page=9" title="Carr Valley Cheese">Prev Sight: Carr Valley Cheese</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040904&page=11" title="Cedar Point Amusement Park">Next Sight: Cedar Point Amusement Park</a>
 <br>
 </center>

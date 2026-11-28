@@ -34,8 +34,9 @@ Okay, it's time to board the Mayflower II.  Here a useful <a name='valid_link'  
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20041023.2&page=3" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20041023.2&page=3" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041023.2&page=1">1</a>
 <a href="index.php?action=Sites&date=20041023.2&page=2">2</a>
 <a href="index.php?action=Sites&date=20041023.2&page=3">3</a>
@@ -43,6 +44,7 @@ Okay, it's time to board the Mayflower II.  Here a useful <a name='valid_link'  
 <a href="index.php?action=Sites&date=20041023.2&page=5">5</a>
 <a href="index.php?action=Sites&date=20041023.2&page=6">6</a>
 <a href="index.php?action=Sites&date=20041023.2&page=7">7</a>
+</span>
 
 &nbsp;&nbsp;<a href="index.php?action=Sites&date=20041023.2&page=5" title="Next Page">>>></a>
 <hr>
@@ -51,7 +53,6 @@ Okay, it's time to board the Mayflower II.  Here a useful <a name='valid_link'  
 <p>
 <a href="index.php?action=DailyEvents&date=20041023&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041023&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041023.1&page=26" title="Plymouth Rock">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20041027.1&page=28" title="The White House">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041023.1&page=26" title="Plymouth Rock">Prev Sight: Plymouth Rock</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041027.1&page=28" title="The White House">Next Sight: The White House</a>
 <p>
 </center>

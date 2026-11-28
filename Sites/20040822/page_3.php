@@ -36,20 +36,21 @@ Upon entering the Backyard Mall I'm immediately drawn to these fascinating hangi
 There are tons of photos.
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040822&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040822&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040822&page=1">1</a>
 <a href="index.php?action=Sites&date=20040822&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=Sites&date=20040822&page=4">4</a>
 <a href="index.php?action=Sites&date=20040822&page=5">5</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040822&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040822&page=4" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Sites&date=20040822&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040822&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040822&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040816&page=6" title="Code Nite Rodeo">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040829&page=8" title="Mall of America">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040816&page=6" title="Code Nite Rodeo">Prev Sight: Code Nite Rodeo</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040829&page=8" title="Mall of America">Next Sight: Mall of America</a>
 <p>
 </center>

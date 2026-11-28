@@ -26,8 +26,9 @@ I want to get a closer look at the High Peaks Region but I don't have any quarte
 Due to my quarter deficiency bind, I pull out my thinking cap and place it snugly over my head.  After some thought... BAMMMM!... an idea came to mind.  I'll use the metered binocular as a directional pedestal for my digital camera.  I dial in the degree setting to the mountain sight using the pedestal then snap a zoom photo.  Perfect-A-Mundo!
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040927&page=12" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040927&page=12" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040927&page=1">1</a>
 <a href="index.php?action=Sites&date=20040927&page=2">2</a>
 <a href="index.php?action=Sites&date=20040927&page=3">3</a>
@@ -43,13 +44,13 @@ Due to my quarter deficiency bind, I pull out my thinking cap and place it snugl
 <b>13</b>
 <a href="index.php?action=Sites&date=20040927&page=14">14</a>
 <a href="index.php?action=Sites&date=20040927&page=15">15</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040927&page=14" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040927&page=14" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Sites&date=20040927&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040927&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040927&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040926&page=13" title="Winter Olympic Sports Complex">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040927&page=15" title="Lake Champlain Ferries">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040926&page=13" title="Winter Olympic Sports Complex">Prev Sight: Winter Olympic Sports Complex</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040927&page=15" title="Lake Champlain Ferries">Next Sight: Lake Champlain Ferries</a>
 <p>
 </center>

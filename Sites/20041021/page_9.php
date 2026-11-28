@@ -38,8 +38,9 @@ In the distance I see either <ax href="javascript:myPopup4('http://www.rudyalice
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20041021&page=8" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20041021&page=8" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041021&page=1">1</a>
 <a href="index.php?action=Sites&date=20041021&page=2">2</a>
 <a href="index.php?action=Sites&date=20041021&page=3">3</a>
@@ -51,14 +52,14 @@ In the distance I see either <ax href="javascript:myPopup4('http://www.rudyalice
 <b>9</b>
 <a href="index.php?action=Sites&date=20041021&page=10">10</a>
 <a href="index.php?action=Sites&date=20041021&page=11">11</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041021&page=10" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20041021&page=10" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Sites&date=20041021&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041021&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041021&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041020.2&page=24" title="Boston Red Sox Capture American League Pennant">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20041023.1&page=26" title="Plymouth Rock">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041020.2&page=24" title="Boston Red Sox Capture American League Pennant">Prev Sight: Boston Red Sox Capture American League Pennant</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041023.1&page=26" title="Plymouth Rock">Next Sight: Plymouth Rock</a>
 <p>
 </center>

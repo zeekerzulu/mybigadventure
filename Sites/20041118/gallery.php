@@ -55,6 +55,7 @@ include 'renderheading.php';
 <p>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041118&page=1">1</a>
 <a href="index.php?action=Sites&date=20041118&page=2">2</a>
 <a href="index.php?action=Sites&date=20041118&page=3">3</a>
@@ -82,11 +83,11 @@ include 'renderheading.php';
 <a href="index.php?action=Sites&date=20041118&page=25">25</a>
 <a href="index.php?action=Sites&date=20041118&page=26">26</a>
 <a href="index.php?action=Sites&date=20041118&page=27">27</a>
+</span>
 <hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20041118&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041118&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041115&page=38" title="The Alamo">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20041122&page=40" title="Coors Brewery Tour">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041115&page=38" title="The Alamo">Prev Sight: The Alamo</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041122&page=40" title="Coors Brewery Tour">Next Sight: Coors Brewery Tour</a>
 <p>
 </center>

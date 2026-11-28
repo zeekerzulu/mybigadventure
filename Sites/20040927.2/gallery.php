@@ -26,12 +26,13 @@ include 'renderheading.php';
 <a href="index.php?action=Pics&name=Daily/20040927/DSCN0738.JPG"><img src="Pics/Daily/20040927/Small/DSCN0738.jpg"></a>
 <p><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040927.2&page=1">1</a>
+</span>
 <a href="index.php?action=Sites&date=20040927.2&page=2">2</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040927&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040927&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040927&page=14" title="Whiteface Mountain">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040928&page=16" title="Lake Champlain">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040927&page=14" title="Whiteface Mountain">Prev Sight: Whiteface Mountain</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040928&page=16" title="Lake Champlain">Next Sight: Lake Champlain</a>
 <p>
 </center>

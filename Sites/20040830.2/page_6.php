@@ -30,8 +30,9 @@ The Mill House has these weird multiple-barrel handguns, called "pepper-boxes." 
 "STREETS OF YESTERDAY:   It recreates the 19th century with a sheriff's office, carriage house, wood-carver's shop, Grandma's house and more.  There is a whole street of shops and homes. The road is bricked and the lighting simulates old-time gas street lamps."
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040830.2&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040830.2&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040830.2&page=1">1</a>
 <a href="index.php?action=Sites&date=20040830.2&page=2">2</a>
 <a href="index.php?action=Sites&date=20040830.2&page=3">3</a>
@@ -46,13 +47,13 @@ The Mill House has these weird multiple-barrel handguns, called "pepper-boxes." 
 <a href="index.php?action=Sites&date=20040830.2&page=12">12</a>
 <a href="index.php?action=Sites&date=20040830.2&page=13">13</a>
 <a href="index.php?action=Sites&date=20040830.2&page=14">14</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040830.2&page=7" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040830.2&page=7" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Sites&date=20040830.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040830&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040830&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040830&page=9" title="Carr Valley Cheese">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040904&page=11" title="Cedar Point Amusement Park">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040830&page=9" title="Carr Valley Cheese">Prev Sight: Carr Valley Cheese</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040904&page=11" title="Cedar Point Amusement Park">Next Sight: Cedar Point Amusement Park</a>
 <br>
 </center>

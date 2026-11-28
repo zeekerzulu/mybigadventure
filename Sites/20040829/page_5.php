@@ -22,19 +22,20 @@ I have to admit I'm not a big shopper.  Actually I really hate to shop.  But if 
 I give my tour of the Mall of America 4 thumbs-up out of a possible 5 thumbs.
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040829&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040829&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040829&page=1">1</a>
 <a href="index.php?action=Sites&date=20040829&page=2">2</a>
 <a href="index.php?action=Sites&date=20040829&page=3">3</a>
 <a href="index.php?action=Sites&date=20040829&page=4">4</a>
+</span>
 <b>5</b><hr>
 <p>
 <a href="index.php?action=Sites&date=20040829&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040829&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040829&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040822&page=7" title="Wall Drug">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040830&page=9" title="Carr Valley Cheese">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040822&page=7" title="Wall Drug">Prev Sight: Wall Drug</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040830&page=9" title="Carr Valley Cheese">Next Sight: Carr Valley Cheese</a>
 <p>
 </center>

@@ -34,8 +34,9 @@ While I'm grazing on my food I just sit and people watch.  The guy in the second
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20040904&page=12" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040904&page=12" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040904&page=1">1</a>
 <a href="index.php?action=Sites&date=20040904&page=2">2</a>
 <a href="index.php?action=Sites&date=20040904&page=3">3</a>
@@ -57,13 +58,13 @@ While I'm grazing on my food I just sit and people watch.  The guy in the second
 <a href="index.php?action=Sites&date=20040904&page=19">19</a>
 <a href="index.php?action=Sites&date=20040904&page=20">20</a>
 <a href="index.php?action=Sites&date=20040904&page=21">21</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040904&page=14" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040904&page=14" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Sites&date=20040904&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040904&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040904&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040830.2&page=10" title="House on the Rock">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040921&page=12" title="Sterling Center Cemetery">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040830.2&page=10" title="House on the Rock">Prev Sight: House on the Rock</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040921&page=12" title="Sterling Center Cemetery">Next Sight: Sterling Center Cemetery</a>
 <p>
 </center>

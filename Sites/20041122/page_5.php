@@ -29,19 +29,21 @@ Goodbye, big copper kettle.  Somewhere between the lounge and the parking lot th
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20041122&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20041122&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041122&page=1">1</a>
 <a href="index.php?action=Sites&date=20041122&page=2">2</a>
 <a href="index.php?action=Sites&date=20041122&page=3">3</a>
 <a href="index.php?action=Sites&date=20041122&page=4">4</a>
 <b>5</b>
+</span>
 <hr>
 <a href="index.php?action=Sites&date=20041122&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041122&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041122&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041118&page=39" title="San Francisco de Asis Church">Prev Sight</a><!-- |
-<a href="index.php?action=Stats&stat=Sites&date=20041126&page=41" title="Phoenix Gold Mine">Next Sight</a>-->
+<a href="index.php?action=Stats&stat=Sites&date=20041118&page=39" title="San Francisco de Asis Church">Prev Sight: San Francisco de Asis Church</a><!-- |
+<a href="index.php?action=Stats&stat=Sites&date=20041126&page=41" title="Phoenix Gold Mine">Next Sight: Phoenix Gold Mine</a>-->
 <p>
 </center>

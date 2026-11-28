@@ -45,6 +45,7 @@ The rigging looks like a tangle of randomly placed ropes.  Thank goodness I don'
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Sites&date=20041023.2&page=2">2</a>
 <a href="index.php?action=Sites&date=20041023.2&page=3">3</a>
@@ -52,14 +53,14 @@ The rigging looks like a tangle of randomly placed ropes.  Thank goodness I don'
 <a href="index.php?action=Sites&date=20041023.2&page=5">5</a>
 <a href="index.php?action=Sites&date=20041023.2&page=6">6</a>
 <a href="index.php?action=Sites&date=20041023.2&page=7">7</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041023.2&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20041023.2&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Sites&date=20041023.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041023&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041023&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041023.1&page=26" title="Plymouth Rock">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20041027.1&page=28" title="The White House">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041023.1&page=26" title="Plymouth Rock">Prev Sight: Plymouth Rock</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041027.1&page=28" title="The White House">Next Sight: The White House</a>
 <p>
 </center>

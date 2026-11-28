@@ -47,17 +47,19 @@ All told, 22 men (called "wickies") have called the lighthouse their home.  Pres
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Sites&date=20041008.2&page=2">2</a>
 <a href="index.php?action=Sites&date=20041008.2&page=3">3</a>
 <a href="index.php?action=Sites&date=20041008.2&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041008.2&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20041008.2&page=2" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Sites&date=20041008.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041008&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041008&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041008.1&page=18" title="Cadillac Mountain Sunrise">Prev Sight</a>  |
-<a href="index.php?action=Stats&stat=Sites&date=20041013&page=20" title="Porter-Parsonsfield Historical Bridge">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041008.1&page=18" title="Cadillac Mountain Sunrise">Prev Sight: Cadillac Mountain Sunrise</a>  |
+<a href="index.php?action=Stats&stat=Sites&date=20041013&page=20" title="Porter-Parsonsfield Historical Bridge">Next Sight: Porter-Parsonsfield Historical Bridge</a>
 <p>
 </center>

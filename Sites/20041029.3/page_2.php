@@ -45,21 +45,23 @@ Before I take my pictures, I check three times to make sure my camera isn't in f
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20041029.3&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20041029.3&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041029.3&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Sites&date=20041029.3&page=3">3</a>
 <a href="index.php?action=Sites&date=20041029.3&page=4">4</a>
 <a href="index.php?action=Sites&date=20041029.3&page=5">5</a>
 <a href="index.php?action=Sites&date=20041029.3&page=6">6</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041029.3&page=3" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20041029.3&page=3" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Sites&date=20041029.3&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041029&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041029&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041029.2&page=31" title="U.S. Botanic Garden">Prev Sight</a> | <a href="index.php?action=Stats&stat=Sites&date=20041107&page=33" title="Great Smoky Mountains Sunset">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041029.2&page=31" title="U.S. Botanic Garden">Prev Sight: U.S. Botanic Garden</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041107&page=33" title="Great Smoky Mountains Sunset">Next Sight: Great Smoky Mountains Sunset</a>
 <p>
 </center>

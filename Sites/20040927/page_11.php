@@ -29,8 +29,9 @@ On display is this article that talks about the history of the memorial.
 I next turn my attention to the weather station.  Weather instrumentation abounds, either attached to the station or located near its base.  While checking out the station I hear a constant stream of obscenities.  I wonder where it's coming from?
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040927&page=10" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040927&page=10" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040927&page=1">1</a>
 <a href="index.php?action=Sites&date=20040927&page=2">2</a>
 <a href="index.php?action=Sites&date=20040927&page=3">3</a>
@@ -46,13 +47,13 @@ I next turn my attention to the weather station.  Weather instrumentation abound
 <a href="index.php?action=Sites&date=20040927&page=13">13</a>
 <a href="index.php?action=Sites&date=20040927&page=14">14</a>
 <a href="index.php?action=Sites&date=20040927&page=15">15</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040927&page=12" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040927&page=12" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Sites&date=20040927&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040927&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040927&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040926&page=13" title="Winter Olympic Sports Complex">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040927&page=15" title="Lake Champlain Ferries">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040926&page=13" title="Winter Olympic Sports Complex">Prev Sight: Winter Olympic Sports Complex</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040927&page=15" title="Lake Champlain Ferries">Next Sight: Lake Champlain Ferries</a>
 <p>
 </center>

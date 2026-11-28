@@ -20,21 +20,22 @@ Well that concludes my tour of Sterling Center Cemetery.  It was a good tour.  T
 I rate my tour of the Sterling Center Cemetery 4 thumbs-up out of a possible 5 thumbs.  Now had I toured the cemetery on Halloween night with flashlight in hand, it probably would have gotten a higher rating, assuming I had survived the night to see another day in which to write it up and give it a rating.
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040921&page=6" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040921&page=6" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040921&page=1">1</a>
 <a href="index.php?action=Sites&date=20040921&page=2">2</a>
 <a href="index.php?action=Sites&date=20040921&page=3">3</a>
 <a href="index.php?action=Sites&date=20040921&page=4">4</a>
 <a href="index.php?action=Sites&date=20040921&page=5">5</a>
 <a href="index.php?action=Sites&date=20040921&page=6">6</a>
+</span>
 <b>7</b><hr>
 <p>
 <a href="index.php?action=Sites&date=20040921&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040921&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040921&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040904&page=11" title="Cedar Point Amusement Park">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040926&page=13" title="Winter Olympic Sports Complex">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040904&page=11" title="Cedar Point Amusement Park">Prev Sight: Cedar Point Amusement Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040926&page=13" title="Winter Olympic Sports Complex">Next Sight: Winter Olympic Sports Complex</a>
 <p>
 </center>

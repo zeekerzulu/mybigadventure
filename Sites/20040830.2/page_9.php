@@ -33,8 +33,9 @@ include 'renderheading.php';
 "MUSIC OF YESTERDAY:   The greatest collection in the world of animated, automated music machines and gigantic pipe organs are found here.  Antiques dating from the 1880's and dazzling orchestrions that were very popular in the 19th century Europe can be found.  This includes the Blue Room, the world's only mechanically operated symphony orchestra, the 28-foot tall Franz Josef; the marvelous Mikado music machine and many other huge music rooms."
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040830.2&page=8" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040830.2&page=8" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040830.2&page=1">1</a>
 <a href="index.php?action=Sites&date=20040830.2&page=2">2</a>
 <a href="index.php?action=Sites&date=20040830.2&page=3">3</a>
@@ -49,13 +50,13 @@ include 'renderheading.php';
 <a href="index.php?action=Sites&date=20040830.2&page=12">12</a>
 <a href="index.php?action=Sites&date=20040830.2&page=13">13</a>
 <a href="index.php?action=Sites&date=20040830.2&page=14">14</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040830.2&page=10" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040830.2&page=10" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Sites&date=20040830.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040830&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040830&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040830&page=9" title="Carr Valley Cheese">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040904&page=11" title="Cedar Point Amusement Park">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040830&page=9" title="Carr Valley Cheese">Prev Sight: Carr Valley Cheese</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040904&page=11" title="Cedar Point Amusement Park">Next Sight: Cedar Point Amusement Park</a>
 <br>
 </center>

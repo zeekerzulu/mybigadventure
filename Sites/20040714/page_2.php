@@ -37,17 +37,19 @@ I sit down with much excitement and wait, and wait, and wait some more.  Huh, no
 Back on the bike, I encounter some nice views while riding down the west coast of the island.
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040714&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040714&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040714&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Sites&date=20040714&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040714&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040714&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Sites&date=20040714&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040714&page=1">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040714&page=1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040717&page=2" title="Dr. Sun Yat-Sen Classical Chinese Park and Garden">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040717&page=2" title="Dr. Sun Yat-Sen Classical Chinese Park and Garden">Next Sight: Dr. Sun Yat-Sen Classical Chinese Park and Garden</a>
 <p>
 </center>

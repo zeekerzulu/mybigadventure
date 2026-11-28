@@ -32,16 +32,18 @@ Nothing much going on here, so I turn tail and head back to Friday Harbor.  The 
 My time spent on San Juan Island was short but certainly sweet.  It's truly a laidback vacation spot that's a great place to get away from it all.  I rate my tour of San Juan Island 4.5 thumbs-up out of a possible 5 thumbs.
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040714&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040714&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040714&page=1">1</a>
 <a href="index.php?action=Sites&date=20040714&page=2">2</a>
+</span>
 <b>3</b><hr>
 <p>
 <a href="index.php?action=Sites&date=20040714&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040714&page=1">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040714&page=1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040717&page=2" title="Dr. Sun Yat-Sen Classical Chinese Park and Garden">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040717&page=2" title="Dr. Sun Yat-Sen Classical Chinese Park and Garden">Next Sight: Dr. Sun Yat-Sen Classical Chinese Park and Garden</a>
 <p>
 </center>

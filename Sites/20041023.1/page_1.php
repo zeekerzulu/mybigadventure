@@ -42,16 +42,17 @@ Adding further salt to my wound, I learn some disturbing facts about Plymouth Ro
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Sites&date=20041023.1&page=2">2</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041023.1&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20041023.1&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Sites&date=20041023.1&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041023&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041023&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041021&page=25" title="Cape Cod, Massachusetts">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20041023.2&page=27" title="The Mayflower II">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041021&page=25" title="Cape Cod, Massachusetts">Prev Sight: Cape Cod, Massachusetts</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041023.2&page=27" title="The Mayflower II">Next Sight: The Mayflower II</a>
 <p>
 </center>

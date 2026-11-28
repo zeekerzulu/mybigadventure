@@ -43,18 +43,20 @@ Oh great!  The park is currently hosting a blues band.  I listen to their sounds
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20041110.2&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20041110.2&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041110.2&page=1">1</a>
 <a href="index.php?action=Sites&date=20041110.2&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=Sites&date=20041110.2&page=4">4</a>
+</span>
 <a href="index.php?action=Sites&date=20041110.2&page=5">5</a>&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041110.2&page=4" title="Next Page">>>></a>
 <hr>
 <a href="index.php?action=Sites&date=20041110.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041110&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041110&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041110.1&page=35" title="Graceland - Home of Elvis">Prev Sight</a> | <a href="index.php?action=Stats&stat=Sites&date=20041114&page=37" title="Space Center Houston">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041110.1&page=35" title="Graceland - Home of Elvis">Prev Sight: Graceland - Home of Elvis</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041114&page=37" title="Space Center Houston">Next Sight: Space Center Houston</a>
 <p>
 </center>

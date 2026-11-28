@@ -24,16 +24,17 @@ Twelve miles across the lake I see the beginnings of the magestic Adirondack Mou
 Well, my lake tour is over, it's time to head back to the van.  I enjoyed my short stay at Lake Champlain.  I'm glad it's such a nice afternoon, contributing effectively to the value of the experience.  I rate my tour of Lake Champlain 4.5 thumbs-up out of a possible 5 thumbs.
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040928&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040928&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040928&page=1">1</a>
+</span>
 <b>2</b><hr>
 <p>
 <a href="index.php?action=Sites&date=20040928&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040928&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040928&page=3#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040927&page=15" title="Lake Champlain Ferries">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20041004&page=17" title="Ben & Jerry's Ice Cream Factory">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040927&page=15" title="Lake Champlain Ferries">Prev Sight: Lake Champlain Ferries</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041004&page=17" title="Ben & Jerry's Ice Cream Factory">Next Sight: Ben & Jerry's Ice Cream Factory</a>
 <p>
 </center>

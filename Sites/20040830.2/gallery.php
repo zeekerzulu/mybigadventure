@@ -199,6 +199,7 @@ include 'renderheading.php';
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040830.2&page=1">1</a>
 <a href="index.php?action=Sites&date=20040830.2&page=2">2</a>
 <a href="index.php?action=Sites&date=20040830.2&page=3">3</a>
@@ -208,11 +209,11 @@ include 'renderheading.php';
 <a href="index.php?action=Sites&date=20040830.2&page=7">7</a>
 <a href="index.php?action=Sites&date=20040830.2&page=8">8</a>
 <a href="index.php?action=Sites&date=20040830.2&page=9">9</a>
+</span>
 <a href="index.php?action=Sites&date=20040830.2&page=10">10</a><hr>
 <p>
 <a href="index.php?action=DailyEvents&date=20040830&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040830&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040830&page=9" title="Carr Valley Cheese">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040904&page=11" title="Cedar Point Amusement Park">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040830&page=9" title="Carr Valley Cheese">Prev Sight: Carr Valley Cheese</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040904&page=11" title="Cedar Point Amusement Park">Next Sight: Cedar Point Amusement Park</a>
 <br>
 </center>

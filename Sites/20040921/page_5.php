@@ -34,8 +34,9 @@ The family plot is ringed by a low, rectangular cement wall, in the middle of wh
 These markers line the inside rim of the cement wall.
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040921&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040921&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040921&page=1">1</a>
 <a href="index.php?action=Sites&date=20040921&page=2">2</a>
 <a href="index.php?action=Sites&date=20040921&page=3">3</a>
@@ -43,13 +44,13 @@ These markers line the inside rim of the cement wall.
 <b>5</b>
 <a href="index.php?action=Sites&date=20040921&page=6">6</a>
 <a href="index.php?action=Sites&date=20040921&page=7">7</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040921&page=6" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040921&page=6" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Sites&date=20040921&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040921&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040921&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040904&page=11" title="Cedar Point Amusement Park">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040926&page=13" title="Winter Olympic Sports Complex">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040904&page=11" title="Cedar Point Amusement Park">Prev Sight: Cedar Point Amusement Park</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040926&page=13" title="Winter Olympic Sports Complex">Next Sight: Winter Olympic Sports Complex</a>
 <p>
 </center>

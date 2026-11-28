@@ -51,8 +51,9 @@ A cursory look at a number of the tributes quickly tells me that folks from all 
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20041110.1&page=21" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20041110.1&page=21" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041110.1&page=1">1</a>
 <a href="index.php?action=Sites&date=20041110.1&page=2">2</a>
 <a href="index.php?action=Sites&date=20041110.1&page=3">3</a>
@@ -77,13 +78,13 @@ A cursory look at a number of the tributes quickly tells me that folks from all 
 <b>22</b>
 <a href="index.php?action=Sites&date=20041110.1&page=23">23</a>
 <a href="index.php?action=Sites&date=20041110.1&page=24">24</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041110.1&page=23" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20041110.1&page=23" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Sites&date=20041110.1&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041110&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041110&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041109&page=34" title="Tennessee Scenic Overlook">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20041110.2&page=36" title="Beale Street - Memphis Blues Mecca">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041109&page=34" title="Tennessee Scenic Overlook">Prev Sight: Tennessee Scenic Overlook</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041110.2&page=36" title="Beale Street - Memphis Blues Mecca">Next Sight: Beale Street - Memphis Blues Mecca</a>
 <p>
 </center>

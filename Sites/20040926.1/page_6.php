@@ -24,20 +24,21 @@ Last stop of my tour was the Outdoor Olympic Speed Skating Oval.  It's located i
 Well that concludes my tour (and goal tending stint).  It was a fun self-tour.  Nobody around to tell you where you could and couldn't go.  You could basically go anywhere and everywhere.  I give my tour a solid 4 thumbs-up out of a possible 5 thumbs.
 <p>
 <center>
-<a href="index.php?action=Sites&date=20040926.1&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040926.1&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040926.1&page=1">1</a>
 <a href="index.php?action=Sites&date=20040926.1&page=2">2</a>
 <a href="index.php?action=Sites&date=20040926.1&page=3">3</a>
 <a href="index.php?action=Sites&date=20040926.1&page=4">4</a>
 <a href="index.php?action=Sites&date=20040926.1&page=5">5</a>
 <b>6</b>
+</span>
 <p>
 <a href="index.php?action=Sites&date=20040926.1&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040926&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040926&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040921&page=12" title="Sterling Center Cemetery">Prev Sight</a> |
-<a href="index.php?action=Sites&date=20040926.2&page=1" title="Winter Olympic Sports Complex - Ski Jumping Complex">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040921&page=12" title="Sterling Center Cemetery">Prev Sight: Sterling Center Cemetery</a><span class='PgSep'> | </span><a href="index.php?action=Sites&date=20040926.2&page=1" title="Winter Olympic Sports Complex - Ski Jumping Complex">Next Sight: Winter Olympic Sports Complex - Ski Jumping Complex</a>
 <p>
 </center>

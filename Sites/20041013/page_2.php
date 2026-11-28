@@ -33,19 +33,20 @@ Here's a closeup of one of the arches.  As you can see, it's not terribly thick.
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20041013&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20041013&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041013&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Sites&date=20041013&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041013&page=3" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20041013&page=3" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Sites&date=20041013&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041013&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041013&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041008.2&page=19" title="Bass Harbor Lighthouse">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20041016&page=21" title="Southern Maine Coast">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041008.2&page=19" title="Bass Harbor Lighthouse">Prev Sight: Bass Harbor Lighthouse</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041016&page=21" title="Southern Maine Coast">Next Sight: Southern Maine Coast</a>
 <p>
 </center>

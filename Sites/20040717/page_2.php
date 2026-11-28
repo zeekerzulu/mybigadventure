@@ -33,18 +33,19 @@ And every mountain must have a cave.  It represents the passage from our world t
 Scattered across the garden are these natual rock formations pulled from some river in China.  They are all selected because they hold identifiable figures and forms.  This is what I see when I look at them, from left to right, 1) jumping whale, 2) cow, 3) face looking left (George Washington?), 4) sea horses, 5) supposed to be a dragon with wings (I can't see it).
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040717&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040717&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040717&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Sites&date=20040717&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040717&page=3" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040717&page=3" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Sites&date=20040717&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040717&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040717&page=1#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040714&page=1" title="San Juan Island">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040804&page=3" title="Montana Grizzly Encounters">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040714&page=1" title="San Juan Island">Prev Sight: San Juan Island</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040804&page=3" title="Montana Grizzly Encounters">Next Sight: Montana Grizzly Encounters</a>
 <p>
 </center>

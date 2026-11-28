@@ -47,8 +47,9 @@ In 1989 TriStar released the movie <ax href="javascript:myPopup7('http://www.moo
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20041020.1&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20041020.1&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041020.1&page=1">1</a>
 <b>2</b>
 <a href="index.php?action=Sites&date=20041020.1&page=3">3</a>
@@ -64,14 +65,14 @@ In 1989 TriStar released the movie <ax href="javascript:myPopup7('http://www.moo
 <a href="index.php?action=Sites&date=20041020.1&page=13">13</a>
 <a href="index.php?action=Sites&date=20041020.1&page=14">14</a>
 <a href="index.php?action=Sites&date=20041020.1&page=15">15</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041020.1&page=3" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20041020.1&page=3" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Sites&date=20041020.1&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041020&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041020&page=7#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041018&page=22" title="Nubble Lighthouse">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040920.2&page=24" title="Boston Red Sox Capture American League Pennant">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041018&page=22" title="Nubble Lighthouse">Prev Sight: Nubble Lighthouse</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040920.2&page=24" title="Boston Red Sox Capture American League Pennant">Next Sight: Boston Red Sox Capture American League Pennant</a>
 <p>
 </center>

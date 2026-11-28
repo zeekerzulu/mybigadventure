@@ -46,16 +46,17 @@ After a thorough examination of the church's adobe construction I make my way to
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Sites&date=20041118&page=2">2</a>
 <a href="index.php?action=Sites&date=20041118&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041118&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20041118&page=2" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Sites&date=20041118&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041118&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041118&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041115&page=38" title="The Alamo">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20041122&page=40" title="Coors Brewery Tour">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041115&page=38" title="The Alamo">Prev Sight: The Alamo</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041122&page=40" title="Coors Brewery Tour">Next Sight: Coors Brewery Tour</a>
 <p>
 </center>

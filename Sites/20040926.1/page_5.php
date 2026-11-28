@@ -25,18 +25,20 @@ Well that concludes my tour (and goal tending stint).  It was a fun self-tour.  
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20040926.1&page=4" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040926.1&page=4" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040926.1&page=1">1</a>
 <a href="index.php?action=Sites&date=20040926.1&page=2">2</a>
 <a href="index.php?action=Sites&date=20040926.1&page=3">3</a>
 <a href="index.php?action=Sites&date=20040926.1&page=4">4</a>
 <b>5</b>
+</span>
 <hr>
 <a href="index.php?action=Sites&date=20040926.1&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040926&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040926&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040921&page=12" title="Sterling Center Cemetery">Prev Sight</a> | <a href="index.php?action=Sites&date=20040926.2&page=1" title="Winter Olympic Sports Complex - Ski Jumping Complex">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040921&page=12" title="Sterling Center Cemetery">Prev Sight: Sterling Center Cemetery</a><span class='PgSep'> | </span><a href="index.php?action=Sites&date=20040926.2&page=1" title="Winter Olympic Sports Complex - Ski Jumping Complex">Next Sight: Winter Olympic Sports Complex - Ski Jumping Complex</a>
 <p>
 </center>

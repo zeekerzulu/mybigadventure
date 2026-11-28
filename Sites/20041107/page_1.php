@@ -48,15 +48,17 @@ Here, the sun is about ready to give up the ghost.  Aside from a few jet contrai
 <center>
 <hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Sites&date=20041107&page=2">2</a>
 <a href="index.php?action=Sites&date=20041107&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041107&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20041107&page=2" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Sites&date=20041107&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041029&page=1" title="Top of Travel Log">Travel Log</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041107&page=32" title="U.S. National Archives and Records Administration">Prev Sight</a> | <a href="index.php?action=Stats&stat=Sites&date=20041109&page=34" title="Tennesee Scenic Overlook">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041107&page=32" title="U.S. National Archives and Records Administration">Prev Sight: U.S. National Archives and Records Administration</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041109&page=34" title="Tennesee Scenic Overlook">Next Sight: Tennesee Scenic Overlook</a>
 <p>
 </center>

@@ -41,8 +41,9 @@ Some shots of the track from afar looking downhill.
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20040926.3&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040926.3&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040926.3&page=1">1</a>
 <a href="index.php?action=Sites&date=20040926.3&page=2">2</a>
 <b>3</b>
@@ -50,12 +51,13 @@ Some shots of the track from afar looking downhill.
 <a href="index.php?action=Sites&date=20040926.3&page=5">5</a>
 <a href="index.php?action=Sites&date=20040926.3&page=6">6</a>
 <a href="index.php?action=Sites&date=20040926.3&page=7">7</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040926.3&page=4" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040926.3&page=4" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Sites&date=20040926.3&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040926&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040926&page=1#Ref3" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Sites&date=20040926.2&page=1" title="Winter Olympic Sports Complex - Ski Jumping Complex">Prev Sight</a> | <a href="index.php?action=Stats&stat=Sites&date=20040927&page=14" title="Whiteface Mountain">Next Sight</a>
+<a href="index.php?action=Sites&date=20040926.2&page=1" title="Winter Olympic Sports Complex - Ski Jumping Complex">Prev Sight: Winter Olympic Sports Complex - Ski Jumping Complex</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040927&page=14" title="Whiteface Mountain">Next Sight: Whiteface Mountain</a>
 <p>
 </center>

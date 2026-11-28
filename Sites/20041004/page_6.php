@@ -33,8 +33,9 @@ The guys really took their ice cream making class to heart.  On May 5th, 1978, t
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20041004&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20041004&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041004&page=1">1</a>
 <a href="index.php?action=Sites&date=20041004&page=2">2</a>
 <a href="index.php?action=Sites&date=20041004&page=3">3</a>
@@ -52,12 +53,12 @@ The guys really took their ice cream making class to heart.  On May 5th, 1978, t
 <a href="index.php?action=Sites&date=20041004&page=15">15</a>
 <a href="index.php?action=Sites&date=20041004&page=16">16</a>
 <a href="index.php?action=Sites&date=20041004&page=17">17</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041004&page=7" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20041004&page=7" title="Next Page">>>></a></span>
 <hr>
 <a href="index.php?action=Sites&date=20041004&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041004&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041004&page=5#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040928&page=16" title="Lake Champlain">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20041008&page=18" title="Cadillac Mountain Sunrise">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040928&page=16" title="Lake Champlain">Prev Sight: Lake Champlain</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041008&page=18" title="Cadillac Mountain Sunrise">Next Sight: Cadillac Mountain Sunrise</a>
 </center>

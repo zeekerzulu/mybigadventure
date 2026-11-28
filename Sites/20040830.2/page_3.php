@@ -27,8 +27,9 @@ I swear, Alex Jordan (the creator of House on the Rock) must have been a really 
 Ahhhh, yes.  The Infinity Room.  I have heard about this.  "The 14th room was added in 1985 and proves to be the most spectacular, the INFINITY ROOM. This unique room with walls of glass, projects out over the Wyoming Valley 218 feet.  A glass cocktail table provides visitors with a breathtaking view of the forest floor 156 feet below.  With 3,264 windows, there's no doubt about it, there truly is no other room like it in the world."
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040830.2&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040830.2&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040830.2&page=1">1</a>
 <a href="index.php?action=Sites&date=20040830.2&page=2">2</a>
 <b>3</b>
@@ -43,13 +44,13 @@ Ahhhh, yes.  The Infinity Room.  I have heard about this.  "The 14th room was ad
 <a href="index.php?action=Sites&date=20040830.2&page=12">12</a>
 <a href="index.php?action=Sites&date=20040830.2&page=13">13</a>
 <a href="index.php?action=Sites&date=20040830.2&page=14">14</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040830.2&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040830.2&page=4" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Sites&date=20040830.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040830&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040830&page=4#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040830&page=9" title="Carr Valley Cheese">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040904&page=11" title="Cedar Point Amusement Park">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040830&page=9" title="Carr Valley Cheese">Prev Sight: Carr Valley Cheese</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040904&page=11" title="Cedar Point Amusement Park">Next Sight: Cedar Point Amusement Park</a>
 <br>
 </center>

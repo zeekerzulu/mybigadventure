@@ -30,16 +30,17 @@ Sorry for the muddled narrative, being late to the performance didn't help matte
 <b>Note:</b> Here are some <a name='valid_link' href="javascript:myPopup2('http://www.galenfrysinger.com/shootout_jackson_wyoming.htm')">pictures</a> I found on the web that better chronicles the performance pictorially.
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20040809&page=1" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040809&page=1" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040809&page=1">1</a>
+</span>
 <b>2</b><hr>
 <p>
 <a href="index.php?action=Sites&date=20040809&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040809&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040809&page=1#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040804&page=3" title="Montana Grizzly Encounters">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040812&page=5" title="Grand Tetons Sunset">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040804&page=3" title="Montana Grizzly Encounters">Prev Sight: Montana Grizzly Encounters</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040812&page=5" title="Grand Tetons Sunset">Next Sight: Grand Tetons Sunset</a>
 <p>
 </center>

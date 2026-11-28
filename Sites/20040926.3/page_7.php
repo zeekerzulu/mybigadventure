@@ -34,8 +34,9 @@ Well, that concludes my tour of the Verizon Sports Complex.  I find the complex 
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20040926.3&page=6" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20040926.3&page=6" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20040926.3&page=1">1</a>
 <a href="index.php?action=Sites&date=20040926.3&page=2">2</a>
 <a href="index.php?action=Sites&date=20040926.3&page=3">3</a>
@@ -43,11 +44,12 @@ Well, that concludes my tour of the Verizon Sports Complex.  I find the complex 
 <a href="index.php?action=Sites&date=20040926.3&page=5">5</a>
 <a href="index.php?action=Sites&date=20040926.3&page=6">6</a>
 <b>7</b>
+</span>
 <hr>
 <a href="index.php?action=Sites&date=20040926.3&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040926&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040926&page=1#Ref3" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Sites&date=20040926.2&page=1" title="Winter Olympic Sports Complex - Ski Jumping Complex">Prev Sight</a> | <a href="index.php?action=Stats&stat=Sites&date=20040927&page=14" title="Whiteface Mountain">Next Sight</a>
+<a href="index.php?action=Sites&date=20040926.2&page=1" title="Winter Olympic Sports Complex - Ski Jumping Complex">Prev Sight: Winter Olympic Sports Complex - Ski Jumping Complex</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040927&page=14" title="Whiteface Mountain">Next Sight: Whiteface Mountain</a>
 <p>
 </center>

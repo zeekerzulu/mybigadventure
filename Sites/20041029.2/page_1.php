@@ -51,6 +51,7 @@ Before we officially start the tour, click here to see the <ax href="javascript:
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Sites&date=20041029.2&page=2">2</a>
 <a href="index.php?action=Sites&date=20041029.2&page=3">3</a>
@@ -69,14 +70,14 @@ Before we officially start the tour, click here to see the <ax href="javascript:
 <a href="index.php?action=Sites&date=20041029.2&page=16">16</a>
 <a href="index.php?action=Sites&date=20041029.2&page=17">17</a>
 <a href="index.php?action=Sites&date=20041029.2&page=18">18</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041029.2&page=2" title="Next Page">>>></a>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20041029.2&page=2" title="Next Page">>>></a></span>
 <hr>
 <p>
 <a href="index.php?action=Sites&date=20041029.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041029&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041029&page=3#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041029.1&page=30" title="The U.S. Capital Building">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20041029.3&page=32" title="U.S. National Archives and Records Administration">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041029.1&page=30" title="The U.S. Capital Building">Prev Sight: The U.S. Capital Building</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041029.3&page=32" title="U.S. National Archives and Records Administration">Next Sight: U.S. National Archives and Records Administration</a>
 <p>
 </center>

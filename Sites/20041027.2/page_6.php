@@ -40,8 +40,9 @@ All the while, as the guards keep their incessant vigil, indication of the soldi
 <p>
 <center>
 <hr>
-<a href="index.php?action=Sites&date=20041027.2&page=5" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20041027.2&page=5" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041027.2&page=1">1</a>
 <a href="index.php?action=Sites&date=20041027.2&page=2">2</a>
 <a href="index.php?action=Sites&date=20041027.2&page=3">3</a>
@@ -50,6 +51,7 @@ All the while, as the guards keep their incessant vigil, indication of the soldi
 <b>6</b>
 <a href="index.php?action=Sites&date=20041027.2&page=7">7</a>
 <a href="index.php?action=Sites&date=20041027.2&page=8">8</a>
+</span>
  &nbsp;&nbsp;<a href="index.php?action=Sites&date=20041027.2&page=7" title="Next Page">>>></a>
 <hr>
 <p>
@@ -57,7 +59,6 @@ All the while, as the guards keep their incessant vigil, indication of the soldi
 <p>
 <a href="index.php?action=DailyEvents&date=20041027&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041027&page=10#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041027.1&page=28" title="The White House">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20041029.1&page=30" title="The U.S. Capitol Building">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041027.1&page=28" title="The White House">Prev Sight: The White House</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20041029.1&page=30" title="The U.S. Capitol Building">Next Sight: The U.S. Capitol Building</a>
 <p>
 </center>

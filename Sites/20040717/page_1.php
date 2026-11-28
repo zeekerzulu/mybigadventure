@@ -35,16 +35,17 @@ Various shots of the grounds.  The garden is more than 2 acres in size.
 <p>
 <center><hr>
 <b>Page</b>
+<span class='PgNums'>
 <b>1</b>
 <a href="index.php?action=Sites&date=20040717&page=2">2</a>
 <a href="index.php?action=Sites&date=20040717&page=3">3</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20040717&page=2" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20040717&page=2" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Sites&date=20040717&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20040717&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20040717&page=1#Ref2" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20040714&page=1" title="San Juan Island">Prev Sight</a> |
-<a href="index.php?action=Stats&stat=Sites&date=20040804&page=3" title="Montana Grizzly Encounters">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20040714&page=1" title="San Juan Island">Prev Sight: San Juan Island</a><span class='PgSep'> | </span><a href="index.php?action=Stats&stat=Sites&date=20040804&page=3" title="Montana Grizzly Encounters">Next Sight: Montana Grizzly Encounters</a>
 <p>
 </center>

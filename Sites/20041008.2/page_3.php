@@ -43,19 +43,21 @@ After a little more hiking I get a glimpse of the lighthouse.
 I then move in for the photo-kill!
 <p>
 <center><hr>
-<a href="index.php?action=Sites&date=20041008.2&page=2" title="Prev Page"><<<</a>&nbsp;&nbsp;
+<span class='PgPrev'><a href="index.php?action=Sites&date=20041008.2&page=2" title="Prev Page"><<<</a></span>&nbsp;&nbsp;
 <b>Page</b>
+<span class='PgNums'>
 <a href="index.php?action=Sites&date=20041008.2&page=1">1</a>
 <a href="index.php?action=Sites&date=20041008.2&page=2">2</a>
 <b>3</b>
 <a href="index.php?action=Sites&date=20041008.2&page=4">4</a>
-&nbsp;&nbsp;<a href="index.php?action=Sites&date=20041008.2&page=4" title="Next Page">>>></a><hr>
+</span>
+&nbsp;&nbsp;<span class='PgNext'><a href="index.php?action=Sites&date=20041008.2&page=4" title="Next Page">>>></a></span><hr>
 <p>
 <a href="index.php?action=Sites&date=20041008.2&page=gallery">Photo Gallery</a>
 <p>
 <a href="index.php?action=DailyEvents&date=20041008&page=1" title="Top of Travel Log">Travel Log</a> | <a href="index.php?action=DailyEvents&date=20041008&page=2#Ref1" title="Travel Log Reference">Reference</a>
 <p>
-<a href="index.php?action=Stats&stat=Sites&date=20041008.1&page=18" title="Cadillac Mountain Sunrise">Prev Sight</a>  |
-<a href="index.php?action=Stats&stat=Sites&date=20041013&page=20" title="Porter-Parsonsfield Historical Bridge">Next Sight</a>
+<a href="index.php?action=Stats&stat=Sites&date=20041008.1&page=18" title="Cadillac Mountain Sunrise">Prev Sight: Cadillac Mountain Sunrise</a>  |
+<a href="index.php?action=Stats&stat=Sites&date=20041013&page=20" title="Porter-Parsonsfield Historical Bridge">Next Sight: Porter-Parsonsfield Historical Bridge</a>
 <p>
 </center>
